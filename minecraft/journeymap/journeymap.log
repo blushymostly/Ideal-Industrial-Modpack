@@ -1,0 +1,69 @@
+[22:44:29] [Client thread/INFO] [JMLogger] JourneyMap log initialized.
+[22:44:29] [Client thread/INFO] [JourneymapClient] initialize ENTER
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded CoreProperties from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.core.config
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded FullMapProperties from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.fullmap.config
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.minimap.config
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded MiniMapProperties2 from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.minimap2.config
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded WebMapProperties from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.webmap.config
+[22:44:29] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
+[22:44:29] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
+[22:44:29] [Client thread/INFO] [PropertiesBase] Loaded WaypointProperties from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\config\5.2\journeymap.waypoint.config
+[22:44:29] [Client thread/INFO] [?] Version: JourneyMap 5.2.23 NoRadar, built with Forge 10.13.4.1614
+Forge: 10.13.4.1614
+Environment: os.name, os.arch, java.version, user.country, user.language=null, game language=ru_RU, locale=ru_ru
+NoRadar Features: 
+	RadarPlayers : singleplayer = true , multiplayer = false
+	RadarAnimals : singleplayer = true , multiplayer = false
+	RadarMobs : singleplayer = true , multiplayer = false
+	RadarVillagers : singleplayer = true , multiplayer = false
+	MapCaves : singleplayer = true , multiplayer = true
+MiniMapProperties{entityIconSetName=2D, showAnimals=true, showMobs=true, showPets=true, showPlayers=true, showSelf=true, showVillagers=true, showWaypoints=true, zoomLevel=0, entityScale=100, entityBlur=true, fontScale=1, locationFormat=xzyv, locationFormatVerbose=true, showCaves=true, showWaypointLabels=true, showMobHeading=true, showPlayerHeading=true, textureSmall=true, active=true, compassFontScale=1, enabled=true, frameAlpha=100, name=minimap, orientation=Север, rotationSmoothing=0, position=Вверху справа, preferredMapType=day, reticleOrientation=Компас, shape=Квадрат, showBiome=true, showTime=false, timeFormat=day_24hr, showCompass=true, showFps=false, showLocation=true, showReticle=true, sizePercent=30, terrainAlpha=100}
+MiniMapProperties2{enabled=true, shape=Прямоугольник, position=Сверху по центру, showFps=false, showBiome=true, showTime=false, timeFormat=day_12hr, showLocation=true, showWaypointLabels=true, sizePercent=30, frameAlpha=60, terrainAlpha=60, orientation=Моё направление, compassFontScale=1, showCompass=true, showReticle=true, reticleOrientation=Компас, preferredMapType=day, name=minimap2, id=2}
+FullMapProperties{entityIconSetName=2D, showAnimals=true, showMobs=true, showPets=true, showPlayers=true, showSelf=true, showVillagers=true, showWaypoints=true, zoomLevel=0, entityScale=100, entityBlur=true, fontScale=1, locationFormat=xzyv, locationFormatVerbose=true, showCaves=true, showWaypointLabels=true, showMobHeading=true, showPlayerHeading=true, textureSmall=true, preferredMapType=day, showGrid=true}
+WaypointProperties{autoHideLabel=true, beaconEnabled=true, boldLabel=false, createDeathpoints=true, deleteDeathpointOnArrival=false, fontScale=2, keepOnlyLatestDeathpoint=false, managerEnabled=true, maxDistance=0, arrivalHorizontalRange=3, arrivalVerticalRange=3, name=waypoint, showDistance=true, showName=true, showRotatingBeam=true, showStaticBeam=true, showTexture=true, textureSmall=true, beaconFadeStart=40, beaconFadeEnd=5}
+WebMapProperties: , enabled=false, port=8080, showMobs=true, showAnimals=true, showVillagers=true, showPets=true, showPlayers=true, showWaypoints=true, entityIconSetName=2D, entityScale=100, entityBlur=true
+CoreProperties{announceMod=true, autoMapPoll=2000, browserPoll=2000, cacheAnimalsData=3100, cacheMobsData=3000, cachePlayerData=1000, cachePlayersData=2000, cacheVillagersData=2200, caveIgnoreGlass=true, isUpdateCheckEnabled=true, renderDelay=2, hideSneakingEntities=true, logLevel=INFO, mapAntialiasing=true, mapBathymetry=false, mapCaveLighting=true, mapCrops=true, mapPlants=false, mapPlantShadows=false, mapSurfaceAboveCaves=true, tileHighDisplayQuality=true, mapTransparency=true, maxAnimalsData=32, maxMobsData=32, maxPlayersData=32, maxVillagersData=32, optionsManagerViewed=5.2.23, radarLateralDistance=64, radarVerticalDistance=16, recordCacheStats=false, renderOverlayEventTypeName=ALL, renderOverlayPreEvent=true, renderDistanceCaveMin=3, renderDistanceCaveMax=3, renderDistanceSurfaceMin=4, renderDistanceSurfaceMax=7, revealShape=Окружность, themeName=Purist, tileRenderType=1}
+[22:44:29] [Client thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 0 avg NaNms
+[22:44:33] [Client thread/INFO] [JourneymapClient] postInitialize ENTER
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChatEventHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.StateTickHandler registered in FMLCommonHandlerBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WorldEventHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.ChunkUpdateHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.WaypointBeaconHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.TextureAtlasHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/INFO] [WorldInfoHandler] Registered channel: world_info
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.MiniMapOverlayHandler registered in MinecraftForgeBus
+[22:44:33] [Client thread/DEBUG] [EventHandlerManager] journeymap.client.forge.event.KeyEventHandler registered in FMLCommonHandlerBus
+[22:44:33] [Client thread/INFO] [IconSetFileHandler] Initializing icon sets...
+[22:44:33] [Client thread/TRACE] [ThemeFileHandler] Initializing themes ...
+[22:44:33] [Client thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed§8 count §r1§8 avg §r117.82§8ms§r
+[22:44:34] [JM-VersionCheck-1/INFO] [VersionCheck$1] Newer version online: JourneyMap 6.0.9.jar for Minecraft 1.7.10 on https://www.curseforge.com/minecraft/mc-mods/journeymap/files/all?page=1&pageSize=20&version=1.7.109743442
+[22:44:48] [Client thread/INFO] [ColorManager] Loading blocks and textures...
+[22:44:48] [Client thread/INFO] [BlockMD] Built BlockMD cache (10864) : BlockMD.reset count 1 avg 48.71ms
+[22:44:48] [Client thread/INFO] [BlockSpriteMD] Built BlockSpriteMD cache (17354) : BlockSpriteMD.reset count 1 avg 8.02ms
+[22:44:48] [Client thread/INFO] [ColorHelper_1_7_10] Created block atlas copy 8192x8192 in 205.9863ms
+[22:44:49] [Client thread/INFO] [ColorManager] Initialized 10806 block colors (55ms) and 12493 sprite colors (40ms) from mods and resource packs
+[22:45:04] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
+[22:45:04] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
+[22:45:04] [Client thread/INFO] [WaypointStore] Loaded 0 waypoints from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\waypoints
+[22:45:04] [Client thread/INFO] [ColorManager] Blocks and textures are current
+[22:45:04] [Client thread/INFO] [JourneymapClient] Mapping started in D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\DIM0. Memory: 2948MB total, 376MB free 
+[22:45:04] [Client thread/INFO] [ChatLog] JourneyMap: Нажмите [J].
+[22:45:23] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/skeleton/sniper.png
+[22:45:41] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/rabbit/white_splotched.png
+[22:46:32] [Server thread/INFO] [JourneymapClient] Mapping halted in D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\DIM0
+[22:46:33] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalHorizontalRange defaultValue is out of range
+[22:46:33] [Client thread/WARN] [ConfigValidation] @Config on WaypointProperties.arrivalVerticalRange defaultValue is out of range
+[22:46:33] [Client thread/INFO] [WaypointStore] Loaded 0 waypoints from D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\waypoints
+[22:46:33] [Client thread/INFO] [ColorManager] Blocks and textures are current
+[22:46:33] [Client thread/INFO] [JourneymapClient] Mapping started in D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\DIM0. Memory: 4136MB total, 1203MB free 
+[22:47:29] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/spider/flying.png
+[22:53:55] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/creeper/fire.png
+[22:54:04] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/creeper/gravity.png
+[22:57:25] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/spider/witch.png
+[22:58:39] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/zombie/plague_villager.png
+[22:58:49] [Client thread/INFO] [StatTimer] TileDrawStep.updateRegionTexture hit max count, 1000000
+[22:59:03] [Client thread/INFO] [StatTimer] TileDrawStep.draw(low) hit max count, 1000000
+[23:00:24] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/skeleton/brutish.png
+[23:10:54] [Client thread/WARN] [FileHandler] Icon Set asset not found: /assets/journeymap/icon/entity/2D/specialmobs/textures/entity/witch/rage.png
+[23:25:31] [Client thread/INFO] [JourneymapClient] Mapping halted in D:\Prism\instances\IIS New Horizons\minecraft\journeymap\data\sp\Копия мира Реально идеальная отв\DIM0
