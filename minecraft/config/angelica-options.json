@@ -10,7 +10,6 @@
     "gui_block_supersampling": 1
   },
   "advanced": {
-    "vsync_mode": "OFF",
     "use_vertex_array_objects": true,
     "multi_draw_mode": "INDIRECT",
     "use_particle_culling": true,
@@ -20,7 +19,7 @@
     "enable_deferred_batching": true
   },
   "performance": {
-    "chunk_builder_threads": 2,
+    "chunk_builder_threads": 0,
     "always_defer_chunk_updates": true,
     "use_no_error_g_l_context": true,
     "async_occlusion_mode": "EVERYTHING",
@@ -31,8 +30,7 @@
     "use_fog_occlusion": true,
     "use_block_face_culling": true,
     "use_compact_vertex_format": true,
-    "translucency_mode": "FAST",
-    "block_entities_before_translucent_terrain": true,
+    "translucency_sorting": true,
     "use_render_pass_optimization": true,
     "cpu_render_ahead_limit": 3
   },
