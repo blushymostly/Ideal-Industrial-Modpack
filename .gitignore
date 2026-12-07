@@ -294,3 +294,33 @@ resources/mainmenu/textures/bg3.png
 resources/mainmenu/textures/btn.png
 resources/mainmenu/textures/logo.png
 resources/mainmenu/textures/logo1.png
+
+# IIS source and build metadata (the Git root is the Minecraft directory).
+!raw/**
+!.github/**
+!release/
+!release/*.json
+!tests/
+!tests/**
+!iis-icon.png
+!serverutilities/
+!serverutilities/serverutilities.cfg
+
+# Local state is never pack source.
+/.pack-build/
+/.pack-cache/
+/__pycache__/
+**/__pycache__/
+/journeymap/data/
+/journeymap/journeymap.log
+/config/UniqueNames.txt
+/config/NEI/client.cfg
+/config/NEICustomDiagram.cfg
+/config/angelica-options.json
+/config/shaders.properties
+/config/splash.properties
+
+# Keep required IIS compatibility settings under version control.
+!config/hodgepodgeEarly.properties
+!raw/server/*.sh
+!raw/server/*.bat

@@ -1,0 +1,83 @@
+name: Release modpack
+
+on:
+  push:
+    tags: ['v[0-9]*', '[0-9]*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag to build (for example 1.19.12-alpha-2026-12-07)
+        required: true
+        type: string
+      publish:
+        description: Publish to GitHub Releases
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: modpack-release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PACK_VERSION: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/tags/${{ inputs.tag || github.ref_name }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .pack-cache
+          key: pack-dependencies-${{ hashFiles('release/*.json', 'raw/server/libraries.json') }}
+      - name: Validate build scripts and manifests
+        run: |
+          python -m unittest discover -s tests -v
+          python .github/scripts/build_pack.py check
+      - name: Build client, server and configuration archives
+        run: python .github/scripts/build_pack.py build --version "$PACK_VERSION"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: IIS-${{ env.PACK_VERSION }}
+          path: |
+            .pack-build/*.zip
+            .pack-build/SHA256SUMS.txt
+            .pack-build/RELEASE_NOTES.md
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: ${{ github.event_name == 'push' || inputs.publish }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      PACK_VERSION: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: IIS-${{ env.PACK_VERSION }}
+          path: release
+      - name: Publish archives to this repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=("$PACK_VERSION" --repo "$GITHUB_REPOSITORY" --verify-tag --title "IIS $PACK_VERSION" --notes-file release/RELEASE_NOTES.md)
+          if [[ "$PACK_VERSION" == *-rc* || "$PACK_VERSION" == *-pre* || "$PACK_VERSION" == *-beta* || "$PACK_VERSION" == *-alpha* ]]; then
+            args+=(--prerelease)
+          fi
+          if gh release view "$PACK_VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$PACK_VERSION" release/*.zip release/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "${args[@]}" release/*.zip release/SHA256SUMS.txt
+          fi

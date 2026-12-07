@@ -1,0 +1,56 @@
+import importlib.util
+import json
+from pathlib import Path
+import tempfile
+import unittest
+import zipfile
+
+spec = importlib.util.spec_from_file_location("build_pack", Path(__file__).resolve().parents[1] / ".github/scripts/build_pack.py")
+pack = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(pack)
+
+
+class BuildPackTest(unittest.TestCase):
+    def test_client_selection_matches_pinned_gtnh_reference(self):
+        reference = json.loads((pack.ROOT / "release/gtnh-sides.json").read_text())
+        for mod in reference["matched_files"]:
+            with self.subTest(mod=mod["project"]):
+                is_client = mod["file"].lower().startswith(pack.CLIENT_ONLY)
+                self.assertEqual(is_client, mod["gtnh_side"] == "CLIENT")
+
+    def test_archive_paths_cannot_escape(self):
+        for path in ["../saves/world", "/etc/passwd", "C:/temp", "mods\\evil.jar", "mods/../../evil"]:
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                pack.safe_path(path)
+
+    def test_versions_cannot_inject_commands_or_paths(self):
+        for version in ["../v1", "v1;echo bad", "-rc1", "v1\nmalicious"]:
+            with self.subTest(version=version), self.assertRaises(ValueError):
+                pack.version_name(version)
+        self.assertEqual(pack.version_name("v1.0.0-rc.1"), "v1.0.0-rc.1")
+
+    def test_personal_state_cannot_be_runtime_content(self):
+        lock = {"schema": 1, "sha256": "a" * 64, "files": [
+            {"path": "saves/world/level.dat", "side": "both", "sha256": "b" * 64, "size": 1}]}
+        with self.assertRaises(ValueError):
+            pack.validate_lock(lock)
+
+    def test_duplicate_case_insensitive_dependencies_are_rejected(self):
+        lock = {"schema": 1, "sha256": "a" * 64, "files": [
+            {"path": path, "side": "both", "sha256": "b" * 64, "size": 1}
+            for path in ["mods/Mod.jar", "mods/mod.jar"]]}
+        with self.assertRaises(ValueError):
+            pack.validate_lock(lock)
+
+    def test_archives_are_reproducible_and_scripts_executable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            first, second = Path(tmp) / "first.zip", Path(tmp) / "second.zip"
+            pack.write_zip(first, {"start.sh": b"#!/bin/sh\n", "config/pack.cfg": b"enabled=true\n"})
+            pack.write_zip(second, {"config/pack.cfg": b"enabled=true\n", "start.sh": b"#!/bin/sh\n"})
+            self.assertEqual(first.read_bytes(), second.read_bytes())
+            with zipfile.ZipFile(first) as archive:
+                self.assertEqual((archive.getinfo("start.sh").external_attr >> 16) & 0o777, 0o755)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,697 @@
+{
+  "schema": 1,
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261207.1/runtime-20261207.1.zip",
+  "sha256": "f492c0fe8efc5593556a9d0dab9f76e23f8b8a59514e1ed9ac31846626e341ee",
+  "files": [
+    {
+      "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
+      "side": "both",
+      "size": 7907045,
+      "sha256": "d23da7c37b2787b7b5581d40eac04df86550a053b1a850f42107115f59d75699"
+    },
+    {
+      "path": "mods/+unimixins-all-1.7.10-0.3.2.jar",
+      "side": "both",
+      "size": 5520080,
+      "sha256": "2687b776c8503e0b60cd8413cf70eaabb836c19f9fc726280ef61d6612257034"
+    },
+    {
+      "path": "mods/1.7.10/CodeChickenLib-1.7.10-1.1.3.140-universal.jar",
+      "side": "both",
+      "size": 314810,
+      "sha256": "7967608b79942386d676aa10e36d8e789aea4e8c63e9b75c4bedf84506244e1a"
+    },
+    {
+      "path": "mods/1.7.10/[1.7.10]bspkrsCore-universal-6.16.jar",
+      "side": "both",
+      "size": 198525,
+      "sha256": "c023c00cd531887b45c8d2650559159510a192fc0f016f769b1cc492d8c47810"
+    },
+    {
+      "path": "mods/AppleCore-3.3.13.jar",
+      "side": "both",
+      "size": 100721,
+      "sha256": "aedbe88524f75fe9ee1126e173999c2167c9dfe80bb26ff99be13fab403f372d"
+    },
+    {
+      "path": "mods/BaublesExpanded-2.2.27-GTNH.jar",
+      "side": "both",
+      "size": 116398,
+      "sha256": "51078036bb5a72d5a1715ef3756909e670f55ee9cdeb70ae2fb056894bd7e275"
+    },
+    {
+      "path": "mods/BetterAchievements-0.3.3.jar",
+      "side": "client",
+      "size": 46328,
+      "sha256": "15ee9eb87fe5f2ba8a2dd7ff246ed8de6bd25bd098278e21123e63a5f67e0fdc"
+    },
+    {
+      "path": "mods/BetterBuildersWands-0.13.12-GTNH.jar",
+      "side": "both",
+      "size": 79930,
+      "sha256": "dceb7196b1e1435db92b7c6cc20338095da757f9674a35ff22e46788816f253f"
+    },
+    {
+      "path": "mods/BetterQuesting-3.8.92-GTNH.jar",
+      "side": "both",
+      "size": 2010855,
+      "sha256": "a339b2c9d143350903ac4ee52e0d3b5ba0692abd22cde3ddc50f6ec12d7c3a7e"
+    },
+    {
+      "path": "mods/BiblioCraft[v1.11.7][MC1.7.10].jar",
+      "side": "both",
+      "size": 5452316,
+      "sha256": "6c6cdba3b5fc7ceedb4441063d41482b0ee0736dd7354931dc599ec1de1f33ef"
+    },
+    {
+      "path": "mods/Carpenter's Blocks v3.3.7 - MC 1.7.10.jar",
+      "side": "both",
+      "size": 509503,
+      "sha256": "9306d0e9999392c3a18ee98dc4101c17f0cf47fdce8d77cfe274379d15f6854c"
+    },
+    {
+      "path": "mods/ChickenChunks-1.7.10-1.3.4.19-universal.jar",
+      "side": "both",
+      "size": 106701,
+      "sha256": "4bf193e3b9a91bceef65e82f6a27ee5c050d29552ef7e1606f222a79571fc44e"
+    },
+    {
+      "path": "mods/CoFHCore-[1.7.10]3.1.4-329.jar",
+      "side": "both",
+      "size": 1230511,
+      "sha256": "acefa71392eff745dcfd6d6d5e49b6586e2e4e103d1260f4674f622152ef6f60"
+    },
+    {
+      "path": "mods/CodeChickenCore-1.4.24.jar",
+      "side": "both",
+      "size": 454335,
+      "sha256": "5064be7071cb761dc677e5139bd0034a9c01dd2361aa3ecd6d65ebbb61a9771a"
+    },
+    {
+      "path": "mods/CraftPresence-2.7.1+1.7.10-forge.jar",
+      "side": "client",
+      "size": 1358967,
+      "sha256": "d3034a7e7a242346c8ee59eb98ffdf2da409639c6468df01a63282d64b555511"
+    },
+    {
+      "path": "mods/CraftTweaker-1.7.10-3.0.2-IIA-edition.jar",
+      "side": "both",
+      "size": 934491,
+      "sha256": "870706e624c47c93d4d4c716c09223ab1fd4f7d62d3c2a43da107485ae8718cd"
+    },
+    {
+      "path": "mods/CustomMainMenu-MC1.7.10-1.9.2.jar",
+      "side": "client",
+      "size": 115292,
+      "sha256": "6bf9159226ee1fd21741c72ede559bcc26045bf538d66cba398807fcb2187bbf"
+    },
+    {
+      "path": "mods/CustomOreGen-1.7.10-1.2.24.jar",
+      "side": "both",
+      "size": 519020,
+      "sha256": "719929223b83543c6525f2fe62e9a098efeb590d39e32655561b103e90e984c0"
+    },
+    {
+      "path": "mods/EnderIO-2.10.51.jar",
+      "side": "both",
+      "size": 4908368,
+      "sha256": "527fafdf9add94ff74f47b9181ccd0cb77a6aa4ff09040b844a7fb91ca367c9b"
+    },
+    {
+      "path": "mods/EnderStorage-1.8.9.jar",
+      "side": "both",
+      "size": 159141,
+      "sha256": "723343fb0893c940c5962212faf03d876667a98848898d275c578d15ff73508c"
+    },
+    {
+      "path": "mods/ExtraCells_II-edition-rv2-1.18.0_18.jar",
+      "side": "both",
+      "size": 907387,
+      "sha256": "bb67de6c347ef7ceb7e27cfe98d3edceb27b3615219643224886a2eebaabbdde"
+    },
+    {
+      "path": "mods/FastLeafDecay-1.7.10-1.4.jar",
+      "side": "both",
+      "size": 7079,
+      "sha256": "17cf47a96cd31da7bd13f72d1afe97f35df601297446b21e30e051e9ae2107e2"
+    },
+    {
+      "path": "mods/FloodLights-1.5.6.jar",
+      "side": "both",
+      "size": 175859,
+      "sha256": "e228b66c0dc90a614e8f436c686b4670243f2790e62376c5fdb757cb2b7c04d5"
+    },
+    {
+      "path": "mods/Forestry-4.11.40.jar",
+      "side": "both",
+      "size": 3396856,
+      "sha256": "5d2fc33046bdce188f281892c429ac4b1cd3b3833b66cbf013600e0d66c47058"
+    },
+    {
+      "path": "mods/ForgeMultipart-1.7.18.jar",
+      "side": "both",
+      "size": 961468,
+      "sha256": "5e57550b5e81062fdf3100c0f404d010d06da1e603c60f159c4f4519f1b44c94"
+    },
+    {
+      "path": "mods/ForgeRelocation-0.3.7.jar",
+      "side": "both",
+      "size": 456069,
+      "sha256": "c5b5876952926389c05d9ea5b095b4059cc1129e89fb0ea3997f80829a10a386"
+    },
+    {
+      "path": "mods/GTTweaker-2.3.4.jar",
+      "side": "both",
+      "size": 174673,
+      "sha256": "c65f524ee75ff0b7e483214e9040d9bc32ae54adc64ce739a88b018d73c6f72c"
+    },
+    {
+      "path": "mods/Galacticraft-3.4.37-GTNH.jar",
+      "side": "both",
+      "size": 12317948,
+      "sha256": "80eade0f1b6ee0960d872a1289e7e4ca640df902912339ace3a4778332f0b5ee"
+    },
+    {
+      "path": "mods/GraviSuite-1.7.10-2.0.3-ru.jar",
+      "side": "both",
+      "size": 417535,
+      "sha256": "e3949b2474d502a04afbd81d6ed855e126ee6872601a54eefdd5cf0da59f750e"
+    },
+    {
+      "path": "mods/IC2-Crops-Tools-0.0.2.jar",
+      "side": "both",
+      "size": 18358,
+      "sha256": "2e2cdb5bfe98e2b9e1320a786de29a34c668f310f5aeefa12625bf26c74e838d"
+    },
+    {
+      "path": "mods/IC2NuclearControl-2.4.4a-IIS.jar",
+      "side": "both",
+      "size": 1137425,
+      "sha256": "dc0bb94477fcf5d9dd3ef927d7f8c494de34a77d9802bff3389de835cd585789"
+    },
+    {
+      "path": "mods/InGameInfoXML-1.7.10-2.8.1.82-universal.jar",
+      "side": "client",
+      "size": 330346,
+      "sha256": "a1332303839cf65cdb77335efeeac28133fbc7ead8e8b2e4baedc789c38d0ee8"
+    },
+    {
+      "path": "mods/JABBA-1.5.24.jar",
+      "side": "both",
+      "size": 477832,
+      "sha256": "0cfb7e5cc9f736a99d720e1cf216e8ea33b8febea2a45646fdf0ada31baa5725"
+    },
+    {
+      "path": "mods/LootBags-1.7.10-2.0.17.jar",
+      "side": "both",
+      "size": 186439,
+      "sha256": "2771a4eea995d776ef7cfe033eb7efb68143013156de9b7506c30b26b73727a4"
+    },
+    {
+      "path": "mods/LunatriusCore-1.7.10-1.1.2.21-universal.jar",
+      "side": "both",
+      "size": 57644,
+      "sha256": "e4a3dd27370920b2be108ba7a18efe720a521d4956abb34a8ebf74958ff25f55"
+    },
+    {
+      "path": "mods/Mantle-0.5.4.jar",
+      "side": "both",
+      "size": 192322,
+      "sha256": "6e5c4b0699888b54d81ec9e2a2ac0fbd2905a08766a819b8f823ff3e1bd6b9ee"
+    },
+    {
+      "path": "mods/ModTweaker2-0.9.5.jar",
+      "side": "both",
+      "size": 578158,
+      "sha256": "688091f5c106603558d40f477cef58321596838e0ca8dc9bbc44951271ef780f"
+    },
+    {
+      "path": "mods/MouseTweaks-2.5.4-GTNH.jar",
+      "side": "client",
+      "size": 49712,
+      "sha256": "70aef2ec156a61aaf52ef430165bc4bb0cad27cb279b59542f99844f960df43b"
+    },
+    {
+      "path": "mods/MrTJPCore-1.3.7.jar",
+      "side": "both",
+      "size": 739589,
+      "sha256": "bda0302e180ac34f41d05a872e07a3bfc161b91ac32a53b664104447a0f94726"
+    },
+    {
+      "path": "mods/NEIAddons-1.18.8.jar",
+      "side": "both",
+      "size": 167703,
+      "sha256": "640d4eab1b3dbe85995b30b0eb737aacc1f985df1f779c009ba82f92c3f94b32"
+    },
+    {
+      "path": "mods/NEIIntegration-1.5.3.jar",
+      "side": "both",
+      "size": 159094,
+      "sha256": "dcb47385a4c5cb4e01e1a6464285b581e565dbee0a6d8e4166c6c5b4eb1e53d5"
+    },
+    {
+      "path": "mods/NotEnoughEnergistics-1.7.50.jar",
+      "side": "both",
+      "size": 301053,
+      "sha256": "c7b1e2f3180c7e739980ce153ce84120a3b9bf018b87e3b56f740909e74917b5"
+    },
+    {
+      "path": "mods/NotEnoughItems-2.9.12-GTNH.jar",
+      "side": "both",
+      "size": 1833796,
+      "sha256": "0eda58e87b4e7eb4ecb0f0d4df5dbea2ec8f27a83445e712871296e82a64c0c1"
+    },
+    {
+      "path": "mods/ProjRed-4.12.50-GTNH.jar",
+      "side": "both",
+      "size": 10342159,
+      "sha256": "db2dde71cc9276c62b4c6f131f6155a319633c86419c9c01dca616c3f29dd642"
+    },
+    {
+      "path": "mods/ProjectBlue-1.2.11-GTNH.jar",
+      "side": "both",
+      "size": 256932,
+      "sha256": "ebd4de48e4528a25f547bb2fa1603072a7b4af5469b13167cfaa71f62056f5b1"
+    },
+    {
+      "path": "mods/Railcraft-9.17.36.jar",
+      "side": "both",
+      "size": 3390979,
+      "sha256": "f1dd8875ddc23dd17e59df27ab9d86d0cd3862d7079bdbdfd4da089e4b255d36"
+    },
+    {
+      "path": "mods/ResourceLoader-MC1.7.10-1.3.jar",
+      "side": "client",
+      "size": 13037,
+      "sha256": "3c0c928be271565d79154f3b18cc0d6ed3d3a923107e84078018bb63a6c0387a"
+    },
+    {
+      "path": "mods/SGCraft-1.9.5-mc1.7.10 +fix.jar",
+      "side": "both",
+      "size": 893692,
+      "sha256": "1b68b94d472ded55e84dfc8cf919c93c4d8410cd5e25740e05fdd7ceef71bb49"
+    },
+    {
+      "path": "mods/ServerUtilities-2.4.22.jar",
+      "side": "both",
+      "size": 2026226,
+      "sha256": "882405ff87fb99c8bc744993d7a57e6626db0bca5f6c2a4923df01947383fb47"
+    },
+    {
+      "path": "mods/SpecialMobs-3.7.10.jar",
+      "side": "both",
+      "size": 1096909,
+      "sha256": "9097cc21fe5956cdba704edff7b2b3d38a1b72a401b066f419d435ce25a786ad"
+    },
+    {
+      "path": "mods/Stackie-1.7.10-1.6.0.36-universal.jar",
+      "side": "both",
+      "size": 54245,
+      "sha256": "b4e1792ebfb98d25e16681b68cb9ccfcc7a3c99c6b8eef83b2f97de73a8c4384"
+    },
+    {
+      "path": "mods/TConInventoryTabs-Stub-1.0.0.jar",
+      "side": "client",
+      "size": 5781,
+      "sha256": "1f44dfc5c7f9c5ec935148ae40d9ab77c7950520849f8817c8b056250c6bc667"
+    },
+    {
+      "path": "mods/UniLib-1.2.1+1.7.10-forge.jar",
+      "side": "client",
+      "size": 1674924,
+      "sha256": "4270b8afe1a78f1e62542d48344ed3398e55c348de89837af568a4d25a2e0d22"
+    },
+    {
+      "path": "mods/WAILAPlugins-0.7.2.jar",
+      "side": "both",
+      "size": 69811,
+      "sha256": "28d8be1f352898b94c96ce42a4f1bc4b78fdef4c25211eeab8ab1f4c09653566"
+    },
+    {
+      "path": "mods/Waila-1.19.34.jar",
+      "side": "both",
+      "size": 551945,
+      "sha256": "2eaf6bf08e950369547e93ebea365826b4db4f83d193f9d65441ffff38c5ef9e"
+    },
+    {
+      "path": "mods/WailaHarvestability-1.3.6-GTNH.jar",
+      "side": "both",
+      "size": 30517,
+      "sha256": "f947078e58bb765b79bda0100dfb6388b6dff6c8d1098827240f3204405254aa"
+    },
+    {
+      "path": "mods/YAMCore-0.7.5.jar",
+      "side": "both",
+      "size": 122440,
+      "sha256": "7ff29db5b66525f9b1fab6d52d25e4c9adfe12aec52f5aa425d152599edaf02b"
+    },
+    {
+      "path": "mods/Ztones-1.7.10-2.2.2.jar",
+      "side": "both",
+      "size": 557087,
+      "sha256": "6420fda33493eaadf8a695333fbe5f016935c91d68713c918941a1f7856a0e27"
+    },
+    {
+      "path": "mods/[1.7.10]Treecapitator-universal-2.0.4.jar",
+      "side": "both",
+      "size": 94792,
+      "sha256": "88e1314554b9fb24356d6629b65512c0080c80ae98d9bb275ebdf299ab13241b"
+    },
+    {
+      "path": "mods/ae2fc-1.5.116-gtnh.jar",
+      "side": "both",
+      "size": 851627,
+      "sha256": "ce71695d3ce1c5369cfe5e3af008f86d6a8efa76948a9484ec914214565bd760"
+    },
+    {
+      "path": "mods/angelica-2.2.47.jar",
+      "side": "client",
+      "size": 13160571,
+      "sha256": "bcb2b43fa0da1e203139ceec79112b4a0c44794fbdc9c8c4775ac15775ee2ebe"
+    },
+    {
+      "path": "mods/appliedenergistics2-rv3-beta-1095-GTNH.jar",
+      "side": "both",
+      "size": 5058671,
+      "sha256": "f66e1d5db3496a209f48e6264c566264c50b0f00f071e2a29efc93611696dbea"
+    },
+    {
+      "path": "mods/archaicfix-0.8.2.jar",
+      "side": "both",
+      "size": 293572,
+      "sha256": "cf51b3af5b948ec963c8dbfb26d25340bbb66c71e2c857984183de718e3e2f43"
+    },
+    {
+      "path": "mods/backhand-1.8.18.jar",
+      "side": "both",
+      "size": 154777,
+      "sha256": "da773e8ffcafadc14e69c4019e6be5260d3c99ff74758028207f354846742ac0"
+    },
+    {
+      "path": "mods/bdlib-1.9.4.109-mc1.7.10.jar",
+      "side": "both",
+      "size": 1503184,
+      "sha256": "cdd5d71b919c9c433c5b770f0ff2e721903c0bd4bbba773d7d2d64035bb30fab"
+    },
+    {
+      "path": "mods/bettercrashes-1.4.7-GTNH.jar",
+      "side": "client",
+      "size": 42597,
+      "sha256": "491db116bcf581f381cc544deb77aeb9d1fccafe29cd4397eaff139440c5b354"
+    },
+    {
+      "path": "mods/betterloadingscreen_IIA_1.3.10.jar",
+      "side": "client",
+      "size": 130055,
+      "sha256": "37e5499ecc7f3b237db9e5d2223225d944030580dabaeefdaccabe0a6fac939f"
+    },
+    {
+      "path": "mods/betterp2p-1.4.8.jar",
+      "side": "both",
+      "size": 238077,
+      "sha256": "052c4799312154abf0b53762ce1510cc9e6e8a1c0991c588e906cf7fe6208388"
+    },
+    {
+      "path": "mods/blockrenderer6343-1.4.25.jar",
+      "side": "both",
+      "size": 116728,
+      "sha256": "8608bddf642a8e92ce611ad206464c03c197be3d31c20aa924593f9f9f2315b9"
+    },
+    {
+      "path": "mods/bogosorter-1.3.55-GTNH.jar",
+      "side": "both",
+      "size": 482824,
+      "sha256": "4e1ba13eec8083ae96d41b3ffe4934be840ce51807774732223110dc48919a1e"
+    },
+    {
+      "path": "mods/buildcraft-7.1.65.jar",
+      "side": "both",
+      "size": 2690402,
+      "sha256": "ff03c42d429609d77610236c2902250b7ad4fb29d05048f9f9b242b6f9283ddd"
+    },
+    {
+      "path": "mods/buildcraft-compat-7.1.22.jar",
+      "side": "both",
+      "size": 250770,
+      "sha256": "ef04aec3e13dc5f6b661595e72cb0219cec83951fb949a584fd751ac57c7639b"
+    },
+    {
+      "path": "mods/catwalks-2.4.2-GTNH.jar",
+      "side": "both",
+      "size": 166330,
+      "sha256": "262014f90794de4971a988ce436feb2e9559145e937d273f71554da657d3f079"
+    },
+    {
+      "path": "mods/chisel-2.17.34-GTNH.jar",
+      "side": "both",
+      "size": 7607794,
+      "sha256": "cc8a7af6bb777c96d68f5b4ef0a47fbc11984e91471ce8d66710fb7a6a0bae1f"
+    },
+    {
+      "path": "mods/chiseltones-1.2.0-GTNH.jar",
+      "side": "both",
+      "size": 5291,
+      "sha256": "2ba342849dee538490091a506b87fef63b107af2e672a910f85497b45c092d34"
+    },
+    {
+      "path": "mods/chromatictooltips-1.0.36-GTNH.jar",
+      "side": "client",
+      "size": 243433,
+      "sha256": "d68964d83251e805bb9a19baba43907687ba16e75dc0d2324f76d97f5a562b48"
+    },
+    {
+      "path": "mods/chromatictooltipscompat-1.0.40-GTNH.jar",
+      "side": "client",
+      "size": 139444,
+      "sha256": "cc66d33b1662a6d4f5f1035cc3620fe79fe622a669df0abc79fbd87a85e82a37"
+    },
+    {
+      "path": "mods/chunkapi-mc1.7.10-0.8.4.jar",
+      "side": "both",
+      "size": 473162,
+      "sha256": "054e695ca938f20930fa59a97441df4a192ee10cd2cda77487c51a98ce06f00e"
+    },
+    {
+      "path": "mods/controlling-2.1.10.jar",
+      "side": "client",
+      "size": 66056,
+      "sha256": "8ba7b6d8d0b23aa5efa759bd41751e651dc360c10a09b535b7d2c3ea94b4595b"
+    },
+    {
+      "path": "mods/cosmeticarmorreworked-1.0.7-GTNH.jar",
+      "side": "both",
+      "size": 43218,
+      "sha256": "5663ff8d10f4936b52d82a7f94b69a733ef2ec845d800727b9aaca6600a41ffe"
+    },
+    {
+      "path": "mods/craftingtweaks-1.0.3.jar",
+      "side": "both",
+      "size": 94037,
+      "sha256": "36425fb80523d3f9ff61c686638476de7257e68c4cc2f3ccbec5f7a16aa4346a"
+    },
+    {
+      "path": "mods/defaultworldgenerator-0.5.0.jar",
+      "side": "client",
+      "size": 12618,
+      "sha256": "be52b3d3d6aaee84685ac01e650a7b7a7ba7caa45a9a03c314dd056198c4b8c0"
+    },
+    {
+      "path": "mods/duradisplay-1.4.7.jar",
+      "side": "client",
+      "size": 65876,
+      "sha256": "d9b9bdc02b932a107ad68dfb8eaa96abecd3e8e90302050a75a8567a71974781"
+    },
+    {
+      "path": "mods/endercore-0.5.15.jar",
+      "side": "both",
+      "size": 440736,
+      "sha256": "518d1eb45a02760b45560fdeb3dacf8645f1caccd5cb1b3cb99a85a7807e43c6"
+    },
+    {
+      "path": "mods/endlessids-mc1.7.10-1.7.4.jar",
+      "side": "both",
+      "size": 358400,
+      "sha256": "9be2b3ae458a72f2cdeb3fb30b77d8528a1dcd64ef08fc69720b79335e5ce0d7"
+    },
+    {
+      "path": "mods/esm-legacy-1.7.10-1.1.1.jar",
+      "side": "client",
+      "size": 399795,
+      "sha256": "065f21b2b70cc705c49beb4bc45a9ba2230481906e12a37f93727a351495a2b5"
+    },
+    {
+      "path": "mods/etfuturum-2.6.65-GTNH.jar",
+      "side": "both",
+      "size": 5368300,
+      "sha256": "dc1e1b813cdf783f9fc94216bb46fe007877c0270d52ea71f29ce0e0c86067b5"
+    },
+    {
+      "path": "mods/falsepatternlib-mc1.7.10-1.12.2.jar",
+      "side": "both",
+      "size": 994672,
+      "sha256": "bc92d152b2036324b98df0f4510b76b94826b57610f96177e74387b3f399cf39"
+    },
+    {
+      "path": "mods/findit-1.4.8.jar",
+      "side": "both",
+      "size": 68380,
+      "sha256": "a0b9fad4aed1617a76c553e7a2fcbb0aa2cd4f2ea1c129e8fa97e76aafe6b220"
+    },
+    {
+      "path": "mods/gendustry-1.9.13-GTNH.jar",
+      "side": "both",
+      "size": 2580135,
+      "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
+    },
+    {
+      "path": "mods/gregtech-5.09.55.38-iis.2.jar",
+      "side": "both",
+      "size": 68201593,
+      "sha256": "5a5df9ef6b2c6492a18ab5f289d81ce48270d04e27f050831349fafeaa38cdd7"
+    },
+    {
+      "path": "mods/gtnhlib-0.12.10.jar",
+      "side": "both",
+      "size": 1504468,
+      "sha256": "77e1a9a60680ad4304c65716851741fa95cd1c36336cdfca1770790cfbd6b203"
+    },
+    {
+      "path": "mods/hodgepodge-2.7.221.jar",
+      "side": "both",
+      "size": 1262112,
+      "sha256": "9b0bfb7e84a66387319952d76e6f114d6218a988e04d303965c31efb2165e824"
+    },
+    {
+      "path": "mods/ic2/EJML-core-0.26.jar",
+      "side": "both",
+      "size": 341614,
+      "sha256": "ee7840eb553b850bdb32ed5be6194936f02f2cb2c9b915e4996312ec4a812588"
+    },
+    {
+      "path": "mods/iis-original-recipes-1.0.jar",
+      "side": "both",
+      "size": 5882,
+      "sha256": "7bbfc22aed10d9767dfae68940ca562d570552bbb44b5bcac59a61908e8ee742"
+    },
+    {
+      "path": "mods/industrialcraft-2-2.2.828-experimental.jar",
+      "side": "both",
+      "size": 5633947,
+      "sha256": "de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6"
+    },
+    {
+      "path": "mods/ironchest-1.7.10-6.0.62.742-universal.jar",
+      "side": "both",
+      "size": 158104,
+      "sha256": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b"
+    },
+    {
+      "path": "mods/journeymap-1.7.10-5.2.23-fairplay.jar",
+      "side": "client",
+      "size": 8883623,
+      "sha256": "70ac2f6e5784958e49dc332b974e3d2896c35535400d05011d609d2ad639e936"
+    },
+    {
+      "path": "mods/logisticspipes-1.5.39-GTNH.jar",
+      "side": "both",
+      "size": 2903586,
+      "sha256": "8db7c68d0691bb637618cd069d7be911c5cff29a8b55ae75892a1d29d24c82d9"
+    },
+    {
+      "path": "mods/lwjgl3ify-3.1.0.jar",
+      "side": "both",
+      "size": 8281686,
+      "sha256": "ca1b5a8cbc2312189b722e0352f7eea22247ac8bfc639bdd5de3313071baf0c1"
+    },
+    {
+      "path": "mods/mobsinfo-0.6.2.jar",
+      "side": "both",
+      "size": 493683,
+      "sha256": "852935f5d9e1de9d5f447446f35b8dab6867855d1df902854f6056fd9d94a29d"
+    },
+    {
+      "path": "mods/modernmarkings-0.3.13-1.7.10.jar",
+      "side": "both",
+      "size": 97348,
+      "sha256": "b40ed4b95b143d28b64d895b54dd89adec418af5f599b2787ec6acac9e7d0e28"
+    },
+    {
+      "path": "mods/modularui-1.3.4.jar",
+      "side": "both",
+      "size": 481126,
+      "sha256": "9221b07c9b09725fc4e935cf63e8116751667fe9c0e7a98bd523a6411141b33f"
+    },
+    {
+      "path": "mods/modularui2-2.3.94-1.7.10.jar",
+      "side": "both",
+      "size": 1629422,
+      "sha256": "5fee68e74b5d20eb5b2e8a5de668c74a1975bd0f8a6f463ed2be98844803dfdc"
+    },
+    {
+      "path": "mods/navigator-1.1.10.jar",
+      "side": "both",
+      "size": 153837,
+      "sha256": "fab10ecae96449a75d3049cdd8d12cbf1fb7883763d7b29bdc30e40590227543"
+    },
+    {
+      "path": "mods/netherportalfix-1.4.0.jar",
+      "side": "both",
+      "size": 6609,
+      "sha256": "406ebffcc216a9cde9f503d411239c79ad672a1d634ec32ec7f696aa7405c6b4"
+    },
+    {
+      "path": "mods/overloadedarmorbar-1.1.1.jar",
+      "side": "client",
+      "size": 11416,
+      "sha256": "5a36c261c4149d3079de7e738c7930f1d0081ae87057cab90ae5c19ba49be297"
+    },
+    {
+      "path": "mods/postea-1.2.7.jar",
+      "side": "both",
+      "size": 68278,
+      "sha256": "9ecaf6ff1f14c3f85ac840460db311f0638441809d81d2f1da79f63ed6ce4b1a"
+    },
+    {
+      "path": "mods/rwg2-2.1.3.jar",
+      "side": "both",
+      "size": 471534,
+      "sha256": "1bab3e2ea4518689d03b88e71f3746b988bbe9a05d6613ef0b9cc91495614889"
+    },
+    {
+      "path": "mods/simpleskinbackport-1.0.5-GTNH.jar",
+      "side": "client",
+      "size": 124354,
+      "sha256": "61830183a70fd125b67876c8e0272f5a30b66d7ee98488552f5b993504e83e7d"
+    },
+    {
+      "path": "mods/structurelib-1.4.47.jar",
+      "side": "both",
+      "size": 367947,
+      "sha256": "b434f3fa8be3e3f9d27bbba028a6284654bead5d4a5eb5ada88b5116187b9d90"
+    },
+    {
+      "path": "mods/undergroundBiomes-0.8-beta57-SC.jar",
+      "side": "both",
+      "size": 689324,
+      "sha256": "221179e6f51c41be8fc60b58184e81e26032748fc8c13a2dd84cbbd46d3d028e"
+    },
+    {
+      "path": "mods/visualprospecting-1.5.42.jar",
+      "side": "both",
+      "size": 250390,
+      "sha256": "62698396e3c840668f541032c9d59966c6d3e19cc55d49f41d02e316f0c13672"
+    },
+    {
+      "path": "resourcepacks/GTNH-Faithful-x32.v2.2.0-Reupload.zip",
+      "side": "client",
+      "size": 63112715,
+      "sha256": "2b0863c4c3c31b25ce54d1060a62f0d38af258712951b6a1cef1b988a6b2fbe5"
+    },
+    {
+      "path": "resourcepacks/IIA.Official.v1.19.1.zip",
+      "side": "client",
+      "size": 25922673,
+      "sha256": "f367f30f21b62265b202865a5dce5bb8f05359032c620d87e9e3e1daaecbceff"
+    }
+  ]
+}

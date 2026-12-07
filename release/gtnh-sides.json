@@ -1,0 +1,504 @@
+{
+  "source": "https://github.com/GTNewHorizons/DreamAssemblerXXL/blob/60deb2847879dbc54b474e09df3fac55f89de38b/gtnh-assets.json",
+  "sha256": "4b234935d00f6924afcdca6f2920b6e9260bf79406e7fb043b003eceb0a83612",
+  "matched_files": [
+    {
+      "file": "AppleCore-3.3.13.jar",
+      "project": "AppleCore",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "BaublesExpanded-2.2.27-GTNH.jar",
+      "project": "Baubles-Expanded",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "BetterAchievements-0.3.3.jar",
+      "project": "BetterAchievements",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "BetterBuildersWands-0.13.12-GTNH.jar",
+      "project": "BetterBuildersWands",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "BetterQuesting-3.8.92-GTNH.jar",
+      "project": "BetterQuesting",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "BiblioCraft[v1.11.7][MC1.7.10].jar",
+      "project": "BiblioCraft",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "CoFHCore-[1.7.10]3.1.4-329.jar",
+      "project": "CoFH Core",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "CodeChickenCore-1.4.24.jar",
+      "project": "CodeChickenCore",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "CraftPresence-2.7.1+1.7.10-forge.jar",
+      "project": "Craft-Presence",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "EnderIO-2.10.51.jar",
+      "project": "EnderIO",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "EnderStorage-1.8.9.jar",
+      "project": "EnderStorage",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "FloodLights-1.5.6.jar",
+      "project": "FloodLights",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Forestry-4.11.40.jar",
+      "project": "ForestryMC",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ForgeMultipart-1.7.18.jar",
+      "project": "ForgeMultipart",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ForgeRelocation-0.3.7.jar",
+      "project": "ForgeRelocation",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "GTTweaker-2.3.4.jar",
+      "project": "Minetweaker-Gregtech-5-Addon",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Galacticraft-3.4.37-GTNH.jar",
+      "project": "Galacticraft",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "JABBA-1.5.24.jar",
+      "project": "Jabba",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Mantle-0.5.4.jar",
+      "project": "Mantle",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "MouseTweaks-2.5.4-GTNH.jar",
+      "project": "MouseTweaks",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "MrTJPCore-1.3.7.jar",
+      "project": "MrTJPCore",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "NEIAddons-1.18.8.jar",
+      "project": "neiaddons",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "NEIIntegration-1.5.3.jar",
+      "project": "NEI-Integration",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "NotEnoughEnergistics-1.7.50.jar",
+      "project": "NotEnoughEnergistics",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "NotEnoughItems-2.9.12-GTNH.jar",
+      "project": "NotEnoughItems",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ProjRed-4.12.50-GTNH.jar",
+      "project": "ProjectRed",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ProjectBlue-1.2.11-GTNH.jar",
+      "project": "ProjectBlue",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Railcraft-9.17.36.jar",
+      "project": "Railcraft",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ServerUtilities-2.4.22.jar",
+      "project": "ServerUtilities",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "SpecialMobs-3.7.10.jar",
+      "project": "SpecialMobs",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "UniLib-1.2.1+1.7.10-forge.jar",
+      "project": "UniLib",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "WAILAPlugins-0.7.2.jar",
+      "project": "WAILAPlugins",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Waila-1.19.34.jar",
+      "project": "waila",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "WailaHarvestability-1.3.6-GTNH.jar",
+      "project": "WailaHarvestability",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "YAMCore-0.7.5.jar",
+      "project": "Yamcl",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "Ztones-1.7.10-2.2.2.jar",
+      "project": "Ztones",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "ae2fc-1.5.116-gtnh.jar",
+      "project": "AE2FluidCraft-Rework",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "angelica-2.2.47.jar",
+      "project": "Angelica",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "appliedenergistics2-rv3-beta-1095-GTNH.jar",
+      "project": "Applied-Energistics-2-Unofficial",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "archaicfix-0.8.2.jar",
+      "project": "Archaicfix",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "backhand-1.8.18.jar",
+      "project": "Backhand",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "bettercrashes-1.4.7-GTNH.jar",
+      "project": "BetterCrashes",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "betterp2p-1.4.8.jar",
+      "project": "BetterP2P",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "blockrenderer6343-1.4.25.jar",
+      "project": "BlockRenderer6343",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "bogosorter-1.3.55-GTNH.jar",
+      "project": "InventoryBogoSorter",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "buildcraft-7.1.65.jar",
+      "project": "BuildCraft",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "buildcraft-compat-7.1.22.jar",
+      "project": "BuildCraftCompat",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "catwalks-2.4.2-GTNH.jar",
+      "project": "Catwalks-2",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "chisel-2.17.34-GTNH.jar",
+      "project": "Chisel",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "chiseltones-1.2.0-GTNH.jar",
+      "project": "ChiselTones",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "chromatictooltips-1.0.36-GTNH.jar",
+      "project": "ChromaticTooltips",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "chromatictooltipscompat-1.0.40-GTNH.jar",
+      "project": "ChromaticTooltipsCompat",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "chunkapi-mc1.7.10-0.8.4.jar",
+      "project": "Chunk API",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "controlling-2.1.10.jar",
+      "project": "Controlling",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "cosmeticarmorreworked-1.0.7-GTNH.jar",
+      "project": "CosmeticArmorReworked",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "craftingtweaks-1.0.3.jar",
+      "project": "GregoryTweaksForCrafting",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "defaultworldgenerator-0.5.0.jar",
+      "project": "DefaultWorldGenerator",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "duradisplay-1.4.7.jar",
+      "project": "DuraDisplay",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "endercore-0.5.15.jar",
+      "project": "EnderCore",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "endlessids-mc1.7.10-1.7.4.jar",
+      "project": "EndlessIDs",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "esm-legacy-1.7.10-1.1.1.jar",
+      "project": "Extreme Sound Muffler",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "etfuturum-2.6.65-GTNH.jar",
+      "project": "Et-Futurum-Requiem",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "falsepatternlib-mc1.7.10-1.12.2.jar",
+      "project": "FalsepatternLib",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "findit-1.4.8.jar",
+      "project": "FindIt",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "gendustry-1.9.13-GTNH.jar",
+      "project": "gendustry",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "gtnhlib-0.12.10.jar",
+      "project": "GTNHLib",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "hodgepodge-2.7.221.jar",
+      "project": "Hodgepodge",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "industrialcraft-2-2.2.828-experimental.jar",
+      "project": "Industrial Craft 2",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "journeymap-1.7.10-5.2.23-fairplay.jar",
+      "project": "JourneyMap",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "logisticspipes-1.5.39-GTNH.jar",
+      "project": "LogisticsPipes",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "lwjgl3ify-3.1.0.jar",
+      "project": "lwjgl3ify",
+      "gtnh_side": "BOTH_JAVA9",
+      "iis_side": "both"
+    },
+    {
+      "file": "mobsinfo-0.6.2.jar",
+      "project": "Mobs Info",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "modernmarkings-0.3.13-1.7.10.jar",
+      "project": "ModernMarkings",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "modularui-1.3.4.jar",
+      "project": "ModularUI",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "modularui2-2.3.94-1.7.10.jar",
+      "project": "ModularUI2",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "navigator-1.1.10.jar",
+      "project": "Navigator",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "netherportalfix-1.4.0.jar",
+      "project": "NetherPortalFix",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "overloadedarmorbar-1.1.1.jar",
+      "project": "OverloadedArmorBar",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "postea-1.2.7.jar",
+      "project": "Postea",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "rwg2-2.1.3.jar",
+      "project": "Realistic-World-Gen-2",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "simpleskinbackport-1.0.5-GTNH.jar",
+      "project": "SimpleSkinBackport",
+      "gtnh_side": "CLIENT",
+      "iis_side": "client"
+    },
+    {
+      "file": "structurelib-1.4.47.jar",
+      "project": "StructureLib",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    },
+    {
+      "file": "visualprospecting-1.5.42.jar",
+      "project": "VisualProspecting",
+      "gtnh_side": "BOTH",
+      "iis_side": "both"
+    }
+  ]
+}
