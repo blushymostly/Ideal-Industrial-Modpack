@@ -99,6 +99,14 @@ Shared client entries include Angelica, BetterAchievements, BetterCrashes, Chrom
 ChromaticTooltipsCompat, Controlling, CraftPresence, DuraDisplay, JourneyMap, MouseTweaks,
 OverloadedArmorBar and SimpleSkinBackport. Differences in version/fork are retained, not upgraded automatically.
 
+GTNH client mods not installed in this IIS instance: BeeBetterAtBees-GTNH, Dashboard,
+Default-Configs, DefaultServerList, GTNH-Credits, oauth, PlanNH, Schematica,
+TCNodeTracker, TiC-Tooltips, ToroHealth and TX-Loader. They were not added as part of this comparison.
+
+The client-only IIS list has 20 mods, plus two client resource packs. InGameInfoXML,
+ResourceLoader and TConInventoryTabs-Stub have no corresponding project in this GTNH client list;
+BetterLoadingScreen IIS and the legacy CustomMainMenu have counterparts with different versions/forks.
+
 The source layout and tag-triggered configuration release follow
 [GTNH's repository](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack) and
 [release workflow](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/blob/master/.github/workflows/release-tags.yml).
