@@ -303,8 +303,6 @@ resources/mainmenu/textures/logo1.png
 !tests/
 !tests/**
 !iis-icon.png
-!serverutilities/
-!serverutilities/serverutilities.cfg
 
 # Local state is never pack source.
 /.pack-build/
@@ -324,3 +322,12 @@ resources/mainmenu/textures/logo1.png
 !config/hodgepodgeEarly.properties
 !raw/server/*.sh
 !raw/server/*.bat
+
+# Generated and instance-local root files.
+/GregTech.cfg
+/GregTech.lang.ru
+/bettercrashes-stackdeobfuscator-methods.csv
+/options*.txt
+/settings.rtg
+/serverutilities/
+/restore_flint_tool_quests.py
