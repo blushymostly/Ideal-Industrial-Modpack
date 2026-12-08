@@ -211,18 +211,24 @@ def build(args):
         hashes.append(f"{digest(path.read_bytes())}  {path.name}")
         print(f"Built {path}: {len(files)} files, {path.stat().st_size:,} bytes")
     (args.output / "SHA256SUMS.txt").write_text("\n".join(hashes) + "\n", encoding="utf-8")
+    gregtech_version = next(entry["path"] for entry in lock["files"]
+                            if entry["path"].startswith("mods/gregtech-")).removeprefix("mods/gregtech-").removesuffix(".jar")
     (args.output / "RELEASE_NOTES.md").write_text(
         f"IIS {version}: Minecraft 1.7.10, Forge 10.13.4.1614, Java 21/25.\n\n"
         "- **Prism.zip**: import into Prism Launcher or MultiMC as a new instance.\n"
         "- **Server.zip**: extract into an empty folder, read/accept the Minecraft EULA in eula.txt, then run start.bat or start.sh.\n"
         "- **Configs.zip**: configuration, scripts and resources overlay without mods.\n"
         "- **SHA256SUMS.txt**: archive checksums.\n\n"
-        "Includes GregTech 5.09.55.38-iis.2 and Forgelin 2.1.0-GTNH (required by BetterP2P). "
+        f"Includes GregTech {gregtech_version} and Forgelin 2.1.0-GTNH (required by BetterP2P). "
         "Client/server mod selection follows the pinned GTNH DreamAssemblerXXL reference. "
         "Personal worlds, maps, logs, disabled jars and launcher account/Java-path settings are excluded.\n\n"
-        "This is an alpha pack. The initial dedicated-server smoke test reached the EULA gate on Java 21; "
-        "a full world launch and client GUI test have not been performed. Back up existing instances before updating.\n",
+        "This is an alpha pack. A full gameplay/progression playthrough has not been performed. "
+        "Back up existing instances before updating.\n",
         encoding="utf-8")
+    release_notes = ROOT / "release/notes" / f"{version}.md"
+    if release_notes.is_file():
+        with (args.output / "RELEASE_NOTES.md").open("a", encoding="utf-8") as notes:
+            notes.write("\n" + release_notes.read_text(encoding="utf-8"))
 
 
 def main():
