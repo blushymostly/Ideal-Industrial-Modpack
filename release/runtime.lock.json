@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261208.1/runtime-20261208.1.zip",
-  "sha256": "4a45bd373ac9a8caf6b16be751131990f692d446235aca1f82f68f776d4038ea",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261209.1/runtime-20261209.1.zip",
+  "sha256": "c283f2e9284e48b548329649909cd5c77bca431d644ddc6f9561efd1ae9d822b",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -242,6 +242,12 @@
       "side": "both",
       "size": 167703,
       "sha256": "640d4eab1b3dbe85995b30b0eb737aacc1f985df1f779c009ba82f92c3f94b32"
+    },
+    {
+      "path": "mods/NEICustomDiagram-1.9.3-iis.1.jar",
+      "side": "client",
+      "size": 930052,
+      "sha256": "0fabeb18c1ccfec7f67a81e3d4be8354d98e691d7bd7696c126298a8adc6c4ad"
     },
     {
       "path": "mods/NEIIntegration-1.5.3.jar",
