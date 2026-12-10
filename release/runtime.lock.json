@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261209.1/runtime-20261209.1.zip",
-  "sha256": "c283f2e9284e48b548329649909cd5c77bca431d644ddc6f9561efd1ae9d822b",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261210.1/runtime-20261210.1.zip",
+  "sha256": "a5494f002e32d9fe5a25e855a4469d361b786a7495580eb21446d06b527e088b",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -550,10 +550,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.2-codex-underground-biomes-8-9.2+2294c1b3d0.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.3.jar",
       "side": "both",
-      "size": 68208376,
-      "sha256": "f5a1c1b5686c7afe8971006a0ea8f93d03f01599a6b40886e6d98ec6baff6ed7"
+      "size": 68249686,
+      "sha256": "662b23e45eec93fade46eb44ab75a770afbeef909c36826a4b07659bbafb6d35"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",
