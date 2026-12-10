@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261207.1/runtime-20261207.1.zip",
-  "sha256": "f492c0fe8efc5593556a9d0dab9f76e23f8b8a59514e1ed9ac31846626e341ee",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261210.1/runtime-20261210.1.zip",
+  "sha256": "a5494f002e32d9fe5a25e855a4469d361b786a7495580eb21446d06b527e088b",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -242,6 +242,12 @@
       "side": "both",
       "size": 167703,
       "sha256": "640d4eab1b3dbe85995b30b0eb737aacc1f985df1f779c009ba82f92c3f94b32"
+    },
+    {
+      "path": "mods/NEICustomDiagram-1.9.3-iis.1.jar",
+      "side": "client",
+      "size": 930052,
+      "sha256": "0fabeb18c1ccfec7f67a81e3d4be8354d98e691d7bd7696c126298a8adc6c4ad"
     },
     {
       "path": "mods/NEIIntegration-1.5.3.jar",
@@ -544,10 +550,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.2.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.3.jar",
       "side": "both",
-      "size": 68201593,
-      "sha256": "5a5df9ef6b2c6492a18ab5f289d81ce48270d04e27f050831349fafeaa38cdd7"
+      "size": 68249686,
+      "sha256": "662b23e45eec93fade46eb44ab75a770afbeef909c36826a4b07659bbafb6d35"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",
