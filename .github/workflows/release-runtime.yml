@@ -45,10 +45,19 @@ jobs:
           done
           echo "GregTech release asset did not become available" >&2
           exit 1
+      - name: Download the previous published Prism archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          base_tag=$(jq -er '.base_pack_tag' release/runtime-source.json)
+          [[ "$base_tag" =~ ^[0-9][A-Za-z0-9._+-]*$ ]]
+          prism="IIS-$base_tag-Prism.zip"
+          gh release download "$base_tag" --repo "$GITHUB_REPOSITORY" --pattern "$prism" --dir .runtime
+          echo "BASE_PRISM=.runtime/$prism" >> "$GITHUB_ENV"
       - name: Build and verify the runtime snapshot
         run: |
           python .github/scripts/rebuild_runtime.py --runtime-tag "$RUNTIME_TAG" \
-            --repository "$GITHUB_REPOSITORY" --gregtech "$GREGTECH_JAR" --output .runtime
+            --repository "$GITHUB_REPOSITORY" --gregtech "$GREGTECH_JAR" --base-prism "$BASE_PRISM" --output .runtime
       - name: Publish the snapshot and lock file
         shell: bash
         run: |

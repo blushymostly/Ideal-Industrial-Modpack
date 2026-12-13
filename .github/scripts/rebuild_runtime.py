@@ -21,20 +21,25 @@ def rebuild(args):
         )
     )
     validate_lock(base_lock)
-    archive_bytes = (
-        args.base_runtime.read_bytes()
-        if args.base_runtime
-        else fetch(base_lock["url"], base_lock["sha256"])
-    )
-    if digest(archive_bytes) != base_lock["sha256"]:
-        raise ValueError("Base snapshot checksum mismatch")
-    with zipfile.ZipFile(io.BytesIO(archive_bytes)) as archive:
-        if sorted(archive.namelist()) != sorted(e["path"] for e in base_lock["files"]):
+    if args.base_prism:
+        base_archive = args.base_prism
+    else:
+        archive_bytes = (
+            args.base_runtime.read_bytes()
+            if args.base_runtime
+            else fetch(base_lock["url"], base_lock["sha256"])
+        )
+        if digest(archive_bytes) != base_lock["sha256"]:
+            raise ValueError("Base snapshot checksum mismatch")
+        base_archive = io.BytesIO(archive_bytes)
+    with zipfile.ZipFile(base_archive) as archive:
+        if not args.base_prism and sorted(archive.namelist()) != sorted(e["path"] for e in base_lock["files"]):
             raise ValueError("Base snapshot inventory does not match the lock")
         files = {}
         for entry in base_lock["files"]:
             name = entry["path"]
-            data = archive.read(name)
+            member = ".minecraft/" + name if args.base_prism and not name.startswith("libraries/") else name
+            data = archive.read(member)
             if len(data) != entry["size"] or digest(data) != entry["sha256"]:
                 raise ValueError(f"Base snapshot checksum mismatch: {name}")
             files[name] = data
@@ -71,5 +76,7 @@ if __name__ == "__main__":
     parser.add_argument("--repository", required=True)
     parser.add_argument("--gregtech", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--base-runtime", type=Path)
+    base = parser.add_mutually_exclusive_group()
+    base.add_argument("--base-runtime", type=Path)
+    base.add_argument("--base-prism", type=Path)
     rebuild(parser.parse_args())
