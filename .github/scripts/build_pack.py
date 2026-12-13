@@ -222,7 +222,7 @@ def build(args):
         f"Includes GregTech {gregtech_version} and Forgelin 2.1.0-GTNH (required by BetterP2P). "
         "Client/server mod selection follows the pinned GTNH DreamAssemblerXXL reference. "
         "Personal worlds, maps, logs, disabled jars and launcher account/Java-path settings are excluded.\n\n"
-        "This is an alpha pack. A full gameplay/progression playthrough has not been performed. "
+        "This build targets new worlds. Full progression in survival has not been verified. "
         "Back up existing instances before updating.\n",
         encoding="utf-8")
     release_notes = ROOT / "release/notes" / f"{version}.md"
