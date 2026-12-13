@@ -1,0 +1,58 @@
+name: Release runtime snapshot
+
+on:
+  push:
+    tags: ['runtime-*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: runtime-release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUNTIME_TAG: ${{ github.ref_name }}
+      GREGTECH_REPOSITORY: blushymostly/GT5-Unofficial-II
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Download the GregTech release built by Actions
+        shell: bash
+        run: |
+          set -euo pipefail
+          gregtech_tag=$(jq -er '.gregtech_tag' release/runtime-source.json)
+          [[ "$gregtech_tag" =~ ^[0-9][A-Za-z0-9._+-]*$ ]]
+          jar="gregtech-$gregtech_tag.jar"
+          mkdir -p .runtime
+          for attempt in {1..60}; do
+            if gh release download "$gregtech_tag" --repo "$GREGTECH_REPOSITORY" \
+                --pattern "$jar" --dir .runtime --clobber; then
+              echo "GREGTECH_JAR=.runtime/$jar" >> "$GITHUB_ENV"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "GregTech release asset did not become available" >&2
+          exit 1
+      - name: Build and verify the runtime snapshot
+        run: |
+          python .github/scripts/rebuild_runtime.py --runtime-tag "$RUNTIME_TAG" \
+            --repository "$GITHUB_REPOSITORY" --gregtech "$GREGTECH_JAR" --output .runtime
+      - name: Publish the snapshot and lock file
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "$RUNTIME_TAG" ".runtime/$RUNTIME_TAG.zip" .runtime/runtime.lock.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "IIS runtime $RUNTIME_TAG" \
+            --notes "Pinned dependencies for the IIS archive builder. The matching runtime.lock.json records the SHA-256 of every file."
