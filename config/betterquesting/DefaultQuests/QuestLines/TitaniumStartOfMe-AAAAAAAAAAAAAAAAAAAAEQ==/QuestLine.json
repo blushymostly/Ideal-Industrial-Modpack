@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "WTF? Are you still alive? And still want to continue? Here are a few more tasks which may lead you to ME network from Applied Energistics 2. This is an amazing technology that allows you to keep your items in an almost endless storage. And moreover, it will greatly help you with preparing an automatic system of ore processing. And finally - it will provide you a possibility to setup auto craft, which then can be started with a few mouse clicks.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 11028,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.metaitem.01"
+      },
+      "name:8": "Titanium & Start of ME",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 17
+}

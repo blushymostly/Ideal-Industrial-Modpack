@@ -177,13 +177,13 @@ AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:42>, <gregtech:gt.meta
 AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:43>, <gregtech:gt.metaitem.01:2020>, <minecraft:glowstone_dust> * 8, 400, 30);
 
 // Electrotine Dust = gold silver redstone
-Mixer.addRecipe(<ProjRed|Core:projectred.core.part:56> * 3, [<gregtech:gt.metaitem.01:2303>, <minecraft:redstone>], 300, 8);
+Mixer.addRecipe(<gregtech:gt.metaitem.01:2812> * 3, [<gregtech:gt.metaitem.01:2303>, <minecraft:redstone>], 300, 8);
 
 // Electrotine Iron Compound
-AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:57>, <minecraft:iron_ingot>, <ProjRed|Core:projectred.core.part:56> * 8, 400, 30);
+AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:57>, <minecraft:iron_ingot>, <gregtech:gt.metaitem.01:2812> * 8, 400, 30);
 
 // Electrotine Silicon Compound
-AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:58>, <gregtech:gt.metaitem.01:2020>, <ProjRed|Core:projectred.core.part:56> * 8, 400, 30);
+AlloySmelter.addRecipe(<ProjRed|Core:projectred.core.part:58>, <gregtech:gt.metaitem.01:2020>, <gregtech:gt.metaitem.01:2812> * 8, 400, 30);
 
 // Data Card
 Assembler.addRecipe(<ProjRed|Core:projectred.core.datacard>, <gregtech:gt.metaitem.01:20879>, <gregtech:gt.integrated_circuit:1> * 0, <liquid:molten.redstone> * 288, 200, 16);

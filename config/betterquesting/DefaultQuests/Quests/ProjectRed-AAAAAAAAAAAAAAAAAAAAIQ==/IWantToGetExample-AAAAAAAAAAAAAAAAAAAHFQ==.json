@@ -1,0 +1,269 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 1812
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "If you want, you can get an example of IC Blueprint with ready logic to control your energy generators such as Large Boler. On the down side is input for analog redstone signal. You should place this side to the battery buffer side with attached Energy Detector cover. In the example Blueprint settings will read the power of emitted redstone signal of Energy Detector and depending on that will send (or will not) out  a signal to turn on your generators. The range currently set between 6% and 100%. It means that if an energy level in your battery buffer will reduce lower than 6% it will start to emit signal out until your buffer charged up to 100%. NOTE, that after you set an Energy Detector on your battery buffer you have to set on it the config named \"Normal Electricity Storage (Including Batteries)\". Only in this mode it will works fine in pair with IC Gate contained this logic.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "ProjRed|Core:projectred.core.wiredebugger"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "I want to get example",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "partySingleReward:1": 0,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 1813,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "ProjRed|Fabrication:projectred.fabrication.icblueprint",
+          "tag:10": {
+            "icdata:10": {
+              "iost:11": [
+                -2147483647,
+                0,
+                0,
+                0
+              ],
+              "name:8": "6%-100% EU",
+              "parts:9": {
+                "0:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -1,
+                  "xpos:1": 7,
+                  "ypos:1": 13
+                },
+                "10:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -8,
+                  "xpos:1": 7,
+                  "ypos:1": 6
+                },
+                "11:10": {
+                  "connMap:1": 6,
+                  "id:1": 3,
+                  "signal:1": 0,
+                  "xpos:1": 6,
+                  "ypos:1": 14
+                },
+                "12:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -9,
+                  "xpos:1": 7,
+                  "ypos:1": 5
+                },
+                "13:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -12,
+                  "xpos:1": 7,
+                  "ypos:1": 2
+                },
+                "14:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -13,
+                  "xpos:1": 7,
+                  "ypos:1": 1
+                },
+                "15:10": {
+                  "connMap:1": 11,
+                  "id:1": 8,
+                  "orient:1": 0,
+                  "schedTime:4": -1,
+                  "shape:1": 2,
+                  "state2:1": 8,
+                  "state:1": 16,
+                  "subID:1": 15,
+                  "xpos:1": 7,
+                  "ypos:1": 14
+                },
+                "16:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -4,
+                  "xpos:1": 7,
+                  "ypos:1": 10
+                },
+                "17:10": {
+                  "connMap:1": 1,
+                  "freq:1": 15,
+                  "id:1": 6,
+                  "orient:1": 2,
+                  "schedTime:4": -1,
+                  "shape:1": 0,
+                  "state:1": 0,
+                  "subID:1": 1,
+                  "xpos:1": 8,
+                  "ypos:1": 15
+                },
+                "18:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -5,
+                  "xpos:1": 7,
+                  "ypos:1": 9
+                },
+                "1:10": {
+                  "connMap:1": 1,
+                  "freq:1": 1,
+                  "id:1": 6,
+                  "orient:1": 2,
+                  "schedTime:4": -1,
+                  "shape:1": 0,
+                  "state:1": 0,
+                  "subID:1": 1,
+                  "xpos:1": 6,
+                  "ypos:1": 15
+                },
+                "2:10": {
+                  "connMap:1": 12,
+                  "id:1": 3,
+                  "signal:1": 0,
+                  "xpos:1": 8,
+                  "ypos:1": 14
+                },
+                "3:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -3,
+                  "xpos:1": 7,
+                  "ypos:1": 11
+                },
+                "4:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -11,
+                  "xpos:1": 7,
+                  "ypos:1": 3
+                },
+                "5:10": {
+                  "connMap:1": 4,
+                  "id:1": 6,
+                  "orient:1": 0,
+                  "schedTime:4": -1,
+                  "shape:1": 1,
+                  "state:1": 20,
+                  "subID:1": 0,
+                  "xpos:1": 7,
+                  "ypos:1": 0
+                },
+                "6:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -10,
+                  "xpos:1": 7,
+                  "ypos:1": 4
+                },
+                "7:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -7,
+                  "xpos:1": 7,
+                  "ypos:1": 7
+                },
+                "8:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -2,
+                  "xpos:1": 7,
+                  "ypos:1": 12
+                },
+                "9:10": {
+                  "connMap:1": 5,
+                  "id:1": 3,
+                  "signal:1": -6,
+                  "xpos:1": 7,
+                  "ypos:1": 8
+                }
+              },
+              "sh:1": 16,
+              "sw:1": 16
+            },
+            "ich:1": 16,
+            "icname:8": "6%-100% EU",
+            "icw:1": 16
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32000,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 1,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "ProjRed|Fabrication:projectred.fabrication.icblueprint"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

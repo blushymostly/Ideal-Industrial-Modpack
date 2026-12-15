@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "This quests chain will show you how to get rid of boring manual digging.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 174,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.metatool.01"
+      },
+      "name:8": "Cmb.Engine, L.Turb., ODP",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 18
+}

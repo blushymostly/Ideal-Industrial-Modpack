@@ -72,7 +72,8 @@ def write_zip(path, files):
 def tracked_sources(root=ROOT):
     result = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     return {name: (root / name).read_bytes() for name in result
-            if name and safe_path(name).parts[0] in SOURCE_DIRS and (root / name).is_file()}
+            if name and (safe_path(name).parts[0] in SOURCE_DIRS or name == "GregTech_ru_RU.lang")
+            and ".bak" not in name and (root / name).is_file()}
 
 
 def snapshot(args):

@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "Here you will find all you need to craft a Fusion Reactor. The hardest part is to obtain a block of nether star.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:nether_star"
+      },
+      "name:8": "N. Star & Fusion Reactor",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 12
+}

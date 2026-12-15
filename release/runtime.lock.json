@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261213.3/runtime-20261213.3.zip",
-  "sha256": "b59d1967753c889d7f54b4081d723d7fae5e1bb6c4cacf6e9df3c60f0ccec871",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261216.2/runtime-20261216.2.zip",
+  "sha256": "f939c6c78152f7e4d7f548bbb81dc57c13808ba141659493a3c842864121d725",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -550,10 +550,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.6.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.9.jar",
       "side": "both",
-      "size": 68270799,
-      "sha256": "77fba10bfd06e5d6bc9b41420ae7a3d6542b81211d863a3eaf03d0f27cca6c83"
+      "size": 68273406,
+      "sha256": "7ee709f31e4c1b638cd1b725c1b6baf3ed2d0925acc03d32f376a0d15e9e91c8"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",
@@ -562,10 +562,10 @@
       "sha256": "77e1a9a60680ad4304c65716851741fa95cd1c36336cdfca1770790cfbd6b203"
     },
     {
-      "path": "mods/hodgepodge-2.7.221.jar",
+      "path": "mods/hodgepodge-2.7.229.jar",
       "side": "both",
-      "size": 1262112,
-      "sha256": "9b0bfb7e84a66387319952d76e6f114d6218a988e04d303965c31efb2165e824"
+      "size": 1353792,
+      "sha256": "5790ca88520a4e006709c9cebddf7eb5db2d686efca13c67beabae45e56c7b6b"
     },
     {
       "path": "mods/ic2/EJML-core-0.26.jar",

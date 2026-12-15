@@ -1,0 +1,269 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 632
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Just go the nether and find the nether fortress. There you have to find the \"Skeleton\" - it looks like nig... hmmm... black, and with sword instead of bow. You shouldn't to kill him or even hit him. You target is use the empty Soul Vial on him by RMB to catch him.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "EnderIO:itemSoulVessel",
+        "tag:10": {
+          "AbsorptionAmount:5": 0.0,
+          "Air:2": 300,
+          "AttackTime:2": 0,
+          "Attributes:9": {
+            "0:10": {
+              "Base:6": 20.0,
+              "Name:8": "generic.maxHealth"
+            },
+            "1:10": {
+              "Base:6": 0.0,
+              "Name:8": "generic.knockbackResistance"
+            },
+            "2:10": {
+              "Base:6": 0.25,
+              "Name:8": "generic.movementSpeed"
+            },
+            "3:10": {
+              "Base:6": 16.0,
+              "Modifiers:9": {
+                "0:10": {
+                  "Amount:6": -0.03529122324244204,
+                  "Name:8": "Random spawn bonus",
+                  "Operation:3": 1,
+                  "UUIDLeast:4": -5868305401761559000,
+                  "UUIDMost:4": 15350505614830
+                }
+              },
+              "Name:8": "generic.followRange"
+            },
+            "4:10": {
+              "Base:6": 4.0,
+              "Name:8": "generic.attackDamage"
+            }
+          },
+          "CanPickUpLoot:1": 0,
+          "CustomName:8": "\"\"",
+          "CustomNameVisible:1": 0,
+          "DeathTime:2": 0,
+          "Dimension:3": -1,
+          "DropChances:9": {
+            "0:5": 0.085,
+            "1:5": 0.085,
+            "2:5": 0.085,
+            "3:5": 0.085,
+            "4:5": 0.085
+          },
+          "Equipment:9": {
+            "0:10": {
+              "Count:1": 1,
+              "Damage:2": 0,
+              "id:2": 272
+            },
+            "1:10": {},
+            "2:10": {},
+            "3:10": {},
+            "4:10": {}
+          },
+          "FallDistance:5": 0.0,
+          "Fire:2": -1,
+          "ForgeData:10": {},
+          "HealF:5": 20.0,
+          "Health:2": 20,
+          "HurtTime:2": 0,
+          "Invulnerable:1": 0,
+          "Leashed:1": 0,
+          "Motion:9": {
+            "0:6": -0.008750859118031707,
+            "1:6": -0.0784000015258789,
+            "2:6": 0.006714784880036996
+          },
+          "OnGround:1": 1,
+          "PersistenceRequired:1": 0,
+          "PortalCooldown:3": 0,
+          "Pos:9": {
+            "0:6": 133.46085743109035,
+            "1:6": 68.0,
+            "2:6": -199.34607180972563
+          },
+          "Rotation:9": {
+            "0:5": 357.45163,
+            "1:5": 0.0
+          },
+          "SkeletonType:1": 1,
+          "UUIDLeast:4": -1067702498891457500,
+          "UUIDMost:4": 15328556013089,
+          "id:8": "Skeleton"
+        }
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Soul Vial (full)",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "partySingleReward:1": 0,
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questIDHigh:4": 0,
+  "questIDLow:4": 626,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 7,
+          "Damage:2": 32000,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "EnderIO:itemSoulVessel",
+          "tag:10": {
+            "AbsorptionAmount:5": 0.0,
+            "Air:2": 300,
+            "AttackTime:2": 0,
+            "Attributes:9": {
+              "0:10": {
+                "Base:6": 20.0,
+                "Name:8": "generic.maxHealth"
+              },
+              "1:10": {
+                "Base:6": 0.0,
+                "Name:8": "generic.knockbackResistance"
+              },
+              "2:10": {
+                "Base:6": 0.25,
+                "Name:8": "generic.movementSpeed"
+              },
+              "3:10": {
+                "Base:6": 16.0,
+                "Modifiers:9": {
+                  "0:10": {
+                    "Amount:6": -0.013051873825744135,
+                    "Name:8": "Random spawn bonus",
+                    "Operation:3": 1,
+                    "UUIDLeast:4": -3644490044223827000,
+                    "UUIDMost:4": 3281571645128
+                  }
+                },
+                "Name:8": "generic.followRange"
+              },
+              "4:10": {
+                "Base:6": 4.0,
+                "Name:8": "generic.attackDamage"
+              }
+            },
+            "CanPickUpLoot:1": 0,
+            "CustomName:8": "\"\"",
+            "CustomNameVisible:1": 0,
+            "DeathTime:2": 0,
+            "Dimension:3": -1,
+            "DropChances:9": {
+              "0:5": 0.085,
+              "1:5": 0.085,
+              "2:5": 0.085,
+              "3:5": 0.085,
+              "4:5": 0.085
+            },
+            "Equipment:9": {
+              "0:10": {
+                "Count:1": 1,
+                "Damage:2": 0,
+                "id:2": 272
+              },
+              "1:10": {},
+              "2:10": {},
+              "3:10": {},
+              "4:10": {}
+            },
+            "FallDistance:5": 0.0,
+            "Fire:2": -1,
+            "ForgeData:10": {},
+            "HealF:5": 20.0,
+            "Health:2": 20,
+            "HurtTime:2": 0,
+            "Invulnerable:1": 0,
+            "Leashed:1": 0,
+            "Motion:9": {
+              "0:6": -0.09955478794097807,
+              "1:6": -0.0784000015258789,
+              "2:6": 0.024193132520949012
+            },
+            "OnGround:1": 1,
+            "PersistenceRequired:1": 0,
+            "PortalCooldown:3": 0,
+            "Pos:9": {
+              "0:6": 909.8914404933298,
+              "1:6": 60.0,
+              "2:6": -149.4575761772082
+            },
+            "Rotation:9": {
+              "0:5": -300.15836,
+              "1:5": 8.053342
+            },
+            "SkeletonType:1": 1,
+            "UUIDLeast:4": 4113401164354941000,
+            "UUIDMost:4": 3281571547795,
+            "id:8": "Skeleton"
+          }
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}
