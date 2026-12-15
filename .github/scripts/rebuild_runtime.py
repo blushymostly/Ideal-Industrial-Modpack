@@ -1,4 +1,4 @@
-"""Replace GregTech in a verified runtime snapshot, preserving all other locked files."""
+"""Update GregTech and Hodgepodge in a verified runtime snapshot, preserving all other locked files."""
 
 import argparse
 import io
@@ -55,6 +55,17 @@ def rebuild(args):
     data = args.gregtech.read_bytes()
     files[name] = data
     previous.update(path=name, size=len(data), sha256=digest(data))
+    hp = source["hodgepodge"]
+    version = hp["version"]
+    name = f"mods/hodgepodge-{version}.jar"
+    old_hp, = (e for e in base_lock["files"] if e["path"].startswith("mods/hodgepodge-"))
+    data = fetch(
+        f"https://github.com/GTNewHorizons/Hodgepodge/releases/download/{version}/hodgepodge-{version}.jar",
+        hp["sha256"], cache=ROOT / ".pack-cache/extra" / hp["sha256"],
+    )
+    del files[old_hp["path"]]
+    files[name] = data
+    old_hp.update(path=name, size=len(data), sha256=hp["sha256"])
     archive_path = args.output / f"{args.runtime_tag}.zip"
     write_zip(archive_path, files)
     base_lock["files"].sort(key=lambda entry: entry["path"])
