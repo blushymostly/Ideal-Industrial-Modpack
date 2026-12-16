@@ -244,6 +244,9 @@ recipes.addShaped(TunnelBore, [
 	[hhammer, <Railcraft:cart.track.layer>, wrench]]);
 	
 // Coke Oven to LV age
+// OP sand + iron/plate → 6 crafts (slime / fireclay) and vanilla Railcraft brick+sand paths are
+// cleared in GregTech IISRailcraftRecipes, which also registers hammer + iron-rod + dust table crafts.
+// Do not recipes.remove(cokeOven) here — that would delete the GT NOT_REMOVABLE hammer crafts.
 NEI.overrideName(wetCokeBrick, "Wet Coke Oven Brick");
 wetCokeBrick.displayName = "Wet Coke Oven Brick";
 
@@ -251,7 +254,14 @@ recipes.remove(wetCokeBrick);
 mods.chisel.Groups.removeVariation(wetCokeBrick);
 Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 16);
 
-recipes.remove(cokeOven);
+// Belt-and-suspenders: strip any remaining removable OP / vanilla shaped crafts.
+recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:slimeball>, <ore:ingotIron>], [sand, sand, sand]]);
+recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:dustFireclay>, <ore:plateIron>], [sand, sand, sand]]);
+recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:dustFireclay>, <ore:ingotIron>], [sand, sand, sand]]);
+recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:slimeball>, <ore:plateIron>], [sand, sand, sand]]);
+recipes.removeShaped(cokeOven, [["ingotBrick", sand, "ingotBrick"], [sand, "ingotBrick", sand], ["ingotBrick", sand, "ingotBrick"]]);
+recipes.removeShaped(cokeOven, [[null, wetCokeBrick, null], [null, sand, null], [null, wetCokeBrick, null]]);
+
 furnace.addRecipe(cokeOven, wetCokeBrick);
 
 recipes.remove(<Railcraft:stair>);
