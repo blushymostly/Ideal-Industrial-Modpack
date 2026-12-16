@@ -72,7 +72,8 @@ def write_zip(path, files):
 def tracked_sources(root=ROOT):
     result = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     return {name: (root / name).read_bytes() for name in result
-            if name and safe_path(name).parts[0] in SOURCE_DIRS and (root / name).is_file()}
+            if name and (safe_path(name).parts[0] in SOURCE_DIRS or name == "GregTech_ru_RU.lang")
+            and ".bak" not in name and (root / name).is_file()}
 
 
 def snapshot(args):
@@ -252,7 +253,7 @@ def build(args):
         f"Includes GregTech {gregtech_version} and Forgelin 2.1.0-GTNH (required by BetterP2P). "
         "Client/server mod selection follows the pinned GTNH DreamAssemblerXXL reference. "
         "Personal worlds, maps, logs, disabled jars and launcher account/Java-path settings are excluded.\n\n"
-        "This is an alpha pack. A full gameplay/progression playthrough has not been performed. "
+        "This build targets new worlds. Full progression in survival has not been verified. "
         "Back up existing instances before updating.\n",
         encoding="utf-8")
     release_notes = ROOT / "release/notes" / f"{version}.md"

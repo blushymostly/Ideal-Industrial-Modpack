@@ -62,10 +62,11 @@ recipes.addShaped(chestIron, [
 	[plateIron, plateIron, plateIron]]);
 
 
-//recipes.addShaped(chestIron, [
-//	[plateIron, paneGlass, plateIron],
-//	[paneGlass, chestCopper, paneGlass],
-//	[plateIron, paneGlass, plateIron]]);
+// Use a full ring for both cross-tier paths to balance arc furnace recycling.
+recipes.addShaped(chestIron, [
+	[plateIron, plateIron, plateIron],
+	[plateIron, chestCopper, plateIron],
+	[plateIron, plateIron, plateIron]]);
 
 
 recipes.addShaped(chestSilver, [
@@ -76,6 +77,11 @@ recipes.addShaped(chestSilver, [
 recipes.addShaped(chestGold, [
 	[plateGold, plateGold, plateGold],
 	[plateGold, chestIron, plateGold],
+	[plateGold, plateGold, plateGold]]);
+
+recipes.addShaped(chestGold, [
+	[plateGold, plateGold, plateGold],
+	[plateGold, chestSilver, plateGold],
 	[plateGold, plateGold, plateGold]]);
 
 recipes.addShaped(chestDiamond, [
@@ -113,10 +119,10 @@ recipes.addShaped(upgWoodIron, [
 
 
 recipes.removeShaped(upgCopperIron);
-//recipes.addShaped(upgCopperIron, [
-//	[plateIron, paneGlass, plateIron],
-//	[paneGlass, plateCopper, paneGlass],
-//	[plateIron, paneGlass, plateIron]]);
+recipes.addShaped(upgCopperIron, [
+	[plateIron, plateIron, plateIron],
+	[plateIron, plateCopper, plateIron],
+	[plateIron, plateIron, plateIron]]);
 
 
 recipes.removeShaped(upgCopperSilver);
@@ -132,10 +138,10 @@ recipes.addShaped(upgIronGold, [
 	[plateGold, plateGold, plateGold]]);
 
 recipes.removeShaped(upgSilverGold);
-//recipes.addShaped(upgSilverGold, [
-//	[plateGold, paneGlass, plateGold],
-//	[paneGlass, plateSilver, paneGlass],
-//	[plateGold, paneGlass, plateGold]]);
+recipes.addShaped(upgSilverGold, [
+	[plateGold, plateGold, plateGold],
+	[plateGold, plateSilver, plateGold],
+	[plateGold, plateGold, plateGold]]);
 
 recipes.removeShaped(upgGoldDiamond);
 recipes.addShaped(upgGoldDiamond, [

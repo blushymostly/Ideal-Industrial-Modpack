@@ -1,4 +1,8 @@
 // IIS by Sapient
+// GTNH-style simplified Railcraft multiblock crafts (water tanks, boiler tanks,
+// steam engines, rolling machine, steam oven, rock crusher, blast-furnace bricks,
+// and tank valves without CoreMod bars) are registered in GregTech:
+// gregtech.common.iis.IISRailcraftRecipes (+ AssemblerRecipes.withRailcraft).
 import mods.nei.NEI;
 import mods.gregtech.Mixer;
 import mods.forestry.Carpenter;
@@ -33,6 +37,7 @@ var railReinforced = <Railcraft:part.rail:4>;
 var railStandard = <Railcraft:part.rail>;
 var woodenTie = <Railcraft:part.tie>;
 var cokeOven = <Railcraft:machine.alpha:7>;
+var waterTank = <Railcraft:machine.alpha:14>;
 var dustClay = <gregtech:gt.metaitem.01:2805>;
 var sand = <minecraft:sand>;
 var water = <liquid:water>;
@@ -243,7 +248,9 @@ recipes.addShaped(TunnelBore, [
 	[BoilerHP, Locomotive, BoilerHP],
 	[hhammer, <Railcraft:cart.track.layer>, wrench]]);
 	
-// Coke Oven to LV age
+// Coke Oven — GregTech multiblock is the progression path (IISCokeOvenRecipes).
+// Wipe Railcraft coke-oven brick crafts; wet sandy brick smelts to GT coke oven brick.
+// Do NOT furnace.remove(cokeOven): RC machine.alpha:7 never had a furnace recipe → MT warning.
 NEI.overrideName(wetCokeBrick, "Wet Coke Oven Brick");
 wetCokeBrick.displayName = "Wet Coke Oven Brick";
 
@@ -252,7 +259,17 @@ mods.chisel.Groups.removeVariation(wetCokeBrick);
 Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 16);
 
 recipes.remove(cokeOven);
-furnace.addRecipe(cokeOven, wetCokeBrick);
+NEI.hide(cokeOven);
+// Items are registered by GregTech as gregtech:CokeOvenBrick (dreamcraft textures for Faithful).
+// Do not use <dreamcraft:…> — dreamcraft mod is not loaded and MT cannot resolve it.
+furnace.addRecipe(<gregtech:CokeOvenBrick>, wetCokeBrick);
+
+// Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
+// Assembler routes stay in GregTech IISRailcraftRecipes.
+recipes.remove(waterTank);
+recipes.addShaped(waterTank, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickIron>, hhammer, <ore:stickIron>], [<ore:plankWood>, <IC2:itemHarz>, <ore:plankWood>]]);
+recipes.addShaped(waterTank * 2, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickIron>, hhammer, <ore:stickIron>], [<ore:plankWood>, <ore:dustRubber>, <ore:plankWood>]]);
+recipes.addShaped(waterTank * 4, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickWroughtIron>, hhammer, <ore:stickWroughtIron>], [<ore:plankWood>, <ore:dustRubber>, <ore:plankWood>]]);
 
 recipes.remove(<Railcraft:stair>);
 recipes.remove(<Railcraft:wall.alpha:1>);

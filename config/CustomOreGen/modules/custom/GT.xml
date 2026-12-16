@@ -67,29 +67,20 @@
 			<Biome name='.*'/>
 		</VeinsPreset>
 	
+		<!-- GregTech stone-hosted natural small ores use metadata 24000 + material ID. -->
 		<IfNotChoice name='ifCassiterite' value='false'> 
 			<Veins name='Cassiterite' inherits='Mountains' wireframeColor='0xFF400000'>
-				<OreBlock block='gregtech:gt.blockores'
-					nbt='{m:16824, n:1, id:"GT_TileEntity_Ores"}'
-					weight='0.2'/> <!-- Small Cassiterite Ore -->
-				<OreBlock block='gregtech:gt.blockores'
-					nbt='{m:16057, n:1, id:"GT_TileEntity_Ores"}'
-					weight='0.8'/> <!-- Small Tin Ore -->
+				<OreBlock block='gregtech:gt.blockores2:24824' weight='0.2'/> <!-- Small Cassiterite Ore -->
+				<OreBlock block='gregtech:gt.blockores2:24057' weight='0.8'/> <!-- Small Tin Ore -->
 				<Setting name='OreDensity' avg='0.3'/>
 			</Veins>
 		</IfNotChoice> 	
 		
 		<IfNotChoice name='ifTetrahedrite' value='false'> 
 			<Veins name='Tetrahedrite' inherits='Mountains' wireframeColor='0xFAA00000'>
-				<OreBlock block='gregtech:gt.blockores'
-					nbt='{m:16035, n:1, id:"GT_TileEntity_Ores"}'
-					weight='0.4'/> <!-- Small Copper Ore  -->
-				<OreBlock block='gregtech:gt.blockores'
-					nbt='{m:16840, n:1, id:"GT_TileEntity_Ores"}'
-					weight='0.4'/> <!-- Small Tetrahedrite Ore -->
-				<OreBlock block='gregtech:gt.blockores'
-					nbt='{m:16945, n:1, id:"GT_TileEntity_Ores"}'
-					weight='0.2'/> <!-- Small Stibnite Ore -->
+				<OreBlock block='gregtech:gt.blockores2:24035' weight='0.4'/> <!-- Small Copper Ore -->
+				<OreBlock block='gregtech:gt.blockores2:24840' weight='0.4'/> <!-- Small Tetrahedrite Ore -->
+				<OreBlock block='gregtech:gt.blockores2:24945' weight='0.2'/> <!-- Small Stibnite Ore -->
 				<Setting name='OreDensity' avg='0.3'/>
 			</Veins>
 		</IfNotChoice> 	

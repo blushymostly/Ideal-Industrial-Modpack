@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "Did you know that there are 3 tiers of Fusion Reactor? In this quest set you will move step by step and create the second tier of Fusion Reactor.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 1194,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.blockmachines"
+      },
+      "name:8": "Naquadah & Fusion II",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 13
+}

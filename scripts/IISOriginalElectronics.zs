@@ -1,13 +1,44 @@
 // Legacy GT5-II electronics from GT_MachineRecipeLoader and ProcessingCircuit.
 // Ingredient IDs follow the current ItemList bindings.
-// The IIS config uses only good soldering materials.
+import minetweaker.item.IIngredient;
+import minetweaker.item.IItemStack;
+import minetweaker.liquid.ILiquidStack;
 import mods.gregtech.AlloySmelter;
 import mods.gregtech.Assembler;
 import mods.gregtech.ChemicalBath;
 import mods.gregtech.ChemicalReactor;
 import mods.gregtech.CircuitAssembler;
+import mods.gregtech.CuttingSaw;
+import mods.gregtech.RecipeRemover;
 
-var solderingAlloy = <liquid:molten.solderingalloy>;
+// GT5U and IIS Original Recipes both register these boule/coolant pairs.
+// RecipeRemover ignores fluid amounts and removes one match at a time.
+// Replace both matches to avoid depending on their registration order.
+function cutBoule(boule as IItemStack, wafers as IItemStack, coolant as ILiquidStack, ticks as int, eut as int) {
+    RecipeRemover.remove("gt.recipe.cuttingsaw", [boule], [coolant]);
+    RecipeRemover.remove("gt.recipe.cuttingsaw", [boule], [coolant]);
+    CuttingSaw.addRecipe([wafers], boule, coolant, ticks, eut);
+}
+
+// Same wafer yield as GTNH at half the time and less EU and coolant.
+// Preserve the separate high-yield purified-water recipes.
+function sliceSilicon(boule as IItemStack, wafers as IItemStack, water as int, distilled as int, lubricant as int, ticks as int, eut as int) {
+    cutBoule(boule, wafers, <liquid:water> * water, ticks, eut);
+    cutBoule(boule, wafers, <liquid:ic2distilledwater> * distilled, ticks, eut);
+    cutBoule(boule, wafers, <liquid:lubricant> * lubricant, ticks / 2, eut);
+}
+
+sliceSilicon(<gregtech:gt.metaitem.03:32030>, <gregtech:gt.metaitem.03:32033> * 16, 5, 3, 1, 400, 8);
+sliceSilicon(<gregtech:gt.metaitem.03:32031>, <gregtech:gt.metaitem.03:32034> * 32, 80, 60, 20, 800, 64);
+sliceSilicon(<gregtech:gt.metaitem.03:32032>, <gregtech:gt.metaitem.03:32035> * 64, 960, 721, 240, 1600, 384);
+
+// Match GTNH SubstituteFluidStack.soldering for the same amount of work.
+function addCircuit(output as IItemStack, inputs as IIngredient[], amount as int, ticks as int, eut as int) {
+    CircuitAssembler.addRecipe(output, inputs, <liquid:molten.solderingalloy> * amount, ticks, eut);
+    CircuitAssembler.addRecipe(output, inputs, <liquid:molten.tin> * (amount * 2), ticks, eut);
+    CircuitAssembler.addRecipe(output, inputs, <liquid:molten.lead> * (amount * 4), ticks, eut);
+}
+
 var Circuit_Basic = <gregtech:gt.metaitem.01:32701>;
 var Circuit_Board_Coated = <gregtech:gt.metaitem.01:32710>;
 var Circuit_Board_Epoxy = <gregtech:gt.metaitem.01:32711>;
@@ -122,122 +153,164 @@ recipes.addShaped(IC2_Electronic_Circuit, [[Circuit_Parts_Resistor, <ore:itemCas
 recipes.addShaped(Circuit_Good, [[<ore:itemCasingSteel>, IC2_Electronic_Circuit, <ore:cableGt01RedAlloy>], [IC2_Electronic_Circuit, Circuit_Parts_Diode, IC2_Electronic_Circuit], [<ore:cableGt01RedAlloy>, IC2_Electronic_Circuit, <ore:itemCasingSteel>]]);
 
 // Circuit Assembler recipes
-CircuitAssembler.addRecipe(Circuit_Basic,
-    [Circuit_Board_Phenolic, Circuit_Chip_ILC, Circuit_Parts_Resistor * 2, <ore:wireFineCopper> * 4], solderingAlloy * 72, 200, 8);
+addCircuit(Circuit_Basic,
+    [Circuit_Board_Phenolic, Circuit_Chip_ILC, Circuit_Parts_Resistor * 2, <ore:wireFineCopper> * 4], 72, 200, 8);
 
-CircuitAssembler.addRecipe(Circuit_Basic,
-    [Circuit_Board_Phenolic, Circuit_Chip_ILC, Circuit_Parts_ResistorSMD * 2, <ore:wireFineCopper> * 4], solderingAlloy * 72, 200, 8);
+addCircuit(Circuit_Basic,
+    [Circuit_Board_Phenolic, Circuit_Chip_ILC, Circuit_Parts_ResistorSMD * 2, <ore:wireFineCopper> * 4], 72, 200, 8);
 
-CircuitAssembler.addRecipe(Circuit_Integrated_Good,
-    [Circuit_Board_Phenolic, Circuit_Basic * 3, Circuit_Parts_Resistor * 4, <ore:wireFineGold> * 8], solderingAlloy * 72, 400, 16);
+addCircuit(Circuit_Integrated_Good,
+    [Circuit_Board_Phenolic, Circuit_Basic * 3, Circuit_Parts_Resistor * 4, <ore:wireFineGold> * 8], 72, 400, 16);
 
-CircuitAssembler.addRecipe(Circuit_Integrated_Good,
-    [Circuit_Board_Phenolic, Circuit_Basic * 3, Circuit_Parts_ResistorSMD * 4, <ore:wireFineGold> * 8], solderingAlloy * 72, 400, 16);
+addCircuit(Circuit_Integrated_Good,
+    [Circuit_Board_Phenolic, Circuit_Basic * 3, Circuit_Parts_ResistorSMD * 4, <ore:wireFineGold> * 8], 72, 400, 16);
 
-CircuitAssembler.addRecipe(IC2_Advanced_Circuit,
-    [Circuit_Integrated_Good * 2, Circuit_Chip_ILC * 3, Circuit_Chip_Ram, Circuit_Parts_Transistor * 4, <ore:wireFineElectrum> * 16], solderingAlloy * 72, 800, 28);
+addCircuit(IC2_Advanced_Circuit,
+    [Circuit_Integrated_Good * 2, Circuit_Chip_ILC * 3, Circuit_Chip_Ram, Circuit_Parts_Transistor * 4, <ore:wireFineElectrum> * 16], 72, 800, 28);
 
-CircuitAssembler.addRecipe(IC2_Advanced_Circuit,
-    [Circuit_Integrated_Good * 2, Circuit_Chip_ILC * 3, Circuit_Chip_Ram, Circuit_Parts_TransistorSMD * 4, <ore:wireFineElectrum> * 16], solderingAlloy * 72, 800, 28);
+addCircuit(IC2_Advanced_Circuit,
+    [Circuit_Integrated_Good * 2, Circuit_Chip_ILC * 3, Circuit_Chip_Ram, Circuit_Parts_TransistorSMD * 4, <ore:wireFineElectrum> * 16], 72, 800, 28);
 
-CircuitAssembler.addRecipe(Circuit_Microprocessor * 4,
-    [Circuit_Board_Plastic, Circuit_Chip_CPU * 4, Circuit_Parts_Resistor * 4, Circuit_Parts_Capacitor * 4, Circuit_Parts_Transistor * 4, <ore:wireFineCopper> * 2], solderingAlloy * 72, 200, 60);
+addCircuit(Circuit_Microprocessor * 4,
+    [Circuit_Board_Plastic, Circuit_Chip_CPU * 4, Circuit_Parts_Resistor * 4, Circuit_Parts_Capacitor * 4, Circuit_Parts_Transistor * 4, <ore:wireFineCopper> * 2], 72, 200, 60);
 
-CircuitAssembler.addRecipe(Circuit_Processor,
-    [Circuit_Board_Plastic, Circuit_Chip_CPU, Circuit_Parts_Resistor * 2, Circuit_Parts_Capacitor * 2, Circuit_Parts_Transistor * 2, <ore:wireFineRedAlloy> * 2], solderingAlloy * 72, 200, 60);
+addCircuit(Circuit_Processor,
+    [Circuit_Board_Plastic, Circuit_Chip_CPU, Circuit_Parts_Resistor * 2, Circuit_Parts_Capacitor * 2, Circuit_Parts_Transistor * 2, <ore:wireFineRedAlloy> * 2], 72, 200, 60);
 
-CircuitAssembler.addRecipe(Circuit_Computer,
-    [Circuit_Board_Plastic, Circuit_Processor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_Capacitor * 4, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 12], solderingAlloy * 144, 400, 90);
+addCircuit(Circuit_Computer,
+    [Circuit_Board_Plastic, Circuit_Processor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_Capacitor * 4, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 12], 144, 400, 90);
 
-CircuitAssembler.addRecipe(Tool_DataStick,
-    [Circuit_Board_Plastic, Circuit_Processor, Circuit_Chip_NAND * 32, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 8, <ore:platePlastic> * 4], solderingAlloy * 144, 400, 90);
+addCircuit(Tool_DataStick,
+    [Circuit_Board_Plastic, Circuit_Processor, Circuit_Chip_NAND * 32, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 8, <ore:platePlastic> * 4], 144, 400, 90);
 
-CircuitAssembler.addRecipe(Circuit_Data,
-    [Circuit_Board_Plastic * 2, Circuit_Computer * 3, Circuit_Parts_Diode * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], solderingAlloy * 144, 400, 90);
+addCircuit(Circuit_Data,
+    [Circuit_Board_Plastic * 2, Circuit_Computer * 3, Circuit_Parts_Diode * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], 144, 400, 90);
 
-CircuitAssembler.addRecipe(Circuit_Elite,
-    [<ore:frameGtAluminium>, Circuit_Data * 4, Circuit_Parts_Coil * 4, Circuit_Parts_Capacitor * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], solderingAlloy * 288, 1600, 480);
+addCircuit(Circuit_Elite,
+    [<ore:frameGtAluminium>, Circuit_Data * 4, Circuit_Parts_Coil * 4, Circuit_Parts_Capacitor * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], 288, 1600, 480);
 
-CircuitAssembler.addRecipe(Circuit_Microprocessor * 4,
-    [Circuit_Board_Plastic, Circuit_Chip_CPU * 4, Circuit_Parts_ResistorSMD * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Parts_TransistorSMD * 4, <ore:wireFineCopper> * 2], solderingAlloy * 72, 200, 60);
+addCircuit(Circuit_Microprocessor * 4,
+    [Circuit_Board_Plastic, Circuit_Chip_CPU * 4, Circuit_Parts_ResistorSMD * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Parts_TransistorSMD * 4, <ore:wireFineCopper> * 2], 72, 200, 60);
 
-CircuitAssembler.addRecipe(Circuit_Processor,
-    [Circuit_Board_Plastic, Circuit_Chip_CPU, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineRedAlloy> * 2], solderingAlloy * 72, 200, 60);
+addCircuit(Circuit_Processor,
+    [Circuit_Board_Plastic, Circuit_Chip_CPU, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineRedAlloy> * 2], 72, 200, 60);
 
-CircuitAssembler.addRecipe(Circuit_Computer,
-    [Circuit_Board_Plastic, Circuit_Processor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 12], solderingAlloy * 144, 400, 80);
+addCircuit(Circuit_Computer,
+    [Circuit_Board_Plastic, Circuit_Processor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineRedAlloy> * 12], 144, 400, 80);
 
-CircuitAssembler.addRecipe(Circuit_Data,
-    [Circuit_Board_Plastic * 2, Circuit_Computer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], solderingAlloy * 144, 400, 90);
+addCircuit(Circuit_Data,
+    [Circuit_Board_Plastic * 2, Circuit_Computer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], 144, 400, 90);
 
-CircuitAssembler.addRecipe(Circuit_Elite,
-    [<ore:frameGtAluminium>, Circuit_Data * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], solderingAlloy * 288, 1600, 480);
+addCircuit(Circuit_Elite,
+    [<ore:frameGtAluminium>, Circuit_Data * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], 288, 1600, 480);
 
-CircuitAssembler.addRecipe(Circuit_Nanoprocessor,
-    [Circuit_Board_Epoxy, Circuit_Chip_NanoCPU, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineElectrum> * 2], solderingAlloy * 72, 200, 600);
+addCircuit(Circuit_Nanoprocessor,
+    [Circuit_Board_Epoxy, Circuit_Chip_NanoCPU, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineElectrum> * 2], 72, 200, 600);
 
-CircuitAssembler.addRecipe(Circuit_Nanocomputer,
-    [Circuit_Board_Epoxy, Circuit_Nanoprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], solderingAlloy * 144, 400, 600);
+addCircuit(Circuit_Nanocomputer,
+    [Circuit_Board_Epoxy, Circuit_Nanoprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], 144, 400, 600);
 
-CircuitAssembler.addRecipe(Tool_DataOrb,
-    [Circuit_Board_Epoxy, Circuit_Nanoprocessor, Circuit_Chip_Ram * 4, Circuit_Chip_NOR * 32, Circuit_Chip_NAND * 64, <ore:wireFinePlatinum> * 32], solderingAlloy * 144, 400, 1200);
+addCircuit(Tool_DataOrb,
+    [Circuit_Board_Epoxy, Circuit_Nanoprocessor, Circuit_Chip_Ram * 4, Circuit_Chip_NOR * 32, Circuit_Chip_NAND * 64, <ore:wireFinePlatinum> * 32], 144, 400, 1200);
 
-CircuitAssembler.addRecipe(Circuit_Elitenanocomputer,
-    [Circuit_Board_Epoxy * 2, Circuit_Nanocomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], solderingAlloy * 144, 400, 600);
+addCircuit(Circuit_Elitenanocomputer,
+    [Circuit_Board_Epoxy * 2, Circuit_Nanocomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineElectrum> * 6], 144, 400, 600);
 
-CircuitAssembler.addRecipe(Circuit_Master,
-    [<ore:frameGtAluminium>, Circuit_Elitenanocomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], solderingAlloy * 288, 1600, 1920);
+addCircuit(Circuit_Master,
+    [<ore:frameGtAluminium>, Circuit_Elitenanocomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], 288, 1600, 1920);
 
-CircuitAssembler.addRecipe(Circuit_Quantumprocessor,
-    [Circuit_Board_Fiberglass, Circuit_Chip_QuantumCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFinePlatinum> * 2], solderingAlloy * 72, 200, 2400);
+addCircuit(Circuit_Quantumprocessor,
+    [Circuit_Board_Fiberglass, Circuit_Chip_QuantumCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFinePlatinum> * 2], 72, 200, 2400);
 
-CircuitAssembler.addRecipe(Circuit_Quantumcomputer,
-    [Circuit_Board_Fiberglass, Circuit_Quantumprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFinePlatinum> * 6], solderingAlloy * 144, 400, 2400);
+addCircuit(Circuit_Quantumcomputer,
+    [Circuit_Board_Fiberglass, Circuit_Quantumprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFinePlatinum> * 6], 144, 400, 2400);
 
-CircuitAssembler.addRecipe(Circuit_Masterquantumcomputer,
-    [Circuit_Board_Fiberglass * 2, Circuit_Quantumcomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFinePlatinum> * 6], solderingAlloy * 144, 400, 2400);
+addCircuit(Circuit_Masterquantumcomputer,
+    [Circuit_Board_Fiberglass * 2, Circuit_Quantumcomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFinePlatinum> * 6], 144, 400, 2400);
 
-CircuitAssembler.addRecipe(Circuit_Quantummainframe,
-    [<ore:frameGtAluminium>, Circuit_Masterquantumcomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], solderingAlloy * 288, 1600, 7680);
+addCircuit(Circuit_Quantummainframe,
+    [<ore:frameGtAluminium>, Circuit_Masterquantumcomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01AnnealedCopper> * 12], 288, 1600, 7680);
 
-CircuitAssembler.addRecipe(Circuit_Crystalprocessor,
-    [Circuit_Board_Multifiberglass, Circuit_Chip_CrystalCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineNiobiumTitanium> * 2], solderingAlloy * 72, 200, 9600);
+addCircuit(Circuit_Crystalprocessor,
+    [Circuit_Board_Multifiberglass, Circuit_Chip_CrystalCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineNiobiumTitanium> * 2], 72, 200, 9600);
 
-CircuitAssembler.addRecipe(Circuit_Crystalcomputer,
-    [Circuit_Board_Multifiberglass, Circuit_Crystalprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineNiobiumTitanium> * 6], solderingAlloy * 144, 400, 9600);
+addCircuit(Circuit_Crystalcomputer,
+    [Circuit_Board_Multifiberglass, Circuit_Crystalprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineNiobiumTitanium> * 6], 144, 400, 9600);
 
-CircuitAssembler.addRecipe(Circuit_Ultimatecrystalcomputer,
-    [Circuit_Board_Multifiberglass * 2, Circuit_Crystalcomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineNiobiumTitanium> * 6], solderingAlloy * 144, 400, 9600);
+addCircuit(Circuit_Ultimatecrystalcomputer,
+    [Circuit_Board_Multifiberglass * 2, Circuit_Crystalcomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineNiobiumTitanium> * 6], 144, 400, 9600);
 
-CircuitAssembler.addRecipe(Circuit_Crystalmainframe,
-    [<ore:frameGtAluminium>, Circuit_Ultimatecrystalcomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01Superconductor> * 12], solderingAlloy * 288, 1600, 30720);
+addCircuit(Circuit_Crystalmainframe,
+    [<ore:frameGtAluminium>, Circuit_Ultimatecrystalcomputer * 4, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 24, Circuit_Chip_Ram * 16, <ore:wireGt01Superconductor> * 12], 288, 1600, 30720);
 
-CircuitAssembler.addRecipe(Circuit_Neuroprocessor,
-    [Circuit_Chip_NeuroCPU, Circuit_Chip_CrystalCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineYttriumBariumCuprate> * 2], solderingAlloy * 72, 200, 38400);
+addCircuit(Circuit_Neuroprocessor,
+    [Circuit_Chip_NeuroCPU, Circuit_Chip_CrystalCPU, Circuit_Chip_NanoCPU, Circuit_Parts_CapacitorSMD * 2, Circuit_Parts_TransistorSMD * 2, <ore:wireFineYttriumBariumCuprate> * 2], 72, 200, 38400);
 
-CircuitAssembler.addRecipe(Circuit_Wetwarecomputer,
-    [Circuit_Board_Wetware, Circuit_Neuroprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineYttriumBariumCuprate> * 6], solderingAlloy * 144, 400, 38400);
+addCircuit(Circuit_Wetwarecomputer,
+    [Circuit_Board_Wetware, Circuit_Neuroprocessor * 2, Circuit_Parts_Coil * 4, Circuit_Parts_CapacitorSMD * 4, Circuit_Chip_Ram * 4, <ore:wireFineYttriumBariumCuprate> * 6], 144, 400, 38400);
 
-CircuitAssembler.addRecipe(Circuit_Wetwaresupercomputer,
-    [Circuit_Board_Wetware * 2, Circuit_Wetwarecomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineYttriumBariumCuprate> * 6], solderingAlloy * 144, 400, 38400);
+addCircuit(Circuit_Wetwaresupercomputer,
+    [Circuit_Board_Wetware * 2, Circuit_Wetwarecomputer * 3, Circuit_Parts_DiodeSMD * 4, Circuit_Chip_NOR * 4, Circuit_Chip_Ram * 4, <ore:wireFineYttriumBariumCuprate> * 6], 144, 400, 38400);
 
-CircuitAssembler.addRecipe(Circuit_Microprocessor * 4,
-    [Circuit_Board_Plastic, Circuit_Chip_SoC * 4, <ore:wireFineCopper> * 2], solderingAlloy * 72, 50, 600);
+addCircuit(Circuit_Microprocessor * 4,
+    [Circuit_Board_Plastic, Circuit_Chip_SoC * 4, <ore:wireFineCopper> * 2], 72, 50, 600);
 
-CircuitAssembler.addRecipe(Circuit_Processor,
-    [Circuit_Board_Plastic, Circuit_Chip_SoC, <ore:wireFineRedAlloy> * 2], solderingAlloy * 72, 50, 2400);
+addCircuit(Circuit_Processor,
+    [Circuit_Board_Plastic, Circuit_Chip_SoC, <ore:wireFineRedAlloy> * 2], 72, 50, 2400);
 
-CircuitAssembler.addRecipe(Circuit_Nanoprocessor,
-    [Circuit_Board_Plastic, Circuit_Chip_SoC2, <ore:wireFineElectrum> * 2], solderingAlloy * 72, 50, 9600);
+addCircuit(Circuit_Nanoprocessor,
+    [Circuit_Board_Plastic, Circuit_Chip_SoC2, <ore:wireFineElectrum> * 2], 72, 50, 9600);
 
-CircuitAssembler.addRecipe(Circuit_Quantumprocessor,
-    [Circuit_Board_Epoxy, Circuit_Chip_SoC2, <ore:wireFinePlatinum> * 2], solderingAlloy * 72, 50, 38400);
+addCircuit(Circuit_Quantumprocessor,
+    [Circuit_Board_Epoxy, Circuit_Chip_SoC2, <ore:wireFinePlatinum> * 2], 72, 50, 38400);
 
-CircuitAssembler.addRecipe(Circuit_Crystalprocessor,
-    [Circuit_Board_Fiberglass, Circuit_Chip_CrystalSoC, <ore:wireFineNiobiumTitanium> * 2], solderingAlloy * 72, 50, 153600);
+addCircuit(Circuit_Crystalprocessor,
+    [Circuit_Board_Fiberglass, Circuit_Chip_CrystalSoC, <ore:wireFineNiobiumTitanium> * 2], 72, 50, 153600);
 
-CircuitAssembler.addRecipe(Energy_LapotronicOrb,
-    [Circuit_Board_Fiberglass, Circuit_Chip_PIC * 4, Circuit_Parts_Crystal_Chip_Master * 18, Circuit_Chip_NanoCPU, <ore:wireFinePlatinum> * 16], solderingAlloy * 144, 512, 1024);
+addCircuit(Energy_LapotronicOrb,
+    [Circuit_Board_Fiberglass, Circuit_Chip_PIC * 4, Circuit_Parts_Crystal_Chip_Master * 18, Circuit_Chip_NanoCPU, <ore:wireFinePlatinum> * 16], 144, 512, 1024);
 
-CircuitAssembler.addRecipe(Energy_LapotronicOrb2,
-    [Circuit_Board_Fiberglass, Circuit_Chip_HPIC * 4, Energy_LapotronicOrb * 8, Circuit_Chip_QuantumCPU, <ore:wireFinePlatinum> * 16, <ore:plateEuropium> * 4], solderingAlloy * 144, 1024, 4096);
+addCircuit(Energy_LapotronicOrb2,
+    [Circuit_Board_Fiberglass, Circuit_Chip_HPIC * 4, Energy_LapotronicOrb * 8, Circuit_Chip_QuantumCPU, <ore:wireFinePlatinum> * 16, <ore:plateEuropium> * 4], 144, 1024, 4096);
+
+// Keep stocked inputs distinct from legacy routes: one single wire replaces four fine wires.
+// GTNH 2.9.0 production alternatives using the IIS circuit boards.
+addCircuit(IC2_Electronic_Circuit,
+    [Circuit_Board_Coated, Circuit_Parts_Resistor * 2, <ore:wireGt01RedAlloy>.firstItem * 2, Circuit_Parts_Vacuum_Tube * 2], 72, 200, 15);
+
+addCircuit(Circuit_Good,
+    [Circuit_Board_Phenolic, IC2_Electronic_Circuit * 2, Circuit_Parts_Diode * 2, <ore:wireGt01Copper>.firstItem * 2], 72, 300, 30);
+
+addCircuit(Circuit_Integrated_Good,
+    [Circuit_Board_Phenolic, Circuit_Basic * 2, Circuit_Parts_Resistor * 4, Circuit_Parts_Diode * 4, <ore:wireGt01Gold>.firstItem, <ore:boltSilver>.firstItem * 4], 72, 400, 24);
+
+addCircuit(IC2_Advanced_Circuit,
+    [Circuit_Integrated_Good, Circuit_Chip_ILC * 2, Circuit_Chip_Ram * 2, Circuit_Parts_Transistor * 4, <ore:wireGt01Electrum>.firstItem * 2, <ore:boltAnnealedCopper>.firstItem * 8], 72, 800, 30);
+
+addCircuit(Circuit_Microprocessor * 2,
+    [Circuit_Board_Plastic, Circuit_Chip_SoC, <ore:wireFineAnnealedCopper>.firstItem * 2, <ore:boltCopper>.firstItem * 2], 72, 50, 600);
+
+// IIS batch variants follow GTNH's board upgrades, with SMD parts and annealed copper.
+addCircuit(IC2_Electronic_Circuit * 2,
+    [Circuit_Board_Phenolic, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_Vacuum_Tube * 4, <ore:wireGt01RedAlloy>.firstItem * 3, <ore:boltTin>.firstItem * 2], 72, 200, 120);
+
+addCircuit(IC2_Electronic_Circuit * 4,
+    [Circuit_Board_Plastic, Circuit_Parts_ResistorSMD * 4, Circuit_Parts_Vacuum_Tube * 8, <ore:wireGt01RedAlloy>.firstItem * 6, <ore:boltTin>.firstItem * 4, <ore:wireFineAnnealedCopper>.firstItem * 4], 144, 200, 480);
+
+addCircuit(Circuit_Basic * 2,
+    [Circuit_Board_Plastic, Circuit_Chip_ILC * 2, Circuit_Parts_ResistorSMD * 2, Circuit_Parts_DiodeSMD * 2, <ore:wireFineAnnealedCopper>.firstItem * 4, <ore:boltTin>.firstItem * 2], 72, 200, 120);
+
+addCircuit(Circuit_Basic * 4,
+    [Circuit_Board_Epoxy, Circuit_Chip_ILC * 4, Circuit_Parts_ResistorSMD * 4, Circuit_Parts_DiodeSMD * 4, <ore:wireFineAnnealedCopper>.firstItem * 8, <ore:boltSilver>.firstItem * 4], 144, 200, 480);
+
+addCircuit(Circuit_Good * 2,
+    [Circuit_Board_Plastic, IC2_Electronic_Circuit * 3, Circuit_Parts_DiodeSMD * 4, <ore:wireGt01AnnealedCopper>.firstItem * 4, <ore:boltSilver>.firstItem * 4], 144, 300, 120);
+
+addCircuit(Circuit_Integrated_Good * 2,
+    [Circuit_Board_Epoxy, Circuit_Basic * 3, Circuit_Parts_ResistorSMD * 4, Circuit_Parts_DiodeSMD * 4, <ore:wireFineGold>.firstItem * 8, <ore:boltSilver>.firstItem * 4], 144, 400, 480);
+
+addCircuit(Circuit_Processor * 2,
+    [Circuit_Board_Epoxy, Circuit_Chip_CPU * 2, Circuit_Parts_ResistorSMD * 3, Circuit_Parts_CapacitorSMD * 3, Circuit_Parts_TransistorSMD * 3, <ore:wireFineRedAlloy>.firstItem * 4], 144, 200, 480);
+
+addCircuit(IC2_Advanced_Circuit * 2,
+    [Circuit_Integrated_Good * 2, Circuit_Chip_ILC * 4, Circuit_Chip_Ram * 3, Circuit_Parts_TransistorSMD * 4, <ore:wireGt01Electrum>.firstItem * 3, <ore:boltAnnealedCopper>.firstItem * 8], 144, 600, 480);

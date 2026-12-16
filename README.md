@@ -120,3 +120,32 @@ The source layout and tag-triggered configuration release follow
 [GTNH's repository](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack) and
 [release workflow](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/blob/master/.github/workflows/release-tags.yml).
 Modern server launch arguments follow the [LWJGL3ify server instructions](https://github.com/GTNewHorizons/lwjgl3ify#server).
+
+## Editing the quest book
+
+BetterQuesting 3.8.92-GTNH reads the split database in `config/betterquesting/DefaultQuests/`.
+`QuestSettings.json` holds the pack settings and `QuestLinesOrder.txt` controls chapter order.
+Each chapter has a `QuestLines/<chapter>/QuestLine.json` and one coordinate file per visible quest.
+Edit the task, reward, prerequisites and English text in `Quests/<chapter>/<quest>.json`.
+Shared definitions live in `Quests/MultipleQuestLine`. Unplaced quests live in `Quests/NoQuestLine`.
+A shared quest has one definition and one position per chapter.
+
+Keep the UUID suffix of the file name and the high and low ID fields intact.
+Russian strings live in `config/betterquesting/resources/iia/lang/ru_RU.lang`.
+Find the filename's Base64 suffix without the trailing `==` in the language file.
+Use `%n%n` between paragraphs, `%%` for a literal percent sign and `[note]` or `[warn]` for short hints.
+Run `python -m unittest discover -s tests -v` after editing. Stage new files so the builder sees them.
+
+## Reference data for rc3
+
+The [GTNH 2.9.0 modpack](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack) supplied the reference quest layout, Forestry settings, NEI filters and Russian language data.
+The GT fork uses the matching strings from the GTNH GregTech language resources and reads dynamic translations from `GregTech_ru_RU.lang` in the game root. The release builder includes that file and the same tracked `config/` files on both sides, excluding backup files.
+
+The storage and production recipes use the IIS 1.7.10 registry. The [GTNH core mod](https://github.com/GTNewHorizons/NewHorizonsCoreMod) supplied the reference patterns in `ScriptEFR`, `ScriptJABBA` and `AssemblerRecipes`. The two packs use different chest tiers and material IDs.
+
+- `scripts/IISSteamAssembly.zs` uses the steam workbench parts in IIS and separates input and output buses by circuit setting. Steel hulls use mode 9 because mode 8 makes LV machine casings.
+- `scripts/IISBatchComponents.zs` adds batch routes alongside the existing IIS electronics recipes. Programmed circuits have stack size zero so the assembler keeps them.
+- `scripts/IISBarrels.zs` handles Et Futurum. Keep the 11 structural recipes in `scripts/Jabba.zs` in the same order as the tiers in `config/JABBA.cfg`.
+- The IIS GregTech fork populates the Cutter's grouped NEI view after recipe filtering and refreshes it when MineTweaker reloads. Check both `gt.recipe.cuttingsaw` and `gt.recipe.fakecuttingsaw` when testing a runtime update.
+
+The runtime workflow rebuilds rc3 from the published rc2 Prism ZIP and the GregTech jar specified by `release/runtime-source.json`. It also verifies the pinned Hodgepodge download. The generated snapshot and its lock must be published together before a clean CI build can fetch the new runtime. To build directly from a local verified snapshot, use `python .github/scripts/build_pack.py build --version 1.19.12-rc.3 --runtime path/to/runtime-20261216.2.zip`.

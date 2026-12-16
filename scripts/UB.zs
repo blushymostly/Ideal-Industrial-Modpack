@@ -33,6 +33,20 @@ for i in meta {
     }
 }
 
+// Et Futurum smooth stone only accepts vanilla stone. With UBC replacing world
+// stone, restore smelting so each UB stone variant can make smooth stone
+// (needed for blast furnace and stone slabs).
+var ubSmoothInputs = [
+    <UndergroundBiomes:igneousStone>,
+    <UndergroundBiomes:metamorphicStone>,
+    <UndergroundBiomes:sedimentaryStone>
+] as IItemStack[];
+for i in meta {
+    for ubStone in ubSmoothInputs {
+        furnace.addRecipe(<etfuturum:smooth_stone>, ubStone.definition.makeStack(i));
+    }
+}
+
 
 /********* adding pulverizing for sedimentary stone from Underground Biomes, 02.08.2018 *********/
 /* 

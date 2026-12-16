@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "Now you are like Robinson. Let's take some steps to survive. For starters, you have to apply all your force to fell a tree with your hands without any tools =)",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:crafting_table"
+      },
+      "name:8": "First Steps",
+      "visibility:8": "ALWAYS"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 9
+}
