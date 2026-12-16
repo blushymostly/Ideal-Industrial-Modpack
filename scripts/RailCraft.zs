@@ -260,7 +260,9 @@ Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 1
 
 recipes.remove(cokeOven);
 NEI.hide(cokeOven);
-furnace.addRecipe(<dreamcraft:CokeOvenBrick>, wetCokeBrick);
+// Items are registered by GregTech as gregtech:CokeOvenBrick (dreamcraft textures for Faithful).
+// Do not use <dreamcraft:…> — dreamcraft mod is not loaded and MT cannot resolve it.
+furnace.addRecipe(<gregtech:CokeOvenBrick>, wetCokeBrick);
 
 // Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
 // Assembler routes stay in GregTech IISRailcraftRecipes.
