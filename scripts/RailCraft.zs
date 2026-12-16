@@ -250,6 +250,7 @@ recipes.addShaped(TunnelBore, [
 	
 // Coke Oven — GregTech multiblock is the progression path (IISCokeOvenRecipes).
 // Wipe Railcraft coke-oven brick crafts; wet sandy brick smelts to GT coke oven brick.
+// Do NOT furnace.remove(cokeOven): RC machine.alpha:7 never had a furnace recipe → MT warning.
 NEI.overrideName(wetCokeBrick, "Wet Coke Oven Brick");
 wetCokeBrick.displayName = "Wet Coke Oven Brick";
 
@@ -258,7 +259,7 @@ mods.chisel.Groups.removeVariation(wetCokeBrick);
 Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 16);
 
 recipes.remove(cokeOven);
-furnace.remove(cokeOven);
+NEI.hide(cokeOven);
 furnace.addRecipe(<gregtech:iis_coke_oven_brick>, wetCokeBrick);
 
 // Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
