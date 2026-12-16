@@ -1,4 +1,8 @@
 // IIS by Sapient
+// GTNH-style simplified Railcraft multiblock crafts (water tanks, boiler tanks,
+// steam engines, rolling machine, steam oven, rock crusher, blast-furnace bricks,
+// and tank valves without CoreMod bars) are registered in GregTech:
+// gregtech.common.iis.IISRailcraftRecipes (+ AssemblerRecipes.withRailcraft).
 import mods.nei.NEI;
 import mods.gregtech.Mixer;
 import mods.forestry.Carpenter;
