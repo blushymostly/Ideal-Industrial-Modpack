@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-16T11:08:50Z",
-  "method": "brick-BF style: full opaque overlay = FTI plated bricks + door delta from densebricks/bricked-BF (bronze-tinted frame); casing untouched",
-  "door_idle_pixels": 293,
-  "door_active_pixels": 292,
+  "generated_at": "2026-12-16T11:13:50Z",
+  "method": "opaque grey metallic door insert from brick-BF door delta; binary alpha 0/255 (clear only outside door); FTI plated bricks casing untouched",
+  "idle": {
+    "clear": 2924,
+    "opaque": 1172,
+    "mid": 0,
+    "clear_ratio": 0.714
+  },
+  "active": {
+    "clear": 2928,
+    "opaque": 1168,
+    "mid": 0,
+    "clear_ratio": 0.715
+  },
   "removed_MACHINE_BRONZEPLATEDBRICKS": false,
   "files": [
     "MACHINE_BRONZEBLASTFURNACE.png",

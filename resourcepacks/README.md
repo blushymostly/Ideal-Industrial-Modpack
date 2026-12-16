@@ -8,7 +8,7 @@ This overlay fills textures Faithful does not ship yet:
 
 - IIS machines under `assets/gregtech/textures/blocks/iis/` (filter, organic replicator, well, primitive digger/miner)
 - Faithful-aligned pump casings / water-pump overlays, Processing Array front, Robust HSS-G casing, extra Disassembler sides
-- Primitive Bronze Blast Furnace controller faces (`MACHINE_BRONZEBLASTFURNACE*`) matched to FTI bronze plated bricks
+- Primitive Bronze Blast Furnace controller faces (`MACHINE_BRONZEBLASTFURNACE*`) — opaque grey door insert over FTI plated-brick casing
 - **Jar-aligned tool `materialicons`** (pick/axe/shovel/etc. at 32×32) so heads sit on Faithful/jar handles
 
 It intentionally does **not**:
