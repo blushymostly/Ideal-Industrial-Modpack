@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-16T11:18:08Z",
+  "method": "opaque grey metallic door insert from brick-BF door delta; binary alpha 0/255 (clear only outside door); FTI plated bricks casing untouched",
+  "idle": {
+    "clear": 2920,
+    "opaque": 1176,
+    "mid": 0,
+    "clear_ratio": 0.713
+  },
+  "active": {
+    "clear": 2920,
+    "opaque": 1176,
+    "mid": 0,
+    "clear_ratio": 0.713
+  },
+  "removed_MACHINE_BRONZEPLATEDBRICKS": false,
+  "files": [
+    "MACHINE_BRONZEBLASTFURNACE.png",
+    "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png",
+    "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png"
+  ]
+}
