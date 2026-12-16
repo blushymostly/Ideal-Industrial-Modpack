@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-16T10:48:22Z",
+  "method": "densebricks/brick-BF remap into FTI bronzebricks palette @64",
+  "palette_size": 67,
+  "size": 64,
+  "files": [
+    "MACHINE_BRONZEPLATEDBRICKS.png",
+    "MACHINE_BRONZEBLASTFURNACE.png",
+    "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png",
+    "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png"
+  ]
+}

@@ -11,7 +11,9 @@ the legacy Ideal-Industrial texture pack and IIS GregTech jar assets:
 - Primitive digger/miner + CTM filter sheets from the IIS GregTech jar
 
 Tool materialicons are restored via fix_materialicons.py into
-resourcepacks/iia-authored/ (32x32, jar-aligned placement; overlays size-matched).
+resourcepacks/iia-authored/ (32x32, FTI/jar-aligned per tool stem; overlays
+size-matched). Bronze BF faces + plated bricks come from
+author_bronze_bf_brick_overlay.py (brick-BF style on bronze palette).
 Do not reintroduce raw legacy IIA 64x64/32x32 mismatched pairs.
 
 Sources default to paths under .pack-cache/iia-pack-sources/ (or --faithful/--iia/--gregtech).

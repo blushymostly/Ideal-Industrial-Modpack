@@ -1,20 +1,63 @@
 {
-  "generated_at": "2026-12-16T10:21:25Z",
-  "method": "NN scale tool heads to 32x32, translate opaque TL to jar fractional placement; NN scale overlays to match base; non-tools size-match only",
+  "generated_at": "2026-12-16T10:48:21Z",
+  "method": "NN scale tool heads to 32x32, translate opaque TL to FTI (preferred) or jar (incl. NONE) fractional placement; per-stem median fallback only; NN scale overlays to match base",
   "iia_source": "S:\\Coding\\IIS Project\\_work\\Ideal-Industrial-Modpack\\.pack-cache\\iia-pack-sources\\IIA.Official.v1.19.1.zip",
   "jar_source": "S:\\Coding\\IIS Project\\_work\\Ideal-Industrial-Modpack\\.pack-cache\\iia-pack-sources\\gregtech-iis.jar",
+  "fti_source": "S:\\Coding\\IIS Project\\_work\\Ideal-Industrial-Modpack\\.pack-cache\\iia-pack-sources\\GTNH-FTI-Faithful-2.1.0.zip",
   "out": "S:\\Coding\\IIS Project\\_work\\Ideal-Industrial-Modpack\\resourcepacks\\iia-authored",
-  "files_written_this_run": 1110,
+  "files_written_this_run": 27,
   "source_iia_materialicons": 3757,
+  "source_fti_materialicons": 2681,
   "pairs": 1918,
-  "tool_bases_translated": 184,
-  "tool_bases_already_aligned": 141,
-  "tool_bases_nn_only": 269,
+  "tool_bases_translated": 451,
+  "tool_bases_already_aligned": 116,
+  "tool_bases_nn_only": 0,
+  "tool_bases_stem_median": 0,
+  "tool_bases_ref_substituted": 27,
   "overlays_resized": 178,
   "non_tool_size_matched": 329,
   "unchanged": 0,
   "written": 1918,
+  "ref_source_counts": {
+    "fti": 594
+  },
   "dx_dy_samples": [
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/TURBINE_BLADE.png",
+      "dx": -1,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/handleMallet.png",
+      "dx": 2,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "NONE",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadArrow.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        32,
+        32
+      ],
+      "ref_kind": "fti",
+      "ref_set": "DIAMOND",
+      "method": "already_aligned"
+    },
     {
       "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadAxe.png",
       "dx": -2,
@@ -22,43 +65,190 @@
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
-      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadHoe.png",
-      "dx": -1,
-      "dy": -3,
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadBuzzSaw.png",
+      "dx": 2,
+      "dy": 2,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadChainsaw.png",
+      "dx": 2,
+      "dy": -1,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadDrill.png",
+      "dx": 2,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadFile.png",
+      "dx": 2,
+      "dy": 2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadHammer.png",
+      "dx": 0,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadHoe.png",
+      "dx": 0,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadMallet.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "already_aligned"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadPickaxe.png",
+      "dx": -2,
+      "dy": 1,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadPlow.png",
+      "dx": -1,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadSaw.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        32,
+        32
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "already_aligned"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadScrewdriver.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "ref_substituted"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadSense.png",
+      "dx": 1,
+      "dy": 1,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadShovel.png",
       "dx": -2,
       "dy": 0,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
-      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadSense.png",
-      "dx": 1,
-      "dy": 0,
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadSoldering.png",
+      "dx": 2,
+      "dy": 2,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
-      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadShovel.png",
-      "dx": -3,
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadSword.png",
+      "dx": 0,
       "dy": 0,
       "src": [
-        64,
-        64
-      ]
+        32,
+        32
+      ],
+      "ref_kind": "fti",
+      "ref_set": "DIAMOND",
+      "method": "already_aligned"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadUniversalSpade.png",
@@ -67,7 +257,70 @@
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/toolHeadWrench.png",
+      "dx": 2,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DIAMOND/turbineBlade.png",
+      "dx": -1,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/TURBINE_BLADE.png",
+      "dx": -1,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/handleMallet.png",
+      "dx": 2,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "NONE",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadArrow.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        32,
+        32
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "already_aligned"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadAxe.png",
@@ -76,218 +329,270 @@
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
-      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadHoe.png",
-      "dx": -1,
-      "dy": -3,
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadBuzzSaw.png",
+      "dx": 2,
+      "dy": 2,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadChainsaw.png",
+      "dx": 2,
+      "dy": -1,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadDrill.png",
+      "dx": 2,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadFile.png",
+      "dx": 2,
+      "dy": 2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadHammer.png",
+      "dx": 0,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadHoe.png",
+      "dx": 0,
+      "dy": -2,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadMallet.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "already_aligned"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadPickaxe.png",
       "dx": -2,
+      "dy": 1,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadPlow.png",
+      "dx": -1,
       "dy": 0,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadSaw.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        32,
+        32
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "already_aligned"
+    },
+    {
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadScrewdriver.png",
+      "dx": 0,
+      "dy": 0,
+      "src": [
+        64,
+        64
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "ref_substituted"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadSense.png",
       "dx": 1,
-      "dy": 0,
+      "dy": 1,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
       "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadShovel.png",
-      "dx": -3,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadUniversalSpade.png",
       "dx": -2,
       "dy": 0,
       "src": [
         64,
         64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     },
     {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadAxe.png",
-      "dx": -2,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadHoe.png",
-      "dx": -1,
-      "dy": -3,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadPickaxe.png",
-      "dx": -2,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadSense.png",
-      "dx": 1,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadShovel.png",
-      "dx": -3,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/EMERALD/toolHeadUniversalSpade.png",
-      "dx": -2,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadBuzzSaw.png",
+      "path": "assets/gregtech/textures/items/materialicons/DULL/toolHeadSoldering.png",
       "dx": 2,
       "dy": 2,
       "src": [
         64,
         64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadChainsaw.png",
-      "dx": 2,
-      "dy": -1,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadDrill.png",
-      "dx": 2,
-      "dy": -2,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadFile.png",
-      "dx": -1,
-      "dy": -1,
-      "src": [
-        32,
-        32
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadHoe.png",
-      "dx": -1,
-      "dy": -1,
-      "src": [
-        32,
-        32
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadPickaxe.png",
-      "dx": 0,
-      "dy": -1,
-      "src": [
-        32,
-        32
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadScrewdriver.png",
-      "dx": 4,
-      "dy": 0,
-      "src": [
-        32,
-        32
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadSense.png",
-      "dx": 1,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadShovel.png",
-      "dx": -1,
-      "dy": 0,
-      "src": [
-        32,
-        32
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadSoldering.png",
-      "dx": 10,
-      "dy": 2,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FIERY/toolHeadWrench.png",
-      "dx": 2,
-      "dy": -2,
-      "src": [
-        64,
-        64
-      ]
-    },
-    {
-      "path": "assets/gregtech/textures/items/materialicons/FINE/toolHeadAxe.png",
-      "dx": -2,
-      "dy": 0,
-      "src": [
-        64,
-        64
-      ]
+      ],
+      "ref_kind": "fti",
+      "ref_set": "FIERY",
+      "method": "translate"
     }
   ],
-  "median_dx": -2,
-  "median_dy": 0,
+  "stem_medians": {
+    "TURBINE_BLADE": {
+      "dx": -1,
+      "dy": 0
+    },
+    "handleMallet": {
+      "dx": 2,
+      "dy": 0
+    },
+    "toolHeadArrow": {
+      "dx": 0,
+      "dy": 0
+    },
+    "toolHeadAxe": {
+      "dx": -2,
+      "dy": 0
+    },
+    "toolHeadBuzzSaw": {
+      "dx": 2,
+      "dy": 2
+    },
+    "toolHeadChainsaw": {
+      "dx": 2,
+      "dy": -1
+    },
+    "toolHeadDrill": {
+      "dx": 2,
+      "dy": -2
+    },
+    "toolHeadFile": {
+      "dx": 2,
+      "dy": 2
+    },
+    "toolHeadHammer": {
+      "dx": 0,
+      "dy": -2
+    },
+    "toolHeadHoe": {
+      "dx": 0,
+      "dy": -2
+    },
+    "toolHeadMallet": {
+      "dx": 0,
+      "dy": 0
+    },
+    "toolHeadPickaxe": {
+      "dx": -2,
+      "dy": 1
+    },
+    "toolHeadPlow": {
+      "dx": -1,
+      "dy": 0
+    },
+    "toolHeadSaw": {
+      "dx": 0,
+      "dy": 0
+    },
+    "toolHeadScrewdriver": {
+      "dx": 0,
+      "dy": 0
+    },
+    "toolHeadSense": {
+      "dx": 1,
+      "dy": 1
+    },
+    "toolHeadShovel": {
+      "dx": -2,
+      "dy": 0
+    },
+    "toolHeadSoldering": {
+      "dx": 2,
+      "dy": 2
+    },
+    "toolHeadSword": {
+      "dx": 0,
+      "dy": 0
+    },
+    "toolHeadUniversalSpade": {
+      "dx": -2,
+      "dy": 0
+    },
+    "toolHeadWrench": {
+      "dx": 2,
+      "dy": -2
+    },
+    "turbineBlade": {
+      "dx": -1,
+      "dy": 0
+    }
+  },
   "fixed_file_count": 1110,
   "target_size": 32,
   "tools_only_filter": true
