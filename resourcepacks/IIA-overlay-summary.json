@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:08:51Z",
+  "generated_at": "2026-12-16T11:18:13Z",
   "counts": {
     "remap": 29,
     "iis": 13,
@@ -8,7 +8,7 @@
     "authored": 1140
   },
   "file_count": 1195,
-  "total_bytes": 1513990,
+  "total_bytes": 1508724,
   "by_source": {
     "IIA.Official.v1.19.1": 39,
     "gregtech-iis.jar": 16,
@@ -1446,6 +1446,6 @@
       "note": "iis machine from jar"
     }
   ],
-  "overlay_zip_sha256": "1e1e5a677775bf08bfe3b1d5e7e63de5450d0f488242f6383dd42896815eaef0",
-  "overlay_zip_size": 1768644
+  "overlay_zip_sha256": "c862c5db6cf107bcd963c1fec1332fa0b8695d24738ca8679421e2544a54b437",
+  "overlay_zip_size": 1763614
 }
