@@ -5,5 +5,12 @@
     "url": "https://github.com/GTNewHorizons/Forgelin/releases/download/2.1.0-GTNH/forgelin-2.1.0-GTNH.jar",
     "sha256": "3e75ad4bf06a4642d53af37dcbc3d40ef73f77bb02f9f06c1839147bba4674c2",
     "reason": "Required Kotlin language adapter for BetterP2P 1.4.8; GTNH classifies Forgelin as BOTH."
+  },
+  {
+    "path": "mods/irontanks-1.4.7.jar",
+    "side": "both",
+    "url": "https://github.com/GTNewHorizons/Irontanks/releases/download/1.4.7/irontanks-1.4.7.jar",
+    "sha256": "64e8b58781a0ad8416e35f3f3ecf0939710841232ec62603de41d885e3492ab0",
+    "reason": "Tiered tanks for GregTech fluid input and output hatches."
   }
 ]

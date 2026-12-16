@@ -69,6 +69,9 @@ class BuildPackTest(unittest.TestCase):
                 self.assertIn(required, names)
             self.assertTrue(any("/materialicons/" in name and "toolHead" in name for name in names))
 
+    def test_only_declared_resource_packs_ship(self):
+        self.assertFalse(any(name.startswith("resourcepacks/") for name in pack.tracked_sources()))
+
     def test_resourcepack_overrides_replace_legacy_iia(self):
         overrides = json.loads((pack.ROOT / "release/resourcepack-overrides.json").read_text())
         self.assertIn("resourcepacks/IIA.Official.v1.19.1.zip", overrides["remove"])

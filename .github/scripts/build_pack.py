@@ -11,7 +11,8 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE_DIRS = {"config", "scripts", "resources", "resourcepacks"}
+# Only the ZIPs listed in resourcepack-overrides.json belong in the client.
+SOURCE_DIRS = {"config", "scripts", "resources"}
 CLIENT_ONLY = (
     "angelica-", "betterachievements-", "bettercrashes-", "betterloadingscreen_",
     "chromatictooltips", "controlling-", "craftpresence-", "custommainmenu-",
