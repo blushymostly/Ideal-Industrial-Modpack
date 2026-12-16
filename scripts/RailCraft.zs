@@ -259,7 +259,7 @@ recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:s
 recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:dustFireclay>, <ore:plateIron>], [sand, sand, sand]]);
 recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:dustFireclay>, <ore:ingotIron>], [sand, sand, sand]]);
 recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:slimeball>, <ore:plateIron>], [sand, sand, sand]]);
-recipes.removeShaped(cokeOven, [["ingotBrick", sand, "ingotBrick"], [sand, "ingotBrick", sand], ["ingotBrick", sand, "ingotBrick"]]);
+recipes.removeShaped(cokeOven, [[<ore:ingotBrick>, sand, <ore:ingotBrick>], [sand, <ore:ingotBrick>, sand], [<ore:ingotBrick>, sand, <ore:ingotBrick>]]);
 recipes.removeShaped(cokeOven, [[null, wetCokeBrick, null], [null, sand, null], [null, wetCokeBrick, null]]);
 
 furnace.addRecipe(cokeOven, wetCokeBrick);
