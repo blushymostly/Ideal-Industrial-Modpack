@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A Vacuum tube is another item to craft circuit.\n\nAn assembler on circuit 5 makes vacuum tubes in batches. Four glass tubes, four annealed copper wires and four steel rods make eight tubes with 72 mB of molten Red Alloy. Use molten Redstone Alloy for sixteen.\n\n[note]Next on this path — Electronic Circuit.[/note]",
+      "desc:8": "Place a glass tube between two sheets of paper and put three fine copper wires underneath. Make two tubes for your first circuit.\n\nLater, set an assembler to 5. Four glass tubes, four copper wires, four steel rods and 72 mB of molten red alloy give four vacuum tubes. Annealed copper doubles that yield.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -36,7 +36,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Vacuum tube",
+      "name:8": "Vacuum Tube",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,

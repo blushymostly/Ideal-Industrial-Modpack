@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A component of circuits.\n\n[note]Next on this path — Microprocessor, Integrated Processor.[/note]",
+      "desc:8": "Dice a CPU wafer in an MV cutter with water, distilled water or lubricant. No selector is required. Collect eight CPU chips.\n\nChoose the circuit tier you need. Four chips feed a batch of four LV microprocessors. Single chips can go into MV processors.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

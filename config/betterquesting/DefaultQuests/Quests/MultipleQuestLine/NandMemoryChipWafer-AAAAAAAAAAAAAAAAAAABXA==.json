@@ -11,6 +11,10 @@
     "2:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 975
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 252
     }
   },
   "properties:10": {
@@ -25,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an enderpearl lens to create the NAND wafer using a precision laser engraver of HV+ tier.\n\n[note]Next on this path — NAND Memory Chip.[/note]",
+      "desc:8": "Fit an ender pearl lens in the cleanroom HV engraver and load a doped wafer. In 25 seconds at 480 EU/t it becomes a NAND wafer. Transfer it to the cutter.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

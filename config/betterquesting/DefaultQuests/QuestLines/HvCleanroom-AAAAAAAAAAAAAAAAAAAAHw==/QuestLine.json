@@ -3,7 +3,7 @@
     "betterquesting:10": {
       "bg_image:8": "",
       "bg_size:3": 256,
-      "desc:8": "(some) HV machines & Cleanroom multiblock. Cleanroom is the next step in evolution of circuits, it allows you to craft more powerful circuits.",
+      "desc:8": "Your LV Circuit Assembler can already build an IC2 Advanced Circuit. For the next step, set up a cleanroom for CPU engraving and processor assembly. Wafer dicing can stay outside.",
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 1172,

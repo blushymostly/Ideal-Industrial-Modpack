@@ -2,11 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 403
+      "questIDLow:4": 430
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 430
+      "questIDLow:4": 186
     }
   },
   "properties:10": {
@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use paper to make the cable from wire.\n\n[note]Next on this path — Electronic Circuit.[/note]",
+      "desc:8": "Combine one single red alloy wire with a rubber sheet in the crafting grid. Repeat twice. The three insulated cables fill the bottom row of your IC2 circuit recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

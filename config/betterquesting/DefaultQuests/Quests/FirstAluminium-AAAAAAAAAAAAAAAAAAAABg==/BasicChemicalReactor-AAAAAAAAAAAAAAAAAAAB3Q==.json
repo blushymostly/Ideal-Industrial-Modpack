@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can be used to produce some chemicals.\n\n[note]Next on this path — Rubber Sheet, Fertilizer, Sodium Hydroxide Dust.[/note]",
+      "desc:8": "Combine nine raw rubber dust and one sulfur dust in a chemical reactor. The resulting 1,296 mB of molten rubber casts into nine sheets.\n\nThe steam method used six raw rubber dust per sheet. You can also pipe some molten rubber straight into an assembler for cable insulation.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

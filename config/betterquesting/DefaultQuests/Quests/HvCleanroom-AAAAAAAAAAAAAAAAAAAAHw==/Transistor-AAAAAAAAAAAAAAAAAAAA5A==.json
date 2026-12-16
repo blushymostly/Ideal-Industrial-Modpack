@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of circuits.\n\n[note]Next on this path — Any Transistor.[/note]",
+      "desc:8": "Bend a silicon ingot into a plate. Add six fine tin wires and 144 mB of polyethylene in an LV assembler for eight transistors, enough for two IC2 Advanced Circuits.\n\nUse the plain silicon plate here. Save wafers from the cutting machine for engraving.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

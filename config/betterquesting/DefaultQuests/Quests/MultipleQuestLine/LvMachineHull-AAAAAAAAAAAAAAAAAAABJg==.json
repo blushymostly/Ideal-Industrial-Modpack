@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The Steam Turbine is close. Next step is the LV machine hull - craft it now.\n\n[note]Next on this path — Basic Steam Turbine, Low Voltage Transformer, Forming Press.[/note]",
+      "desc:8": "Add two tin cables and the plates shown in NEI to a steel machine casing. Check the output icon for the wired hull before putting your tools away.\n\nYour turbine takes one hull. The first machine it powers needs another.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

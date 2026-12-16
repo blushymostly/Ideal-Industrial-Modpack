@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft one of: Common Transistor or SMD Transistor.\n\n[note]Next on this path — Advanced Circuit.[/note]",
+      "desc:8": "Either branch can supply your first IC2 Advanced Circuit. Prepare four matching transistors. Start with standard silicon parts and switch to SMDs for batch production.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

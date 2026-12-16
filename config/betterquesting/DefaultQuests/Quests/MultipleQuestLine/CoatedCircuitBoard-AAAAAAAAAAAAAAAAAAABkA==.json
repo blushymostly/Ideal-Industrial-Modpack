@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A few more steps, and you will be able to ctaft basic circuits.\n\n[note]Next on this path — Electronic Circuit, Basic Wafer.[/note]",
+      "desc:8": "Coat three wooden plates with two sticky resin at the workbench. Keep one board for your first circuit and the others for more machines.\n\nLater an assembler with refined glue can coat eight plates with one sticky resin.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

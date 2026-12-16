@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a wiremill...\n\n[note]Next on this path — Advanced Circuit, SMD Resistor, Signal Circuit.[/note]",
+      "desc:8": "Feed two electrum ingots into a wiremill on setting 3. This gives the 16 fine wires for an IC2 Advanced Circuit.\n\nKeep four more wires for a batch of SMD resistors. You can already assemble them at MV.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

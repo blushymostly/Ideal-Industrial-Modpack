@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better than a simple electronic circuit. Can be used to craft MV tier machines.\n\n[note]Next on this path — Emitter (MV), Sensor (MV), Advanced Electrolyzer.[/note]",
+      "desc:8": "You can reach MV circuits at the crafting table. Surround a diode with four IC2 circuits in a cross. Put steel casings in opposite corners and red alloy cables in the other two.\n\nMake two for the LV Circuit Assembler. Once you can dice silicon, you can make circuits of the same tier on phenolic boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -92,6 +92,42 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 4,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemPartCircuit"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32715,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "2:10": {
+          "Count:3": 2,
+          "Damage:2": 18305,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.02"
+        },
+        "3:10": {
+          "Count:3": 2,
+          "Damage:2": 2006,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

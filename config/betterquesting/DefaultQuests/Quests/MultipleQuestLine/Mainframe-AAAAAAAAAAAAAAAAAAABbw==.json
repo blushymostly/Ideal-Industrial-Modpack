@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An IV tier Circuit.\n\n[note]Next on this path — Data Access Hatch, Processing Array, Advanced Circuit Assembling III.[/note]",
+      "desc:8": "Start with an aluminium frame. Install four workstations, four inductors, 24 capacitors, 16 RAM chips and 12 single annealed copper wires.\n\nThis IV circuit needs an HV Circuit Assembler in the cleanroom and 288 mB of solder. Check that you can supply 480 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

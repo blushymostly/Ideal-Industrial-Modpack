@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Nice machine that may do useful work for you. As an example: cut wood to planks, cut steel plate to casings, cut wool to carpet, cut rod to bolts and other else. So it may process your stuff with more efficient (in most cases).\n\nOpen the Cutter in NEI and check the coolant slot before connecting a pipe. Compare water, distilled water and lubricant for the same cut. Check the duration and fluid amount for the variant you plan to use.",
+      "desc:8": "Start by saving steel. One steel plate and water give two item casings in the LV cutter. Building the machine takes two LV circuits and a diamond blade.\n\nCutting plates and silicon needs no selector. If NEI shows several fluids, supply one of them. Lubricant usually halves the cutting time.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -96,6 +96,60 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 1246,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "1:10": {
+          "Count:3": 2,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemPartCircuit"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "minecraft:glass"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 32630,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 11,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 32721,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 32600,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

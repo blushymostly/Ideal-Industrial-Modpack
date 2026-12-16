@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can produce circuits like the basic tier machine, but more powerful ones.\n\n[note]Next on this path — Microprocessor, Integrated Processor.[/note]",
+      "desc:8": "Use IC2 Advanced Circuits to build the MV machine. For processors, reserve a spot in the cleanroom beside the engraver. Plan a solder supply and power feed before closing the room.\n\nOnce the line is running, one batch of microprocessors yields four LV circuits.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

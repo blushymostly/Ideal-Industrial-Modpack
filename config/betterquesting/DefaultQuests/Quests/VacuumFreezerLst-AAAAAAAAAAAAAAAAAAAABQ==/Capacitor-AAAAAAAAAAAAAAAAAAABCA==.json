@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 3 in the MV assembler with plastic film, two sheets of aluminium foil and 144 mB of molten polyethylene. You get eight capacitors. Tantalum foil raises the yield to twelve.\n\n[note]Next on this path — No Circuit LC Recipe, Any Capacitor.[/note]",
+      "desc:8": "Start by making two capacitors from a polyethylene sheet and two aluminium foils. Roll plastic into foil for batch production.\n\nAn MV assembler on setting 3 makes eight capacitors from one plastic foil, two aluminium foils and 144 mB of polyethylene. Tantalum foil raises the yield to twelve.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

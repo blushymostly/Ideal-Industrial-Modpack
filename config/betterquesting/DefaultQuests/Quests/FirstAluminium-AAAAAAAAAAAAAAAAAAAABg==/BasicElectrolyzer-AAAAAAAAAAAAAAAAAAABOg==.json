@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It can disintegrate most chemical compounds to simple substances.\n\n[note]Next on this path — Hydrogen Gas, Silicon Dust, Oxygen Gas.[/note]",
+      "desc:8": "Separate compound dusts into their constituents. Check the batch size in NEI and leave room for gases and cells.\n\nFor example, five arsenic trioxide dust return oxygen and two arsenic dust. This starts the gallium arsenide route for diodes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

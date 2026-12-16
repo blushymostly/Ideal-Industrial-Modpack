@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an iron ingot and charcoal or charcoal blocks to get steel ingots.\n\n[note]Next on this path — Diamond Drill Tip, Black Steel Dust, Magnetic Steel Rod.[/note]",
+      "desc:8": "Turn the first steel ingots into plates. You will need blanks for two molds, circuit casings and an LV machine casing.\n\nWhile waiting for another smelt, prepare raw rubber and sulfur. Insulation production can start as soon as the plate mold is ready.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

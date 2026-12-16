@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "...from a NanoCPU wafer with a cutting saw.\n\n[note]Next on this path — Lapotronic Energy Orb, Nanoprocessor.[/note]",
+      "desc:8": "One NanoCPU wafer yields seven chips. Dicing takes only 48 EU/t and coolant. The assembled circuit needs considerably more power, so plan a separate supply for it.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

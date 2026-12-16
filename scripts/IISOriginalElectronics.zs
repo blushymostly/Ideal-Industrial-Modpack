@@ -2,11 +2,35 @@
 // Ingredient IDs follow the current ItemList bindings.
 import minetweaker.item.IIngredient;
 import minetweaker.item.IItemStack;
+import minetweaker.liquid.ILiquidStack;
 import mods.gregtech.AlloySmelter;
 import mods.gregtech.Assembler;
 import mods.gregtech.ChemicalBath;
 import mods.gregtech.ChemicalReactor;
 import mods.gregtech.CircuitAssembler;
+import mods.gregtech.CuttingSaw;
+import mods.gregtech.RecipeRemover;
+
+// GT5U and IIS Original Recipes both register these boule/coolant pairs.
+// RecipeRemover ignores fluid amounts and removes one match at a time.
+// Replace both matches to avoid depending on their registration order.
+function cutBoule(boule as IItemStack, wafers as IItemStack, coolant as ILiquidStack, ticks as int, eut as int) {
+    RecipeRemover.remove("gt.recipe.cuttingsaw", [boule], [coolant]);
+    RecipeRemover.remove("gt.recipe.cuttingsaw", [boule], [coolant]);
+    CuttingSaw.addRecipe([wafers], boule, coolant, ticks, eut);
+}
+
+// Same wafer yield as GTNH at half the time and less EU and coolant.
+// Preserve the separate high-yield purified-water recipes.
+function sliceSilicon(boule as IItemStack, wafers as IItemStack, water as int, distilled as int, lubricant as int, ticks as int, eut as int) {
+    cutBoule(boule, wafers, <liquid:water> * water, ticks, eut);
+    cutBoule(boule, wafers, <liquid:ic2distilledwater> * distilled, ticks, eut);
+    cutBoule(boule, wafers, <liquid:lubricant> * lubricant, ticks / 2, eut);
+}
+
+sliceSilicon(<gregtech:gt.metaitem.03:32030>, <gregtech:gt.metaitem.03:32033> * 16, 5, 3, 1, 400, 8);
+sliceSilicon(<gregtech:gt.metaitem.03:32031>, <gregtech:gt.metaitem.03:32034> * 32, 80, 60, 20, 800, 64);
+sliceSilicon(<gregtech:gt.metaitem.03:32032>, <gregtech:gt.metaitem.03:32035> * 64, 960, 721, 240, 1600, 384);
 
 // Match GTNH SubstituteFluidStack.soldering for the same amount of work.
 function addCircuit(output as IItemStack, inputs as IIngredient[], amount as int, ticks as int, eut as int) {

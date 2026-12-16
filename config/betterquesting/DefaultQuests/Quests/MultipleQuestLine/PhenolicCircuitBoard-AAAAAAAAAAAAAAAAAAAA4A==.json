@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Just drop wood logs into a macerator to get wood pulp. Place it to an assembly machine with mold plate and glue. To get glue, use a centrifuge and sticky resin. Another way is not so profitable because of higher consumption of glue - use a cell with glue and 8 wood pulps to make a Phenolic Circuit Board on a crafting table.",
+      "desc:8": "Replace resin with glue. Combine eight wood pulp and a glue cell at the workbench for eight phenolic boards.\n\nAn assembler with a plate mold can meter out 100 mB of refined glue per board. Prepare boards for both tiers of integrated circuits.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

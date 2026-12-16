@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Mining faster than you can crush? Run up to eight batches at a time. Later, compare secondary outputs with an HV macerator. Bronze structure 3×4×3. Use 14–17 bronze-plated bricks plus 8 bronze frames and a bronze gearbox. Crush ore before washing.",
+      "desc:8": "Mining faster than you can crush? Run up to eight batches at a time. Later, compare secondary outputs with an HV macerator. Bronze structure 3×4×3. Use 14–17 bronze-plated bricks plus 8 bronze frames and a bronze gearbox. Crush ore before washing.\n\nFor a second line, try an MV assembler. Supply four bronze-plated bricks, a tumbaga frame, two diamonds and two pistons. Controller assembly takes 120 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

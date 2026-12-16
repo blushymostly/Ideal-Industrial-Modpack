@@ -3,6 +3,10 @@
     "0:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 191
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 490
     }
   },
   "properties:10": {
@@ -17,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put Gallium and Arsenic ingots to EBF to get an alloy of them.\n\n[note]Next on this path — Gallium Arsenide Way.[/note]",
+      "desc:8": "Smelt gallium dust into an ingot and put it in the EBF with one arsenic ingot. After 30 seconds at 1,200 K and 120 EU/t you get two gallium arsenide ingots. No circuit selector is needed.\n\nFor diodes, macerate an ingot and split the dust into four small piles. For quantum electronics, reserve two whole ingots per wafer.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

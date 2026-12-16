@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft both steam buses. Feed raw materials into the input bus and route the output to a chest. Check NEI for hatch positions. Pick any machine below. Tasks detect the controller and let you keep it.",
+      "desc:8": "Install an input bus for raw materials and leave space to unload the output bus. Check their positions in the structure in NEI. Pick the first machine according to your workshop's bottleneck.\n\nOnce you have an LV assembler, the same parts make both buses. Setting 1 gives the input bus and 2 gives the output bus.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

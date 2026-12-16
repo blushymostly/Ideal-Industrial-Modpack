@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Microprocessors require a cleanroom. Stock the boards and solder before starting the line. [note]Check the SoC recipe. One chip makes two microprocessors.[/note]",
+      "desc:8": "In a cleanroom, load the MV Circuit Assembler with one plastic board, four each of CPU chips, resistors, capacitors and transistors, two fine copper wires and 72 mB of solder.\n\nCollect four LV circuits in one cycle. This restocks your basic machines without hand crafting more tubes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

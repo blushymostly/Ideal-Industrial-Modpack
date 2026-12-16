@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It can push. Maybe.\n\n[note]Next on this path — Basic Bending Machine, Basic Lathe, Basic Fluid Extractor.[/note]",
+      "desc:8": "Add steel plates, rods, a small gear and two tin cables to a motor. The piston goes into a robot arm, so set aside two additional motors for that arm.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

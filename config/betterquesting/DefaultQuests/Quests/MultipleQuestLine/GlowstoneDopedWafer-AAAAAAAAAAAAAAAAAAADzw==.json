@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use advanced cutting saw (at least MV tier)\n\n[note]Next on this path — NOR Memory Chip (Wafer), NAND Memory Chip (Wafer).[/note]",
+      "desc:8": "Slice the glowstone-doped boule in an MV cutter at 64 EU/t. You get 32 wafers in 40 seconds with 80 mB of water or 60 mB of distilled water. With 20 mB of lubricant it takes 20 seconds. No circuit selector is needed.\n\nSave these wafers for the HV engraver. Choose between bulk CPU production and new types of memory.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

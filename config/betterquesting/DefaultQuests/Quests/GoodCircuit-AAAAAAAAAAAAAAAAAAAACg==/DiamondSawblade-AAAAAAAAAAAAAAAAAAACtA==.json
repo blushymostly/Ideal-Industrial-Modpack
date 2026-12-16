@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The main part of cutting machine.\n\n[note]Next on this path — Advanced Cutting Machine II, Advanced Cutting Machine, Basic Cutting Machine.[/note]",
+      "desc:8": "Place four small piles of diamond dust around a cobalt brass gear in a cross. An assembler takes one full dust and the same gear.\n\nThe blade goes into the machine when you build it. You do not need a fresh blade for each cut.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

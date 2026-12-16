@@ -2,7 +2,7 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 314
+      "questIDLow:4": 477
     }
   },
   "properties:10": {
@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Now you've got to have all the machines to create it. The way is: cobblestone into a hammer -> gravel into a hammer again -> sand into a furnace -> glass into a forge hammer (or a macerator) -> glass dust into a centrifuge -> silicon dioxide into an electrolyzer. On the last step you obtain oxygen as a sub-product, don't get rid of it, it is a useful gas.",
+      "desc:8": "Collect 32 silicon dust for the first boule. A chemical reactor can combine three Nether quartz dust with two magnesium dust for one silicon dust and four magnesia dust.\n\nReserve the dust for crystal growth. Save silicon ingots for transistor plates.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

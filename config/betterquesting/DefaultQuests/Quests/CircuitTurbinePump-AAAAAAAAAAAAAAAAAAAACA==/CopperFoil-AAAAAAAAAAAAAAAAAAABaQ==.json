@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "...with a hammer or a metal bender.\n\n[note]Next on this path — Plastic Circuit Board, Epoxy Circuit Board, Fine copper wire.[/note]",
+      "desc:8": "Hammer a copper plate into foil and cut the foil into fine wire. Later a bending machine on setting 10 gives four foils directly from an ingot.\n\nKeep some foil intact for etching circuit boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

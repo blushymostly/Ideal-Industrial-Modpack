@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An important part of a steam turbine. To craft it you have to prepare 4 tin plates, a tin ring and a tin screw. Tin rings are crafted from tin rods with a hammer. Tin screws - also from tin rods, but using a saw and a file. The following tools are required for rotor crafting: a hammer, a file and a screwdriver.",
+      "desc:8": "Place a tin ring in the center and four plates in the corners. Fit a tin screw, hammer, file and screwdriver into the remaining slots as shown in NEI.\n\nMake three rotors. The turbine needs two and the pump takes the third.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

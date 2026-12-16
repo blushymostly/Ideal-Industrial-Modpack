@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft one of: LV or MV Cutting Machine.\n\n[note]Next on this path — Diamond Plate, Wafer, Plate (Sapphire, Opal, Topaz).[/note]",
+      "desc:8": "Either cutter can slice the first silicon boule. If you have aluminium and Good Circuits, go straight to MV. It can slice the boule and dice the wafers after engraving.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

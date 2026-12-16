@@ -3,6 +3,18 @@
     "0:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 482
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 481
+    },
+    "2:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 294
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 296
     }
   },
   "properties:10": {
@@ -17,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Try automating the steam workshop first. Circuit 8 folds eight bronze plates into a hull. For a bricked hull use circuit 6, five plates and three brick blocks. When making steam buses, use circuit 1 for input and 2 for output.\n\n[note]Next on this path — 1x Copper Cable, Tin Electron Tube, Raw Carbon Mesh.[/note]",
+      "desc:8": "Start with resistors. Four fine copper wires and coal dust give 12 without paper. Then supply molten rubber and set the circuit to 24 for single-wire insulation.\n\nFor steam workshop upgrades, setting 8 makes a bronze hull and 9 makes a steel hull. Settings 1 and 2 distinguish the steam multiblock input and output buses.\n\nBuild a separate Circuit Assembler for soldering boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -88,6 +100,48 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 32650,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "1:10": {
+          "Count:3": 2,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemPartCircuit"
+        },
+        "2:10": {
+          "Count:3": 2,
+          "Damage:2": 32630,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 11,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "4:10": {
+          "Count:3": 2,
+          "Damage:2": 1246,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

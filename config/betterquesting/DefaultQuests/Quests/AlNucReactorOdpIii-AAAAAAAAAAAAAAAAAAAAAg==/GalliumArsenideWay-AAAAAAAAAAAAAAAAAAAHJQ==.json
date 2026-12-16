@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You have to prepare next items: Gallium Arsenide Ingot, Quantum Eye and NanoCPU Wafer.",
+      "desc:8": "Melt two gallium arsenide ingots in a fluid extractor. Feed 288 mB into a chemical reactor with a NanoCPU wafer and two quantum eyes. Supply 1,920 EU/t.\n\nKeep the wafer whole until the reaction is complete. Diced NanoCPU chips cannot be used here.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

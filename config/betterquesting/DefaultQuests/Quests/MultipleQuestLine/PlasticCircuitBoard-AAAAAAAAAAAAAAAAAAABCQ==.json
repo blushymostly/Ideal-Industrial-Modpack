@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It will help you to craft circuits from LV to IV. To craft this use a polyethylene sheet, copper foil and sulfuric acid. Use NEI for more info.",
+      "desc:8": "Etch a polyethylene sheet and copper foil in a chemical reactor with 125 mB of sulfuric acid. This yields one plastic circuit board.\n\nWith the same copper and acid, a PVC sheet yields two boards and a PTFE sheet yields four. Switch materials as your chemical plant expands.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

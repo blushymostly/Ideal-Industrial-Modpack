@@ -1,6 +1,8 @@
 import base64
+from graphlib import TopologicalSorter
 import json
 from pathlib import Path
+import re
 import unittest
 
 from test_build_pack import pack
@@ -72,19 +74,107 @@ class PackSourcesTest(unittest.TestCase):
                 inputs = line.split("[", 1)[1].split("]", 1)[0].split(",")
                 self.assertLessEqual(len(inputs), 6, line)
 
-    def check_quest_materials(self, value, path):
+    def test_silicon_boule_cutting(self):
+        source = self.sources["scripts/IISOriginalElectronics.zs"].decode()
+        # Both registered matches must be removed before adding one IIS cut.
+        remove = 'RecipeRemover.remove("gt.recipe.cuttingsaw", [boule], [coolant]);'
+        self.assertEqual(source.count(remove), 2)
+        self.assertLess(source.rindex(remove), source.index("CuttingSaw.addRecipe("))
+        self.assertEqual(source.count("CuttingSaw.addRecipe("), 1)
+        self.assertIn("CuttingSaw.addRecipe([wafers], boule, coolant, ticks, eut);", source)
+        self.assertCountEqual(
+            [line.strip() for line in source.splitlines() if line.strip().startswith("cutBoule(")],
+            ["cutBoule(boule, wafers, <liquid:water> * water, ticks, eut);",
+             "cutBoule(boule, wafers, <liquid:ic2distilledwater> * distilled, ticks, eut);",
+             "cutBoule(boule, wafers, <liquid:lubricant> * lubricant, ticks / 2, eut);"])
+        self.assertCountEqual(
+            [line.strip() for line in source.splitlines() if line.strip().startswith("sliceSilicon(")],
+            [f"sliceSilicon(<gregtech:gt.metaitem.03:{boule}>, <gregtech:gt.metaitem.03:{boule + 3}>"
+             f" * {count}, {water}, {distilled}, {lubricant}, {ticks}, {eut});"
+             for boule, count, water, distilled, lubricant, ticks, eut in (
+                 (32030, 16, 5, 3, 1, 400, 8),
+                 (32031, 32, 80, 60, 20, 800, 64),
+                 (32032, 64, 960, 721, 240, 1600, 384))])
+
+    def test_batch_component_feedstocks(self):
+        source = self.sources["scripts/IISBatchComponents.zs"].decode()
+        # Follow the script's aliases so a part cannot silently switch to another
+        # material or consume a programmed circuit.
+        aliases = dict(re.findall(r"^var (\w+) = (.+);$", source, re.MULTILINE))
+        recipes = []
+        for machine, args in re.findall(r"^(\w+)\.addRecipe\(([^;]+)\);", source, re.MULTILINE):
+            args = re.sub(r"\b\w+\b", lambda m: aliases.get(m[0], m[0]), args)
+            recipes.append((machine, " ".join(args.replace("gregtech:gt.metaitem.01:", "").split())))
+        for args in (
+            "[<2616>, <2615>], <liquid:sulfurdioxide> * 1000, [<2827>], <liquid:oxygen> * 3000, 120, 120, 1200",
+            "[<11980> * 2], [<11037>, <11039>], 600, 120, 1200",
+            "[<11613>], null, [<2612>], <liquid:oxygen> * 2000, 600, 120, 1500",
+            "[<11381>], null, [<2381>, <gregtech:gt.integrated_circuit:11> * 0], "
+            "<liquid:oxygen> * 1000, 800, 120, 1000",
+            "[<12080>], [<2080>, <gregtech:gt.integrated_circuit:1> * 0], 2400, 480, 2400",
+        ):
+            self.assertIn(("BlastFurnace", args), recipes)
+        self.assertIn(("VacuumFreezer", "<11080>, <12080>, 540"), recipes)
+        self.assertIn(("Mixer", "<2381> * 3, [<minecraft:redstone>, <2020>, <2535>, "
+                       "<gregtech:gt.integrated_circuit:3> * 0], 300, 8"), recipes)
+        diodes = [args for machine, args in recipes if machine == "Assembler" and args.startswith("<32715>")]
+        self.assertEqual(len(diodes), 8)
+        self.assertEqual(sum("<1980>" in args for args in diodes), 4)
+        for args in diodes:
+            self.assertIn("<gregtech:gt.integrated_circuit:4> * 0", args)
+
+    def test_electronics_progression(self):
+        quests = {}
+        for path, data in self.sources.items():
+            if path.startswith("config/betterquesting/DefaultQuests/Quests/") and path.endswith(".json"):
+                row = json.loads(data)
+                quests[row["questIDLow:4"]] = row
+        graph = {i: {p["questIDLow:4"] for p in row["preRequisites:9"].values()}
+                 for i, row in quests.items()}
+        ancestors = {}
+        for i in TopologicalSorter(graph).static_order():
+            ancestors[i] = graph[i].union(*(ancestors[parent] for parent in graph[i]))
+        # A steam-only path must reach the first cables before the LV turbine.
+        for i in (289, 416, 1034):
+            self.assertTrue({1711, 327, 479, 186} <= ancestors[i])
+            self.assertFalse({296, 477, 480, 284} & ancestors[i])
+        self.assertEqual(graph[284], {400, 406, 409, 412, 416})
+        self.assertTrue({284, 245, 495, 733, 732, 222, 225, 227, 232} <= ancestors[236])
+        for i, item, task_type in [(284, "IC2:itemPartCircuit", "crafting"),
+                                   (236, "IC2:itemPartCircuitAdv", "retrieval")]:
+            props = quests[i]["properties:10"]["betterquesting:10"]
+            task = quests[i]["tasks:9"]["0:10"]
+            stack = {"id:8": item, "Damage:2": 0, "Count:3": 1, "OreDict:8": ""}
+            self.assertEqual(props["icon:10"], stack)
+            self.assertEqual(task["requiredItems:9"], {"0:10": stack})
+            self.assertEqual(task["taskID:8"], "bq_standard:" + task_type)
+            self.assertEqual(task.get("consume:1", 0), 0)
+        first = quests[284]["tasks:9"]["0:10"]
+        self.assertEqual(first["allowCraft:1"], 1)
+        self.assertEqual(first["allowSmelt:1"], 0)
+        self.assertEqual(quests[284]["properties:10"]["betterquesting:10"]["lockedProgress:1"], 1)
+        for i in (284, 245, 296, 483, 495, 1197, 733, 225, 227, 236):
+            parts = quests[i]["tasks:9"]["1:10"]
+            self.assertEqual(parts["taskID:8"], "bq_standard:optional_retrieval")
+            self.assertEqual(parts["consume:1"], 0)
+
+    def check_quest_materials(self, value, path, allowed_circuit=None):
         if isinstance(value, list):
             for entry in value:
-                self.check_quest_materials(entry, path)
+                self.check_quest_materials(entry, path, allowed_circuit)
         if not isinstance(value, dict):
             return
         if "Count:3" in value and "id:8" in value:
             item = value["id:8"]
             self.assertNotIn(item, {
                 "Railcraft:firestone.raw", "Forestry:woodPulp", "Forestry:ingotCopper", "Forestry:ingotTin",
-                "IC2:itemCasing", "IC2:itemPartCircuit", "IC2:itemPartCircuitAdv",
+                "IC2:itemCasing",
                 "minecraft:diamond_ore", "minecraft:iron_ore",
             }, path)
+            if item in ("IC2:itemPartCircuit", "IC2:itemPartCircuitAdv"):
+                self.assertEqual(item, allowed_circuit, path)
+                self.assertEqual(value["OreDict:8"], "", path)
+                self.assertEqual(value["Damage:2"], 0, path)
             self.assertNotIn((item, value.get("Damage:2", 0)), {
                 ("IC2:itemDust2", 3), ("IC2:itemIngot", 0), ("IC2:itemIngot", 1),
                 ("GalacticraftCore:item.meteoricIronIngot", 0),
@@ -93,7 +183,7 @@ class PackSourcesTest(unittest.TestCase):
                 self.assertNotRegex(value.get("OreDict:8", ""),
                                     r"^(dust|ingot|plate|pulp|ore[A-Z]|nugget|stick|rotor|gearGt|bolt|crushed|foil|screw)", path)
         for entry in value.values():
-            self.check_quest_materials(entry, path)
+            self.check_quest_materials(entry, path, allowed_circuit)
 
     def test_default_quest_files_and_translations(self):
         root = "config/betterquesting/DefaultQuests/"
@@ -138,7 +228,16 @@ class PackSourcesTest(unittest.TestCase):
                 quests.add(uid)
                 references.update(token(item) for item in row["preRequisites:9"].values())
             props = row["properties:10"]["betterquesting:10"]
-            self.check_quest_materials(row, path)
+            # Exact IIS circuit outputs and their early recipe checklists only.
+            allowed = None
+            if kind == "questline" and row["questLineIDLow:4"] == 8:
+                allowed = "IC2:itemPartCircuit"
+            elif kind == "quest":
+                if row["questIDLow:4"] in (284, 245, 296, 483, 1197):
+                    allowed = "IC2:itemPartCircuit"
+                elif row["questIDLow:4"] == 236:
+                    allowed = "IC2:itemPartCircuitAdv"
+            self.check_quest_materials(row, path, allowed)
             expected = {"Soularium Dust": 2379, "Soularium Ingot": 11379,
                         "Redstone Alloy Dust": 2381, "Redstone Alloy Plate": 17381}
             if props["name:8"] in expected:

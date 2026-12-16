@@ -6,11 +6,11 @@
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 477
+      "questIDLow:4": 478
     },
     "2:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 478
+      "questIDLow:4": 327
     }
   },
   "properties:10": {
@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You can craft it from molten rubber.\n\n[note]Next on this path — Rubber Rod.[/note]",
+      "desc:8": "Combine three raw rubber dust with one sulfur dust in a steam alloy smelter. Repeat for a second rubber bar, then clear both input slots to press the sheet.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

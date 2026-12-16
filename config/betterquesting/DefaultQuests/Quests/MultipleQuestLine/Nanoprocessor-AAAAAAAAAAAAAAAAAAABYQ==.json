@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The best HV tier circuit.\n\n[note]Next on this path — Nanoprocessor Assembly, Advanced Wafer, Nano Circuit Way.[/note]",
+      "desc:8": "In a cleanroom, mount a NanoCPU, two each of SMD resistors, transistors and capacitors, and two fine electrum wires on an epoxy board with 72 mB of solder.\n\nThe result is an HV circuit, but this recipe draws 600 EU/t. Use an EV Circuit Assembler even if an HV machine is idle.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

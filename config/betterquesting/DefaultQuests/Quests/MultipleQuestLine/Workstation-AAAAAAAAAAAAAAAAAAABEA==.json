@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier circuit.\n\n[note]Next on this path — Vacuum Freezer, Emitter (EV), Mainframe.[/note]",
+      "desc:8": "Load two plastic boards, three processor assemblies, four diodes, four RAM chips and six fine electrum wires. Add 144 mB of solder.\n\nAn MV Circuit Assembler in a cleanroom can make this EV circuit because the recipe draws 90 EU/t. Reserve four workstations for a mainframe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

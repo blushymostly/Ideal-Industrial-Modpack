@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A controller for a cleanroom multiblock. This is a room designed for placing there precision laser engravers in order to produce high tech items. Min size is 3 by 3 and height is 4.",
+      "desc:8": "Leave room for the laser engraver and circuit assembler. Check the walls, filters and doors against the controller structure in NEI. Close the doors and let the room clean up.\n\nTest the room with CPU engraving. The cutter can stay outside.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

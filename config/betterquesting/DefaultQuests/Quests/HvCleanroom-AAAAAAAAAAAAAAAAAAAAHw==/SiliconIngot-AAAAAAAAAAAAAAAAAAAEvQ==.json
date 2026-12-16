@@ -2,7 +2,7 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 351
+      "questIDLow:4": 114
     }
   },
   "properties:10": {
@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may get it from silicon dust by common furnace.\n\n[note]Next on this path — Silicon Plate.[/note]",
+      "desc:8": "Make silicon ingots for transistors. Feed three silicon dioxide dust and two carbon dust to an EBF at 1,200 K and 120 EU/t for one ingot and ash.\n\nSend the ingot to the bender. This process skips crystal growth.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

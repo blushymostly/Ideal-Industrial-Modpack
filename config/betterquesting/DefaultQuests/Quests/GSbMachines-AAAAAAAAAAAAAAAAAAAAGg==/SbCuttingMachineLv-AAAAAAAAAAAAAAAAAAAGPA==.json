@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Supply coolant and slice the workpiece. Compare water, distilled water and lubricant per batch.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Try cutting a steel plate with water. You get two casings without a circuit selector. For a basalt plate from basalt stone use setting 3. The selector stays in the machine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

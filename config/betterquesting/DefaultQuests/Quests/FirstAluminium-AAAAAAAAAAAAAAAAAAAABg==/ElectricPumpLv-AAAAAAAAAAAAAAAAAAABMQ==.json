@@ -6,11 +6,11 @@
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 306
+      "questIDLow:4": 742
     },
     "2:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 155
+      "questIDLow:4": 285
     }
   },
   "properties:10": {
@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You should be already familiar with all parts of a pump. except a few new ones: tin screw and paper or rubber ring. A pump is not only a part of other machines, it is also a useful tool to transport fluids in and out of machines. Click RMB + Shift on a placed pump to open GUI.",
+      "desc:8": "Fit two rubber rings, a tin rotor and screw, a medium bronze pipe, a motor and a tin cable. You also need a screwdriver and wrench.\n\nBuild a spare pump for your fluid solidifier. It will let you cast sheets directly from molten rubber.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

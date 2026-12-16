@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This cable can use voltage of 128 eu/t. And this is the base for MV tier. To craft it you have to smelt rubber with a fluid extractor and pour it into an assembler. Then add there copper wire and a programmed circuit with configuration 24. Use NEI to find the recipe.",
+      "desc:8": "Set your assembler to 24 and supply 144 mB of molten rubber per single copper wire. Keep spare cable for MV hulls and machines.\n\nCheck the voltage tier of each section of your existing LV network before connecting a new generator.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

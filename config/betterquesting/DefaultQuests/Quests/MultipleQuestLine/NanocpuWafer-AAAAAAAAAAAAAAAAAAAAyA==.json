@@ -15,6 +15,10 @@
     "3:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 350
+    },
+    "4:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 196
     }
   },
   "properties:10": {
@@ -29,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A basic component to craft HV+ tier Circuits.\n\n[note]Next on this path — Nanocomponent CPU, IGP way, Gallium Arsenide Way.[/note]",
+      "desc:8": "Reserve a whole CPU wafer before dicing. Feed it to an EV chemical reactor with 16 IC2 carbon fibres and 576 mB of molten glowstone.\n\nKeep some NanoCPU wafers whole. They are the starting material for quantum wafers.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

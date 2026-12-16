@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The cheap way to craft fine wires is to use wiremill instead of using wire cutter on a foil.\n\n[note]Next on this path — Fine Red Alloy Wire, Basic Wiremill.[/note]",
+      "desc:8": "Before electricity, cut plates into single wire and foil into fine wire. Once the turbine runs, make a wiremill. Both products can then start from an ingot and a circuit setting.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

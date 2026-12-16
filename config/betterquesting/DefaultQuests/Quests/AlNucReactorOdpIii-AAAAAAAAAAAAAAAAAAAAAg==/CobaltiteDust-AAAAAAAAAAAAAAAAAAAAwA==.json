@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Height to search: 10-40 NICKEL vein (Garnierite, Nickel, Cobaltite, Pentlandite). You can create a cobalt pickaxe that can dig even diamond blocks. To make a cobalt ingot from cobaltite dust you have to put it into your primitive blast furnace with coal or charcoal. Or you can directly put cobaltite ore into a regular furnace (but with lower efficiency). In the second case you will get 1 ingot per ore block instead of 2 ingots per block ore when using a macerator and a primitive blast furnace.",
+      "desc:8": "Save some cobaltite from nickel veins. Grind it down to dust and collect at least five portions. After roasting, that gives enough arsenic trioxide for one electrolyzer cycle.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

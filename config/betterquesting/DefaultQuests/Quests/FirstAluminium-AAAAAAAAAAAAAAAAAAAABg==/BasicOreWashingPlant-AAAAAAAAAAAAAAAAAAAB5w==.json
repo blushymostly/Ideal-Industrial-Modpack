@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Now you can wash crushed ore to get by-products. There are 4 ways how to wash by using different programmed circuits. With config \"1\" - a fast wash without by-products. \"2\" - also fast washing without by-products, but you will get dirty water in the output hatch of your washing plant. \"3\" - slow, but you will get by-products. \"4\" - also as \"3\", but with dirty water in the output.",
+      "desc:8": "Wash one crushed zinc ore with 1,000 mB of water and provide an outlet for dirty water. With distilled water you need only 200 mB and less time.\n\nMacerate the purified ore again for a chance at gallium for your first diodes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

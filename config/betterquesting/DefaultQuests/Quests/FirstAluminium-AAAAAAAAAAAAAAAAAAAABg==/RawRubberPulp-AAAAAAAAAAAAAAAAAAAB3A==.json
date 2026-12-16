@@ -2,15 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 474
+      "questIDLow:4": 1711
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 475
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 1711
+      "questIDLow:4": 463
     }
   },
   "properties:10": {
@@ -25,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "...can be obtained from sticky resin. Needed to create rubber.\n\n[note]Next on this path — Rubber Sheet, Rubber Bar.[/note]",
+      "desc:8": "Extract two sticky resin in a steam extractor. The six raw rubber dust make two rubber bars, enough to press a single sheet.\n\nOnce you have a chemical reactor, save raw rubber for molten rubber production.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -53,7 +49,7 @@
       "notification_title_scale:5": -1.0,
       "particle_count:3": -1,
       "partySingleReward:1": 0,
-      "questLogic:8": "OR",
+      "questLogic:8": "AND",
       "repeatTime:3": -1,
       "repeat_relative:1": 1,
       "simultaneous:1": 0,

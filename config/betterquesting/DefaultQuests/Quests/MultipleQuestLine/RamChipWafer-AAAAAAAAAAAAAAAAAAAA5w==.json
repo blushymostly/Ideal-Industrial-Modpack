@@ -7,6 +7,10 @@
     "1:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 47
+    },
+    "2:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 732
     }
   },
   "properties:10": {
@@ -21,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Another type of wafer.\n\n[note]Next on this path — Random Access Memory Chip.[/note]",
+      "desc:8": "Fit a cyan lens in the MV engraver. A green sapphire lens works here. Feed in a plain wafer left over from the first silicon run.\n\nSend the patterned RAM wafer to the cutter. One wafer supplies several generations of circuits.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -32,7 +36,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "RAM chip (wafer)",
+      "name:8": "RAM Wafer",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,

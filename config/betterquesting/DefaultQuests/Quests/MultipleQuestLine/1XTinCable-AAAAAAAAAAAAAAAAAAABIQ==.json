@@ -2,15 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 291
+      "questIDLow:4": 1205
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 1205
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 398
+      "questIDLow:4": 186
     }
   },
   "properties:10": {
@@ -25,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft a Tin Cable. It is a basic cable for LV tier.\n\n[note]Next on this path — Electric Motor (LV), LV machine Hull, Ultra Low Voltage Transformer.[/note]",
+      "desc:8": "Combine a single tin wire and a rubber sheet in the crafting grid. Set aside two cables per LV motor and two more per machine hull.\n\nWatch the insulation in NEI. A single device may call for both bare wire and insulated cable in different slots.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

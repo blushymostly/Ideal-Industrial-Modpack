@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created from silicon ingot by few ways.\n\n[note]Next on this path — Transistor.[/note]",
+      "desc:8": "Set the bender to 1 and insert a silicon ingot. The plate goes into the assembler with fine tin wire. If NEI shows engraving instead of transistors, check whether you selected a wafer by mistake.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

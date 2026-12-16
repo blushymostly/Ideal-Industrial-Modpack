@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A basic component to craft circuits from EV to ZPM tier.\n\n[note]Next on this path — QBit Processing Unit.[/note]",
+      "desc:8": "Choose a process for the NanoCPU wafer. Gallium arsenide takes two quantum eyes. Indium gallium phosphide uses radon. You only need to follow one of the two routes.\n\nSend the finished quantum wafer to the cutter.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of some bronze steam machines.\n\n[note]Next on this path — Compressor, Macerator, Forge Hammer.[/note]",
+      "desc:8": "Build your first steam machine hull from bronze plates. Budget two more hulls for a compressor and an extractor.\n\nAn LV assembler on setting 8 can later turn eight bronze plates into a hull without hand tools.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "...from NOR wafer using a cutting saw.\n\n[note]Next on this path — Elite Nanocomputer.[/note]",
+      "desc:8": "Dice a NOR wafer in an MV cutter with coolant for 16 chips. For equal stocks of NOR and NAND, engrave two NOR wafers per NAND wafer.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

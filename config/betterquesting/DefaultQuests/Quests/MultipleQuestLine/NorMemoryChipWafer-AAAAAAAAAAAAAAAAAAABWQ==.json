@@ -11,6 +11,10 @@
     "2:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 975
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 252
     }
   },
   "properties:10": {
@@ -25,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an endereye lens to create a NOR wafer using an HV+ tier precision laser engraver.\n\n[note]Next on this path — NOR Memory Chip.[/note]",
+      "desc:8": "Swap the ender pearl lens for an eye of ender lens. The same doped wafer in the cleanroom HV engraver now yields a NOR wafer.\n\nPlan your batch carefully. This wafer yields half as many chips as a NAND wafer.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

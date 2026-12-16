@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "High tech machine to engrave the wafers or chips to craft powerful circuits.\n\n[note]Next on this path — Central Processing Unit (Wafer), Integrated Logic Circuit (wafer).[/note]",
+      "desc:8": "The engraver patterns a whole silicon wafer. The lens color selects the pattern and the lens stays in the machine. Start with red and cyan. ILC and RAM wafers can be made outside a cleanroom.\n\nDice the result in your MV cutting machine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

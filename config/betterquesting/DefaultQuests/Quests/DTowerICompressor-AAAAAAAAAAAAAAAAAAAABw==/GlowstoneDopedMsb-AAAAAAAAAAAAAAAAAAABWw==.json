@@ -11,6 +11,10 @@
     "2:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 351
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 114
     }
   },
   "properties:10": {
@@ -25,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Silicon + glowstone + nitrogen. You should have already met all that stuff, so use an EBF to get another kind of it. Then just cut the monocrystalline with a cutting machine to get wafers.",
+      "desc:8": "Upgrade the EBF to 2,484 K. Combine 64 silicon dust, eight glowstone dust and 8,000 mB of nitrogen. The run takes ten minutes at 480 EU/t.\n\nPrepare your MV cutter and clear space for 32 doped wafers.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

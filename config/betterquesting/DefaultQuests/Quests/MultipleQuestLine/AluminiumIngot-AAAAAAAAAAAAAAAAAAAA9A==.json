@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put aluminium dust into an EBF (Electric blast furnace) and wait for 85 seconds. Don't forget to feed EBF with sufficient energy during the process (at least 204k of energy per one aluminium ingot excluding energy loss on transmission by wires).",
+      "desc:8": "Smelt an aluminium dust in the EBF at 1,700 K and 120 EU/t for 85 seconds. Check your power supply before starting the run.\n\nTurn the first ingots into MV machine casings. An engraver and cutter of this tier unlock ILC and RAM chips.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

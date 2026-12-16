@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a knife to cut paper.\n\n[note]Next on this path — Electric Pump (LV).[/note]",
+      "desc:8": "Cut a paper ring with a knife. Check ring recipes in NEI before building a pump. Its seals use the same tool on a rubber sheet.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

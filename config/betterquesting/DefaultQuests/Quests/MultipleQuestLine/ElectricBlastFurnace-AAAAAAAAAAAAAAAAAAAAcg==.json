@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "With this multiblock machine you will be able to produce steel faster. Also you may smelt there other refractory metals. For the first run on LV tier use 3 LV energy hatches and connect to them a battery buffer with at least 5 small LV batteries to send 5 amperes (via 8x Tin cable). Or you may use only 2 LV energy hatches with a battery buffer with at less 2 small LV batteries closely connected to each hatch. Note that energy losses at LV tier are high, so don't use long wire connections (in any cases).",
+      "desc:8": "Check the EBF structure in NEI, coil heat and available power before the first run. Leave room for gas input and byproducts.\n\nStart with aluminium at 1,700 K. A silicon boule needs 1,784 K. Compare the controller reading with each recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

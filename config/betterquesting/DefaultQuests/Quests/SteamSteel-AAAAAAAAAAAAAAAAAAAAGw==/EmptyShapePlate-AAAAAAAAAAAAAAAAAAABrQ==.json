@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a hammer, a file and 4 steel plates to craft this shape.\n\n[note]Next on this path — Extruder Shape (Cell), Mold (Ball), Glass Pane.[/note]",
+      "desc:8": "Make two blanks. Follow the patterns in NEI to cut a plate mold for insulation and a ball mold for glass tubes. Both molds are reusable.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

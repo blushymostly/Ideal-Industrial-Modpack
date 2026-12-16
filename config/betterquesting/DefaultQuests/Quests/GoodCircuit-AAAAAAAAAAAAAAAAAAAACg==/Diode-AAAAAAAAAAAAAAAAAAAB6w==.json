@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "To craft a diode you need following materials: a Glass pane, charcoal dust, fine tin wire and a tiny pile of gallium dust.\n\nSet the LV assembler to circuit 4. Four fine copper wires and a silicon wafer make one diode with 288 mB of molten glass or two with 144 mB of molten polyethylene. For larger batches try gallium arsenide and tantalum wire.",
+      "desc:8": "Craft your first MV diodes by putting a tiny pile of gallium between two tin wires. Add two glass panes and two black dye to get four diodes.\n\nOnce you cut silicon, you can spend wafers instead of gallium. With setting 4, four fine copper wires and 144 mB of polyethylene, an assembler makes two diodes per wafer. A small pile of gallium arsenide gives four, but requires an EBF first.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

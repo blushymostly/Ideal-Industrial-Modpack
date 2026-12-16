@@ -7,6 +7,22 @@
     "1:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 494
+    },
+    "2:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 482
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 481
+    },
+    "4:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 294
+    },
+    "5:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 296
     }
   },
   "properties:10": {
@@ -21,7 +37,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "To craft electronic circuits more powerful and cheap than those you can make on a crafting table.\n\n[note]Next on this path — Integrated Logic Circuit.[/note]",
+      "desc:8": "The LV Circuit Assembler mounts components on a board using molten solder. It costs two Good Circuits of tier MV. Craft both by hand to get started.\n\nEven before engraving you can save circuits. A phenolic board, two IC2 circuits, two diodes, two copper wires and solder give one Good Circuit. The workbench recipe needed four IC2 circuits.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -92,6 +108,54 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 32650,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "1:10": {
+          "Count:3": 2,
+          "Damage:2": 32702,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 32680,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "3:10": {
+          "Count:3": 2,
+          "Damage:2": 32630,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 11,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "5:10": {
+          "Count:3": 2,
+          "Damage:2": 1246,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

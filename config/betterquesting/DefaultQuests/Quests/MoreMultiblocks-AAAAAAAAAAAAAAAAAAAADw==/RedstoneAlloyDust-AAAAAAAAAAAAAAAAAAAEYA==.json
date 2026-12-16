@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a mixer to make this dust from redstone coal and silicon dusts\n\n[note]Next on this path — Redstone Alloy Ingot, Pulsating Iron Dust, Conductive Iron Dust.[/note]",
+      "desc:8": "Set a mixer to 3. Combine one redstone, one silicon dust and one coal dust to make three redstone alloy dust.\n\nCheck the name in NEI. The copper-based red alloy used in your first cables is a different material.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

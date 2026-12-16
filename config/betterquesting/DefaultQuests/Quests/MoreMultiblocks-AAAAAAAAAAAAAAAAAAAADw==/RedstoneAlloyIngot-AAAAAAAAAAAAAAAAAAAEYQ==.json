@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put a dust to EBF to get an ingot.\n\n[note]Next on this path — Redstone Alloy Plate.[/note]",
+      "desc:8": "Supply 1,000 mB of oxygen per redstone alloy dust in the EBF. Set the circuit to 11. At 1,000 K and 120 EU/t you get an ingot in 40 seconds.\n\nMelt it and feed the assembler 72 mB at a time. With annealed copper and setting 5 you can make 16 vacuum tubes per cycle.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

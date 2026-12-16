@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Smelt 9 tin and 1 antimony ingots in an alloy smelter to get 10 soldering alloy ingots.\n\n[note]Next on this path — Integrated Logic Circuit, Charging RE Batter, Fine Soldering Alloy Wire.[/note]",
+      "desc:8": "Combine nine tin ingots with one antimony ingot in an electric alloy smelter. Melt the ten ingots of soldering alloy for 1,440 mB, enough for twenty 72 mB cycles.\n\nFor these recipes, substitute 144 mB of tin or 288 mB of lead if you run out of solder.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

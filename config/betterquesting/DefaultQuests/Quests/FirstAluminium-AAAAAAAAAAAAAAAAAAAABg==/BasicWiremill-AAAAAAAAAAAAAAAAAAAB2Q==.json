@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This is a way to produce 2 wires from 1 ingot. Also it is a more profitable way to get fine wires.\n\n[note]Next on this path — Fine Tin Wire, Mining Pipe, 2x Cupronickel Wire.[/note]",
+      "desc:8": "Feed a copper ingot into the wiremill. Setting 1 gives two single wires for motors. Switch to 3 for eight fine wires from the next ingot.\n\nWhen automating the machine, leave the selector in place and replenish only the feedstock.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

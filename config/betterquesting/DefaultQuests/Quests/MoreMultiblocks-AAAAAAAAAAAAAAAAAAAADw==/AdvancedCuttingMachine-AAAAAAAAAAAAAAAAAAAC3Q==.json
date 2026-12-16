@@ -11,6 +11,10 @@
     "2:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 692
+    },
+    "3:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 245
     }
   },
   "properties:10": {
@@ -25,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is enough powerful to cut wafers for circuits.\n\n[note]Next on this path — Integrated Logic Circuit, Central Processing Unit, Glowstone doped Wafer.[/note]",
+      "desc:8": "The MV cutter can dice engraved wafers into chips at 48 EU/t. You need two MV circuits to build the machine.\n\nFor one ILC wafer use 90 mB of water, 67 mB of distilled water or 22 mB of lubricant. Collect eight chips. Leave your programmable circuit in the assembler.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -96,6 +100,60 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 1366,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "1:10": {
+          "Count:3": 2,
+          "Damage:2": 32702,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "minecraft:glass"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 32631,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 12,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 32721,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 32601,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

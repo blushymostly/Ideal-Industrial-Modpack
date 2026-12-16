@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a wire cutter on a copper plate.\n\n[note]Next on this path — Electric Motor (LV), 1x Copper Cable, 4x Copper Wire.[/note]",
+      "desc:8": "Cut a copper plate into single wires. Set aside four bare wires for each LV motor. Fine wire cut from foil will not work for its winding.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

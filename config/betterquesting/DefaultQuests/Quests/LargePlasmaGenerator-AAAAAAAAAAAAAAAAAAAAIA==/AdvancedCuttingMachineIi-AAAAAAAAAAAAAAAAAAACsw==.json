@@ -3,6 +3,14 @@
     "0:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 692
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 236
+    },
+    "2:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 247
     }
   },
   "properties:10": {
@@ -17,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "HV tier cutting machine.\n\n[note]Next on this path — Naquadah Doped Wafer.[/note]",
+      "desc:8": "Two HV circuits let you build a cutter for naquadah-doped boules. Each boule yields 64 wafers without a circuit selector.\n\nKeep your MV cutter dicing chips. That way a long boule run will not interrupt RAM production.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

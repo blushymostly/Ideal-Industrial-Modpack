@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft paper from sugar canes via chad and stone slabs. Slabs will not be consumed.\n\n[note]Next on this path — Paper Ring, Vacuum tube, Resistor.[/note]",
+      "desc:8": "Prepare paper for resistors and tubes. Two sheets make three resistors, and each vacuum tube needs two more sheets. Six sheets cover your first circuit.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

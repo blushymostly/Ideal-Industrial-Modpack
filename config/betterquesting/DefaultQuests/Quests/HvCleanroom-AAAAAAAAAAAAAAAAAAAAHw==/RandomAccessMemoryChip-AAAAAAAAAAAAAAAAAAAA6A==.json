@@ -3,6 +3,10 @@
     "0:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 231
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 733
     }
   },
   "properties:10": {
@@ -17,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A RAM chip often used for crafting circuits.\n\n[note]Next on this path — Advanced Circuit.[/note]",
+      "desc:8": "One RAM wafer yields 32 memory chips in the MV cutter at 48 EU/t with coolant. Lubricant cuts the cycle from a minute to 30 seconds.\n\nUse one chip in your IC2 Advanced Circuit. Keep the rest for processor assemblies and workstations.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -28,7 +32,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Random Access Memory Chip",
+      "name:8": "RAM Chip",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,

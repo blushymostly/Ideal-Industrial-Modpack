@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A useful spinner, better than washing machine, despite the fact that it looks the same.\n\n[note]Next on this path — Hydrogen Gas, Chrome Dust, Raw Rubber Pulp.[/note]",
+      "desc:8": "Check the byproducts of centrifuging purified zinc dust. Gallium for diodes is among them, so leave a second output slot free.\n\nBefore smelting all your ore, compare the macerator, washer and centrifuge routes in NEI.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

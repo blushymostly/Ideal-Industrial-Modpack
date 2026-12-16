@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It used in some machines to change recipe output.\n\n[note]Next on this path — Basic Ore Washing Plant.[/note]",
+      "desc:8": "Craft a spare electronic circuit into a programmable circuit. It starts at 0. Open its configuration and choose the number shown in NEI.\n\nThe number selects a recipe. For instance, the assembler uses setting 4 for diodes and 5 for batches of tubes. The selector stays in the machine. A recipe with no selector does not require setting 0.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

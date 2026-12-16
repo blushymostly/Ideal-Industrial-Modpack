@@ -3,6 +3,10 @@
     "0:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 1826
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 314
     }
   },
   "properties:10": {
@@ -17,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may get this only as by-product of cobaltite ore.\n\n[note]Next on this path — Gallium Arsenide Ingot.[/note]",
+      "desc:8": "Electrolyze five arsenic trioxide dust into two arsenic dust and 3,000 mB of oxygen. Return the oxygen to your EBF.\n\nSmelt the dust in a regular furnace. Prepare one gallium ingot for each arsenic ingot.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

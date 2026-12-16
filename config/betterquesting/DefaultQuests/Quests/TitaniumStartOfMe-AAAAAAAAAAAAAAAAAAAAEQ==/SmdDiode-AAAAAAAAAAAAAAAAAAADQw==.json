@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An HV assembler on circuit 3 turns sixteen fine platinum wires, one pile of gallium arsenide dust and 576 mB of molten polyethylene into 64 SMD diodes. Compare the smaller MV batch before committing your platinum.",
+      "desc:8": "An MV assembler makes 32 SMD diodes from four fine platinum wires, a small pile of gallium and 288 mB of polyethylene.\n\nFor 64 at once, use an HV assembler on setting 3 with 16 fine platinum wires, one full gallium arsenide dust and 576 mB of polyethylene.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

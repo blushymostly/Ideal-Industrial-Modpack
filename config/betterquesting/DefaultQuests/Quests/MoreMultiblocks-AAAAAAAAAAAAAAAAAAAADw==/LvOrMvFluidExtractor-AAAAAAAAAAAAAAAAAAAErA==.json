@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft one of: LV or MV Fluid Extractor\n\n[note]Next on this path — Integrated Logic Circuit, Booster Track, Conductive Plate.[/note]",
+      "desc:8": "Either fluid extractor can melt solder for your Circuit Assembler. One ingot supplies two 72 mB cycles. You can start with tin at one ingot per cycle.\n\nConnect the extractor output to the assembler. If fluid stays in the pipe, check the tank contents and free capacity.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

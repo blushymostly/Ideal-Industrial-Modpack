@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 3, a steel ring, two fine copper wires and 36 mB of molten polyethylene for two coils. A ferrite ring doubles the output. At MV, annealed copper doubles it again.\n\n[note]Next on this path — Processor Assembly, High Voltage Transformer, Extreme Transformer.[/note]",
+      "desc:8": "Stock up on inductors for processor assemblies. Set the assembler to 3 and supply 36 mB of polyethylene. A steel ring and two fine copper wires give two inductors. A ferrite ring gives four.\n\nAt MV, combine ferrite with annealed copper to get eight. If polyethylene is scarce, use the dry recipe with a bolt and eight wires.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

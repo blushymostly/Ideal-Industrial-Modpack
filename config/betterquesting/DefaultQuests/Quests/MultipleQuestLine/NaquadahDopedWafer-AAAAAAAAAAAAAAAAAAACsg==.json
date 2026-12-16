@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Nice stuff to create different wafers.\n\n[note]Next on this path — ASoC Wafer.[/note]",
+      "desc:8": "One naquadah-doped boule yields 64 wafers. An HV cutter running at 384 EU/t takes 80 seconds with 960 mB of water or 721 mB of distilled water. With 240 mB of lubricant it takes 40 seconds. No circuit selector is needed.\n\nTry a white lens in an EV engraver in the cleanroom. One of these wafers gives eight CPU wafers, up from four with the previous process.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

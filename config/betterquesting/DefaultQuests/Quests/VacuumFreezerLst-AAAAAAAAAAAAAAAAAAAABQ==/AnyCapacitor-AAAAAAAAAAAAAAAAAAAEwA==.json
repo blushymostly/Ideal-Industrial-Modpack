@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft one of: Capacitor or SMD Capacitor\n\n[note]Next on this path — Microprocessor, Integrated Processor.[/note]",
+      "desc:8": "Choose a capacitor you can already produce. A processor takes two and a batch of microprocessors takes four. Check NEI for the exact combination of standard and SMD components in the chosen recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

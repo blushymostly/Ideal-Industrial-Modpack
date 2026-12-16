@@ -33,18 +33,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Any LV circuit counts here. Start with the vacuum tube recipe on a coated board. Keep the circuit for your first electric machines.\n\n[note]Next on this path — Good Electronic Circuit, Basic Steam Turbine, Emitter (LV).[/note]",
+      "desc:8": "Craft the IC2 Electronic Circuit at a workbench. Put a steel item casing between two resistors across the top. Place the coated board between two vacuum tubes in the middle. Fill the bottom row with three insulated red alloy cables.\n\nTake the result yourself. This quest records the craft of this specific circuit. The parts list is a reference, so you need not collect the parts again.\n\nSave the first circuit for an LV steam turbine. It turns steam from your existing boilers into electricity for your first machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 32701,
+        "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "gregtech:gt.metaitem.01"
+        "id:8": "IC2:itemPartCircuit"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
-      "lockedProgress:1": 0,
-      "name:8": "Electronic Circuit",
+      "lockedProgress:1": 1,
+      "name:8": "Your First Electronic Circuit (IC2)",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -89,21 +89,64 @@
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "allowAnvil:1": 0,
+      "allowCraft:1": 1,
+      "allowCraftedFromStatistics:1": 0,
+      "allowSmelt:1": 0,
+      "ignoreNBT:1": 0,
       "index:3": 0,
       "partialMatch:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 32701,
-          "OreDict:8": "circuitBasic",
-          "id:8": "gregtech:gt.metaitem.01"
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemPartCircuit"
         }
       },
-      "taskID:8": "bq_standard:retrieval"
+      "taskID:8": "bq_standard:crafting"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 32716,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 18305,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.02"
+        },
+        "2:10": {
+          "Count:3": 2,
+          "Damage:2": 32700,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 32710,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "4:10": {
+          "Count:3": 3,
+          "Damage:2": 2006,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

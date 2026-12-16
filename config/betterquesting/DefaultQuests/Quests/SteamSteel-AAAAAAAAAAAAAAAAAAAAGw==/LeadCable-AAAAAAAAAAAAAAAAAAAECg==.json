@@ -2,15 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 291
+      "questIDLow:4": 1035
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 1035
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 398
+      "questIDLow:4": 186
     }
   },
   "properties:10": {
@@ -25,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Analog for tin cable, but with larger energy losing. Also it is a part of ULV machines.\n\n[note]Next on this path — ULV Machine Hull.[/note]",
+      "desc:8": "Wrap a single lead wire in a rubber sheet to make a ULV cable. Use tin cables for the LV network powered by your steam turbine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

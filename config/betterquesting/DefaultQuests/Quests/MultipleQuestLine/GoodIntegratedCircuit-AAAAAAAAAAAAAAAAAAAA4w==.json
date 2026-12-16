@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An MV tier circuit that can be upgraded into a HV tier circuit. Can be created by a Circuit Assembly Machine. Use NEI for more details.\n\n[note]Next on this path — Advanced Circuit.[/note]",
+      "desc:8": "Combine three Basic Integrated Circuits, a phenolic board, four resistors and eight fine gold wires in the LV Circuit Assembler. Supply 72 mB of solder and 16 EU/t.\n\nThe next recipe takes two of these MV circuits. Start with six basic integrated circuits for one IC2 Advanced Circuit.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -92,6 +92,42 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 32719,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "1:10": {
+          "Count:3": 3,
+          "Damage:2": 32701,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "2:10": {
+          "Count:3": 4,
+          "Damage:2": 32716,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "3:10": {
+          "Count:3": 8,
+          "Damage:2": 19086,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.02"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can process more recipes compared to the basic one.\n\n[note]Next on this path — Inscriber Engineering Press, Inscriber Calculation Press, Inscriber Silicon Press.[/note]",
+      "desc:8": "Install an HV engraver in the cleanroom. With a doped wafer, a white lens yields four CPU wafers. An ender pearl lens patterns NAND and an eye of ender lens patterns NOR.\n\nAn MV cutter can still dice all three.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Height for search (only in nether): 5 - 20 SULFUR vein (Sulfur, Pyrite, Sphalerite). Sulfur ore veins can be only found in the Nether. But in the Overworld you may find small sulfur ore blocks and get sulfur dust as by-product from the following ores: Galena, Pyrite, Cinnabar, Pentlandite, Lead and Silver.",
+      "desc:8": "Grind sulfur to dust. Each rubber bar takes one sulfur dust. Insulating the three cables for your first circuit by the steam route takes six dust.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

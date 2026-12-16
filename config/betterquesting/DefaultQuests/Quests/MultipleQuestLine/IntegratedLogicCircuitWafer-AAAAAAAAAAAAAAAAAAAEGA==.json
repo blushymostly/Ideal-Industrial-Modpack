@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created in precision laser engraver from wafer with help of ruby lens.\n\n[note]Next on this path — Integrated Logic Circuit.[/note]",
+      "desc:8": "Put a plain wafer and a red lens in an MV laser engraver. Supply 120 EU/t for a minute to pattern eight logic dies on the wafer.\n\nDice the wafer in an MV cutter before soldering the chips to boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

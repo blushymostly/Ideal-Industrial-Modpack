@@ -29,18 +29,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This step accepts any HV circuit, including a processor assembly. Keep it for your first HV machines.\n\n[note]Next on this path — Universal Macerator, Advanced Circuit Assembling, Advanced Lathe II.[/note]",
+      "desc:8": "Make the IC2 Advanced Circuit in your LV Circuit Assembler at 28 EU/t. Load two Good Integrated Circuits, three ILC chips, one RAM chip, four transistors and 16 fine electrum wires.\n\nSupply 72 mB of molten soldering alloy, 144 mB of tin or 288 mB of lead. If the machine stalls, check that you diced both wafers and supplied a single type of solder.\n\nThis is your first HV circuit. You can already use it to build the MV Circuit Assembler.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 32703,
+        "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "gregtech:gt.metaitem.01"
+        "id:8": "IC2:itemPartCircuitAdv"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Advanced Circuit",
+      "name:8": "Advanced Circuit (IC2)",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -94,12 +94,54 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 32703,
-          "OreDict:8": "circuitAdvanced",
-          "id:8": "gregtech:gt.metaitem.01"
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemPartCircuitAdv"
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 32079,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.03"
+        },
+        "1:10": {
+          "Count:3": 3,
+          "Damage:2": 32037,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.03"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 32039,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.03"
+        },
+        "3:10": {
+          "Count:3": 4,
+          "Damage:2": 32717,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
+        },
+        "4:10": {
+          "Count:3": 16,
+          "Damage:2": 19303,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.02"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

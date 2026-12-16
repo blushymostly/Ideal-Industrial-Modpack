@@ -2,21 +2,9 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 480
+      "questIDLow:4": 1831
     },
     "1:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 476
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 477
-    },
-    "3:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 478
-    },
-    "4:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 479
     }
@@ -33,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This shit is an important part of most low tier conveyors.\n\n[note]Next on this path — Soldering Iron, Conveyor module (LV), Rubber Ring.[/note]",
+      "desc:8": "Feed two rubber bars and the plate mold into your steam alloy smelter. Combine the resulting sheet with a single wire at the crafting table to insulate it.\n\nReserve three sheets for red alloy, then insulate tin for LV motors and hulls. Switch to casting sheets once you have a chemical reactor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
