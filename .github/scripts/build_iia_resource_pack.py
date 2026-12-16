@@ -6,8 +6,13 @@ the legacy Ideal-Industrial texture pack and IIS GregTech jar assets:
 
 - IIS machine overlays remapped from basicmachines/* -> blocks/iis/*
 - IIS-specific iconsets / pump intakes / PA / HSSG casing overlays missing from Faithful
-- GregTech materialicons tool textures present in IIA but absent from Faithful
+- Authored Faithful-aligned pump casings + bronze blast furnace faces
+  (resourcepacks/iia-authored/) — do NOT reintroduce glossy IIA casings
 - Primitive digger/miner + CTM filter sheets from the IIS GregTech jar
+
+Intentionally omits legacy IIA tool materialicons: many pick/axe/shovel base+overlay
+pairs are mismatched sizes (64 vs 32), which shifts heads vs handles in-game.
+Jar 16x16 materialicons stay aligned.
 
 Sources default to paths under .pack-cache/iia-pack-sources/ (or --faithful/--iia/--gregtech).
 """
@@ -121,6 +126,8 @@ def collect_overlay(
             )
 
     # 2) IIS-related iconsets missing from Faithful
+    # Skip MACHINE_CASING_PUMP* from legacy IIA — glossy chrome fights FTI Faithful.
+    # Authored Faithful-aligned copies are merged in step 7.
     for asset in sorted(iia_assets):
         if "/textures/blocks/iconsets/" not in asset:
             continue
@@ -129,17 +136,14 @@ def collect_overlay(
             continue
         if asset in faithful_assets:
             continue
+        if name.startswith("MACHINE_CASING_PUMP"):
+            continue
         add(asset, read_asset(iia, asset), "IIA.Official.v1.19.1", "iis iconset gap")
 
-    # 3) GT tool materialicons present in IIA, absent from Faithful
-    for asset in sorted(iia_assets):
-        if "/textures/items/materialicons/" not in asset:
-            continue
-        if not TOOL_NAME_RE.search(PurePosixPath(asset).name):
-            continue
-        if asset in faithful_assets:
-            continue
-        add(asset, read_asset(iia, asset), "IIA.Official.v1.19.1", "tool texture gap")
+    # 3) Tool materialicons intentionally omitted — legacy IIA pairs are often
+    #    size-mismatched (e.g. toolHeadPickaxe 64x64 vs overlay 32x32), which
+    #    shifts pick/axe/shovel heads. Sword pairs matched and looked fine; jar
+    #    defaults keep all tools aligned under Faithful.
 
     # 4) Small GUI extras
     for asset in sorted(GUI_EXTRAS):
@@ -166,6 +170,30 @@ def collect_overlay(
             continue
         add(asset, read_asset(gregtech, asset), "gregtech-iis.jar", "ctm filter")
 
+    # 7) Authored Faithful-aligned overrides (pump casings, bronze BF controller)
+    authored_root = ROOT / "resourcepacks" / "iia-authored"
+    if authored_root.is_dir():
+        for path in sorted(authored_root.rglob("*")):
+            if not path.is_file():
+                continue
+            rel = path.relative_to(authored_root).as_posix()
+            if not rel.startswith("assets/"):
+                continue
+            data = path.read_bytes()
+            # Authored always wins over legacy IIA for these paths
+            files[rel] = data
+            # replace provenance entry if present
+            provenance[:] = [p for p in provenance if p["path"] != rel]
+            provenance.append(
+                {
+                    "path": rel,
+                    "source": "iia-authored",
+                    "bytes": len(data),
+                    "sha256": digest(data),
+                    "note": "authored Faithful-aligned override",
+                }
+            )
+
     # Coverage gaps: jar tool materialicons missing from both Faithful and this overlay
     missing_tools = []
     for asset in sorted(gt_assets):
@@ -188,6 +216,7 @@ def collect_overlay(
             "iis_iconsets": sum(
                 1 for p in provenance if "/iconsets/" in p["path"] and p["source"].startswith("IIA")
             ),
+            "authored": sum(1 for p in provenance if p["source"] == "iia-authored"),
             "tool_materialicons": sum(
                 1 for p in provenance if "/materialicons/" in p["path"]
             ),
@@ -202,7 +231,7 @@ def collect_overlay(
 
 def write_pack(files: dict[str, bytes], summary: dict, dest_zip: Path, pack_png: bytes | None) -> None:
     description = (
-        "IIA overlay for GTNH Faithful x32 — IIS machines + missing GT tools "
+        "IIA overlay for GTNH FTI Faithful — IIS machines + pump/BF "
         f"({summary['file_count']} files)"
     )
     pack_mcmeta = {
@@ -232,13 +261,15 @@ def _manifest_markdown(summary: dict) -> str:
     lines = [
         "# IIA Faithful Overlay",
         "",
-        "Enable **after** `GTNH-Faithful-x32` (or use a combined build).",
-        "This pack does **not** replace Faithful; it only fills IIS machines and GT tool gaps.",
+        "Enable **after** GTNH FTI Faithful (or Faithful x32).",
+        "This pack does **not** replace Faithful; it fills IIS machines and Faithful-aligned pump/BF gaps.",
+        "Legacy IIA tool materialicons are omitted (size-mismatched overlays shifted pick/axe/shovel).",
         "",
         "## Sources",
         "",
-        "- Base look: Ethryan GTNH Faithful x32 v2.2.0 (runtime pack; not bundled here)",
+        "- Base look: GTNH FTI Faithful / Ethryan Faithful x32 (runtime pack; not bundled here)",
         "- IIS / legacy textures: IdealIndustrial `IIA.Official.v1.19.1`",
+        "- Authored pump casings + bronze BF: `resourcepacks/iia-authored/`",
         "- Primitive digger/miner + CTM filter: IIS GregTech jar",
         "",
         "## Contents",
@@ -246,7 +277,8 @@ def _manifest_markdown(summary: dict) -> str:
         f"- Overlay files: **{summary['file_count']}**",
         f"- IIS machine textures (`blocks/iis/`): {summary['categories']['iis_machines']}",
         f"- IIS iconsets / pumps / PA / HSSG: {summary['categories']['iis_iconsets']}",
-        f"- Tool materialicons filled from IIA: {summary['categories']['tool_materialicons']}",
+        f"- Authored Faithful-aligned iconsets: {summary['categories'].get('authored', 0)}",
+        "- Tool materialicons filled from IIA: **0** (omitted — use jar defaults under Faithful)",
         f"- CTM filter sheets: {summary['categories']['ctm']}",
         "",
         "## Path remaps",
