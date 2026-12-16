@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You can reach MV circuits at the crafting table. Surround a diode with four IC2 circuits in a cross. Put steel casings in opposite corners and red alloy cables in the other two.\n\nMake two for the LV Circuit Assembler. Once you can dice silicon, you can make circuits of the same tier on phenolic boards.",
+      "desc:8": "You can reach MV circuits at the crafting table. Surround a diode with four electronic circuits in a cross. Put steel casings in opposite corners and red alloy cables in the other two.\n\nMake two for the LV Circuit Assembler. Once you can dice silicon, you can make circuits of the same tier on phenolic boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

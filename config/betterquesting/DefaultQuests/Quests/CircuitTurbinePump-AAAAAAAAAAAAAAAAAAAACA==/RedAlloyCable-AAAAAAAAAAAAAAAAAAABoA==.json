@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine one single red alloy wire with a rubber sheet in the crafting grid. Repeat twice. The three insulated cables fill the bottom row of your IC2 circuit recipe.",
+      "desc:8": "Combine one single red alloy wire with a rubber sheet in the crafting grid. Repeat twice. The three insulated cables fill the bottom row of your Electronic Circuit recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
