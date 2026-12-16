@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-16T10:48:22Z",
-  "method": "densebricks/brick-BF remap into FTI bronzebricks palette @64",
-  "palette_size": 67,
+  "generated_at": "2026-12-16T10:59:10Z",
+  "method": "brick-BF door bbox \u2192 alpha overlay on FTI bronze plated bricks (no casing replace)",
   "size": 64,
+  "idle_clear_ratio": 0.73,
+  "active_clear_ratio": 0.73,
+  "removed_MACHINE_BRONZEPLATEDBRICKS": false,
   "files": [
-    "MACHINE_BRONZEPLATEDBRICKS.png",
     "MACHINE_BRONZEBLASTFURNACE.png",
     "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png",
     "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png"

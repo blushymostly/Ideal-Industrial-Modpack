@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Author bronze BF controller faces + bronze-plated brick casing in brick style.
+"""Author bronze BF controller overlays (true alpha) for bronze-plated bricks.
 
-Primitive Bronze BF draws MACHINE_BRONZEPLATEDBRICKS (casing) + MACHINE_BRONZEBLASTFURNACE*
-(overlay). FTI ships riveted metal plated bricks; prior IIA overlay matched that riveted
-look. User wants brick-blast-furnace consistency: brick pattern on bronze-plated bricks
-with a brick-BF-style door overlay (not a glossy riveted metal face).
+Primitive Bronze BF draws:
+  MACHINE_BRONZEPLATEDBRICKS (casing, from FTI) + MACHINE_BRONZEBLASTFURNACE* (overlay)
+
+Do NOT replace the plated-bricks casing with a full face. Author only the controller
+overlay: brick-BF door/furnace mouth with transparency everywhere else so the plated
+bricks base shows through (same layering as brick BF: casing + overlay).
 
 Method:
-  1. MACHINE_BRONZEPLATEDBRICKS: take FTI MACHINE_CASING_DENSEBRICKS brick layout,
-     remap luminance into the FTI MACHINE_BRONZEBRICKS_SIDE bronze palette, scale to 64.
-  2. MACHINE_BRONZEBLASTFURNACE*: take FTI MACHINE_CASING_BRICKEDBLASTFURNACE_* faces,
-     remap brick-toned pixels into the same bronze brick palette (keep dark door void /
-     metal frame structure), scale to 64; active/glow become 4-frame vertical strips
-     matching prior IIA animation layout when source is single-frame.
+  1. Upscale FTI MACHINE_CASING_BRICKEDBLASTFURNACE_* to 64.
+  2. Locate the dark furnace void; keep a padded bbox.
+  3. Inside the bbox, keep door void / ash / grey metal frame pixels; drop warm brick
+     masonry so it does not paint over bronze plated bricks.
+  4. Outside the bbox: fully transparent.
+  5. Active glow keeps its native alpha (already overlay-like).
+  6. Active/glow written as 4-frame vertical strips for .mcmeta animation.
 """
 from __future__ import annotations
 
@@ -49,110 +52,102 @@ def nn(im: Image.Image, size: int) -> Image.Image:
     return im.resize((size, size), Image.Resampling.NEAREST)
 
 
-def sample_bronze_palette(*images: Image.Image) -> list[tuple[int, int, int]]:
-    """Collect warm bronze RGB sorted by luminance for remapping."""
-    seen: dict[tuple[int, int, int], int] = {}
-    for bronze in images:
-        px = bronze.load()
-        w, h = bronze.size
-        for y in range(h):
-            for x in range(w):
-                r, g, b, a = px[x, y]
-                if a < 10:
-                    continue
-                # Prefer warm bronze-ish pixels (r dominant, not grey)
-                if r < 80:
-                    continue
-                if r + 10 < g or r + 10 < b:
-                    continue
-                if max(r, g, b) - min(r, g, b) < 12 and r < 140:
-                    continue
-                key = (r, g, b)
-                seen[key] = seen.get(key, 0) + 1
-    items = sorted(
-        seen.items(),
-        key=lambda kv: (0.299 * kv[0][0] + 0.587 * kv[0][1] + 0.114 * kv[0][2], -kv[1]),
-    )
-    if len(items) <= 64:
-        return [c for c, _ in items]
-    step = max(1, len(items) // 64)
-    return [items[i][0] for i in range(0, len(items), step)]
-
-
-def luminance(rgb: tuple[int, int, int]) -> float:
+def is_warm_brick(rgb: tuple[int, int, int]) -> bool:
     r, g, b = rgb
-    return 0.299 * r + 0.587 * g + 0.114 * b
-
-
-def is_door_void(rgb: tuple[int, int, int], a: int) -> bool:
-    if a < 10:
+    # Tan/brown masonry from brick BF — must not cover plated bricks.
+    if max(r, g, b) - min(r, g, b) < 18:
+        return False  # grey metal
+    if r >= 90 and r >= g and r >= b and (r - b) >= 25:
         return True
-    return max(rgb) <= 28
+    if r >= 70 and g >= 50 and b >= 35 and r > b + 15 and abs(r - g) < 45:
+        return True
+    return False
 
 
-def is_metal_frame(rgb: tuple[int, int, int]) -> bool:
-    """Grey metal frame / hinge on brick BF overlay — keep structure, lightly bronze-tint."""
+def is_fire(rgb: tuple[int, int, int]) -> bool:
     r, g, b = rgb
-    mx, mn = max(r, g, b), min(r, g, b)
-    return mx - mn < 28 and 40 <= mx <= 200
+    return r >= 180 and g >= 40 and b <= 100 and r >= g + 40
 
 
-def remap_bricks_to_bronze(
-    src: Image.Image,
-    palette: list[tuple[int, int, int]],
+def is_door_content(rgb: tuple[int, int, int], a: int, *, allow_fire: bool) -> bool:
+    if a < 10:
+        return False
+    r, g, b = rgb
+    mx = max(r, g, b)
+    if mx <= 55:
+        return True  # void / ash
+    if allow_fire and is_fire(rgb):
+        return True
+    if is_warm_brick(rgb):
+        return False
+    # Grey metal frame / hinge / ash highlights
+    if max(r, g, b) - min(r, g, b) <= 35 and 40 <= mx <= 210:
+        return True
+    return False
+
+
+def find_void_bbox(face: Image.Image, void_max: int = 40) -> tuple[int, int, int, int] | None:
+    px = face.load()
+    xs: list[int] = []
+    ys: list[int] = []
+    for y in range(face.size[1]):
+        for x in range(face.size[0]):
+            r, g, b, a = px[x, y]
+            if a > 10 and max(r, g, b) <= void_max:
+                xs.append(x)
+                ys.append(y)
+    if not xs:
+        return None
+    return min(xs), min(ys), max(xs) + 1, max(ys) + 1
+
+
+def find_fire_bbox(face: Image.Image) -> tuple[int, int, int, int] | None:
+    px = face.load()
+    xs: list[int] = []
+    ys: list[int] = []
+    for y in range(face.size[1]):
+        for x in range(face.size[0]):
+            r, g, b, a = px[x, y]
+            if a > 10 and is_fire((r, g, b)):
+                xs.append(x)
+                ys.append(y)
+    if not xs:
+        return None
+    return min(xs), min(ys), max(xs) + 1, max(ys) + 1
+
+
+def brick_bf_to_overlay(
+    face: Image.Image,
+    pad: int = 5,
     *,
-    keep_void: bool = True,
-    tint_metal: bool = True,
+    bbox: tuple[int, int, int, int] | None = None,
+    allow_fire: bool = False,
 ) -> Image.Image:
-    out = Image.new("RGBA", src.size, (0, 0, 0, 0))
-    sp = src.load()
+    """Keep furnace door content; transparent elsewhere (incl. brick masonry)."""
+    out = Image.new("RGBA", face.size, (0, 0, 0, 0))
+    if bbox is None:
+        bbox = find_void_bbox(face)
+    if bbox is None and allow_fire:
+        bbox = find_fire_bbox(face)
+    if bbox is None:
+        return out
+    x0, y0, x1, y1 = bbox
+    x0 = max(0, x0 - pad)
+    y0 = max(0, y0 - pad)
+    x1 = min(face.size[0], x1 + pad)
+    y1 = min(face.size[1], y1 + pad)
+
+    sp = face.load()
     op = out.load()
-    pal_lums = [luminance(c) for c in palette]
-    lum_min, lum_max = min(pal_lums), max(pal_lums)
-
-    def nearest_bronze(lum: float) -> tuple[int, int, int]:
-        # Map source lum into palette lum range
-        if lum_max <= lum_min:
-            return palette[len(palette) // 2]
-        t = (lum - 40) / 180.0  # brick source typical range
-        t = max(0.0, min(1.0, t))
-        target = lum_min + t * (lum_max - lum_min)
-        best = palette[0]
-        best_d = abs(luminance(best) - target)
-        for c in palette:
-            d = abs(luminance(c) - target)
-            if d < best_d:
-                best, best_d = c, d
-        return best
-
-    for y in range(src.size[1]):
-        for x in range(src.size[0]):
+    for y in range(y0, y1):
+        for x in range(x0, x1):
             r, g, b, a = sp[x, y]
-            if a < 10:
-                op[x, y] = (0, 0, 0, 0)
-                continue
-            rgb = (r, g, b)
-            if keep_void and is_door_void(rgb, a):
+            if is_door_content((r, g, b), a, allow_fire=allow_fire):
                 op[x, y] = (r, g, b, a)
-                continue
-            if tint_metal and is_metal_frame(rgb):
-                # Soft bronze tint on grey frame so it sits on bronze bricks
-                br = nearest_bronze(luminance(rgb))
-                mix = 0.35
-                op[x, y] = (
-                    int(r * (1 - mix) + br[0] * mix),
-                    int(g * (1 - mix) + br[1] * mix),
-                    int(b * (1 - mix) + br[2] * mix),
-                    a,
-                )
-                continue
-            br = nearest_bronze(luminance(rgb))
-            op[x, y] = (*br, a)
     return out
 
 
 def make_anim_strip(frame: Image.Image, frames: int = 4) -> Image.Image:
-    """Stack identical frames vertically (idle anim placeholder) or vary glow slightly."""
     w, h = frame.size
     strip = Image.new("RGBA", (w, h * frames), (0, 0, 0, 0))
     for i in range(frames):
@@ -192,41 +187,56 @@ def main() -> None:
         raise SystemExit(f"Missing FTI: {args.fti}")
 
     with zipfile.ZipFile(args.fti) as fti:
-        bronze_side = load_zip_png(fti, "MACHINE_BRONZEBRICKS_SIDE.png")
-        bronze_plated = load_zip_png(fti, "MACHINE_BRONZEPLATEDBRICKS.png")
-        dense = load_zip_png(fti, "MACHINE_CASING_DENSEBRICKS.png")
         bf_inactive = load_zip_png(fti, "MACHINE_CASING_BRICKEDBLASTFURNACE_INACTIVE.png")
         bf_active = load_zip_png(fti, "MACHINE_CASING_BRICKEDBLASTFURNACE_ACTIVE.png")
         bf_glow = load_zip_png(fti, "MACHINE_CASING_BRICKEDBLASTFURNACE_ACTIVE_GLOW.png")
 
-    palette = sample_bronze_palette(bronze_side, bronze_plated)
-    if len(palette) < 8:
-        raise SystemExit(f"Bronze palette too small: {len(palette)}")
+    idle_src = nn(bf_inactive, args.size)
+    active_src = nn(bf_active, args.size)
+    # Active face is filled with fire (no dark void) — reuse idle void bbox.
+    idle_bbox = find_void_bbox(idle_src)
+    face = brick_bf_to_overlay(idle_src, bbox=idle_bbox, allow_fire=False)
+    active = brick_bf_to_overlay(active_src, bbox=idle_bbox, allow_fire=True)
+    # Glow is already mostly transparent — NN scale only, keep alpha
+    glow = nn(bf_glow, args.size)
 
-    plated = remap_bricks_to_bronze(nn(dense, args.size), palette, keep_void=False, tint_metal=False)
-    face = remap_bricks_to_bronze(nn(bf_inactive, args.size), palette)
-    active = remap_bricks_to_bronze(nn(bf_active, args.size), palette)
-    # Glow: keep alpha shape, bronze-tint non-void
-    glow = remap_bricks_to_bronze(nn(bf_glow, args.size), palette, keep_void=True, tint_metal=False)
+    # Ensure overlays actually have transparency
+    def clear_ratio(im: Image.Image) -> float:
+        px = list(im.getdata())
+        return sum(1 for p in px if p[3] <= 10) / len(px)
+
+    for label, im in (("idle", face), ("active", active)):
+        ratio = clear_ratio(im)
+        if ratio < 0.5:
+            raise SystemExit(f"{label} overlay only {ratio:.0%} clear — expected true overlay")
+        if ratio > 0.98:
+            raise SystemExit(f"{label} overlay {ratio:.0%} clear — door content missing")
 
     active_strip = make_anim_strip(active, 4)
     glow_strip = make_anim_strip(glow, 4)
 
     out_icons = args.out / ICONSETS
-    write_png(out_icons / "MACHINE_BRONZEPLATEDBRICKS.png", plated)
     write_png(out_icons / "MACHINE_BRONZEBLASTFURNACE.png", face)
     write_png(out_icons / "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png", active_strip)
     write_png(out_icons / "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png", glow_strip)
     write_mcmeta(out_icons / "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png.mcmeta")
     write_mcmeta(out_icons / "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png.mcmeta")
 
+    # Remove prior full-face plated-bricks override if present
+    plated = out_icons / "MACHINE_BRONZEPLATEDBRICKS.png"
+    removed_plated = False
+    if plated.is_file():
+        plated.unlink()
+        removed_plated = True
+
     report = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "method": "densebricks/brick-BF remap into FTI bronzebricks palette @64",
-        "palette_size": len(palette),
+        "method": "brick-BF door bbox → alpha overlay on FTI bronze plated bricks (no casing replace)",
         "size": args.size,
+        "idle_clear_ratio": round(clear_ratio(face), 3),
+        "active_clear_ratio": round(clear_ratio(active), 3),
+        "removed_MACHINE_BRONZEPLATEDBRICKS": removed_plated,
         "files": [
-            "MACHINE_BRONZEPLATEDBRICKS.png",
             "MACHINE_BRONZEBLASTFURNACE.png",
             "MACHINE_BRONZEBLASTFURNACE_ACTIVE.png",
             "MACHINE_BRONZEBLASTFURNACE_ACTIVE_GLOW.png",
@@ -236,8 +246,10 @@ def main() -> None:
         json.dumps(report, indent=2) + "\n", encoding="utf-8"
     )
     print(
-        f"Wrote bronze BF brick overlay + plated bricks ({args.size}px, "
-        f"palette={len(palette)}) under {out_icons}"
+        f"Wrote bronze BF alpha overlays @ {args.size}px "
+        f"(idle clear={report['idle_clear_ratio']:.0%}, "
+        f"active clear={report['active_clear_ratio']:.0%}"
+        f"{', removed plated override' if removed_plated else ''}) under {out_icons}"
     )
 
 
