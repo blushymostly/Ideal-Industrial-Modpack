@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-16T10:59:10Z",
-  "method": "brick-BF door bbox \u2192 alpha overlay on FTI bronze plated bricks (no casing replace)",
-  "size": 64,
-  "idle_clear_ratio": 0.73,
-  "active_clear_ratio": 0.73,
+  "generated_at": "2026-12-16T11:08:50Z",
+  "method": "brick-BF style: full opaque overlay = FTI plated bricks + door delta from densebricks/bricked-BF (bronze-tinted frame); casing untouched",
+  "door_idle_pixels": 293,
+  "door_active_pixels": 292,
   "removed_MACHINE_BRONZEPLATEDBRICKS": false,
   "files": [
     "MACHINE_BRONZEBLASTFURNACE.png",
