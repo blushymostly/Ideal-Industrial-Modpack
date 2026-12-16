@@ -11,7 +11,7 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE_DIRS = {"config", "scripts", "resources"}
+SOURCE_DIRS = {"config", "scripts", "resources", "resourcepacks"}
 CLIENT_ONLY = (
     "angelica-", "betterachievements-", "bettercrashes-", "betterloadingscreen_",
     "chromatictooltips", "controlling-", "craftpresence-", "custommainmenu-",
@@ -128,6 +128,19 @@ def check():
             raise ValueError(f"Invalid extra mod: {entry}")
         if not entry["url"].startswith("https://") or not re.fullmatch(r"[0-9a-f]{64}", entry["sha256"]):
             raise ValueError(f"Invalid extra mod checksum: {entry}")
+    overrides_path = ROOT / "release/resourcepack-overrides.json"
+    if overrides_path.is_file():
+        overrides = json.loads(overrides_path.read_text(encoding="utf-8"))
+        for name in overrides.get("remove", []):
+            safe_path(name)
+            if not name.startswith("resourcepacks/"):
+                raise ValueError(f"Invalid resource pack removal: {name}")
+        for name in overrides.get("from_repo", []):
+            path = safe_path(name)
+            if path.parts[0] != "resourcepacks":
+                raise ValueError(f"Invalid resource pack override: {name}")
+            if not (ROOT / name).is_file():
+                raise ValueError(f"Missing resource pack override file: {name}")
     for item in json.loads((ROOT / "raw/server/libraries.json").read_text()):
         safe_path(item["path"])
         if not item["url"].startswith("https://") or not re.fullmatch(r"[a-f0-9]{40}", item["sha1"]):
@@ -182,8 +195,21 @@ def build(args):
             server[name] = content
     for name, data in sources.items():
         client[".minecraft/" + name] = data
-        if not name.startswith("resources/"):
+        if not name.startswith("resources/") and not name.startswith("resourcepacks/"):
             server[name] = data
+    # Swap legacy full IIA texture pack for the Faithful-compatible overlay from git.
+    overrides_path = ROOT / "release/resourcepack-overrides.json"
+    if overrides_path.is_file():
+        overrides = json.loads(overrides_path.read_text(encoding="utf-8"))
+        for name in overrides.get("remove", []):
+            client.pop(".minecraft/" + name, None)
+        for name in overrides.get("from_repo", []):
+            path = ROOT / name
+            if not path.is_file():
+                raise ValueError(f"Missing resource pack override: {name}")
+            data = path.read_bytes()
+            client[".minecraft/" + name] = data
+            sources[name] = data
     for path in (ROOT / "raw/prism").rglob("*"):
         if path.is_file():
             client[path.relative_to(ROOT / "raw/prism").as_posix()] = path.read_bytes()
@@ -203,7 +229,11 @@ def build(args):
     missing = [name for name in classpath.split() if name not in server]
     if missing:
         raise ValueError(f"Server bootstrap libraries missing: {missing}")
-    outputs = [("Prism", client), ("Server", server), ("Configs", sources)]
+    # Configs overlay should not ship binary resource packs (they live in Prism/runtime).
+    config_sources = {
+        name: data for name, data in sources.items() if not name.startswith("resourcepacks/")
+    }
+    outputs = [("Prism", client), ("Server", server), ("Configs", config_sources)]
     hashes = []
     for kind, files in outputs:
         path = args.output / f"IIS-{version}-{kind}.zip"

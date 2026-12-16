@@ -51,6 +51,30 @@ class BuildPackTest(unittest.TestCase):
             with zipfile.ZipFile(first) as archive:
                 self.assertEqual((archive.getinfo("start.sh").external_attr >> 16) & 0o777, 0o755)
 
+    def test_iia_overlay_pack_ships_iis_machine_paths(self):
+        overlay = pack.ROOT / "resourcepacks/IIA.zip"
+        self.assertTrue(overlay.is_file(), "resourcepacks/IIA.zip must be committed")
+        with zipfile.ZipFile(overlay) as archive:
+            names = {name.replace("\\", "/") for name in archive.namelist()}
+            self.assertIn("pack.mcmeta", names)
+            for required in [
+                "assets/gregtech/textures/blocks/iis/filter/OVERLAY_FRONT.png",
+                "assets/gregtech/textures/blocks/iis/organic_replicator/OVERLAY_FRONT.png",
+                "assets/gregtech/textures/blocks/iis/well/OVERLAY_FRONT.png",
+                "assets/gregtech/textures/blocks/iis/primitive_digger/OVERLAY_FRONT.png",
+                "assets/gregtech/textures/blocks/iis/primitive_miner/OVERLAY_FRONT.png",
+                "assets/gregtech/textures/blocks/iconsets/MACHINE_CASING_PUMP_FILTER_LV.png",
+                "assets/gregtech/textures/blocks/iconsets/OVERLAY_FRONT_PROCESSING_ARRAY.png",
+            ]:
+                self.assertIn(required, names)
+            self.assertTrue(any("/materialicons/" in name and "toolHead" in name for name in names))
+
+    def test_resourcepack_overrides_replace_legacy_iia(self):
+        overrides = json.loads((pack.ROOT / "release/resourcepack-overrides.json").read_text())
+        self.assertIn("resourcepacks/IIA.Official.v1.19.1.zip", overrides["remove"])
+        self.assertIn("resourcepacks/IIA.zip", overrides["from_repo"])
+        pack.check()
+
 
 if __name__ == "__main__":
     unittest.main()
