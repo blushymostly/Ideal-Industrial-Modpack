@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You have to craft §a32§f of them, but you should know that they are crafted in two items per one crafting operation, so you need to do it only 16 times. Also, these blocks may be used to build a §6Large Bronze Boiler§f - it requires at least §a24§f blocks.",
+      "desc:8": "You have to craft §a32§f of them. Also, these blocks may be used to build a §6Large Bronze Boiler§f - it requires at least §a24§f blocks.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
