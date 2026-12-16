@@ -1,4 +1,8 @@
 // IIS by Sapient
+// GTNH-style simplified Railcraft multiblock crafts (water tanks, boiler tanks,
+// steam engines, rolling machine, steam oven, rock crusher, blast-furnace bricks,
+// and tank valves without CoreMod bars) are registered in GregTech:
+// gregtech.common.iis.IISRailcraftRecipes (+ AssemblerRecipes.withRailcraft).
 import mods.nei.NEI;
 import mods.gregtech.Mixer;
 import mods.forestry.Carpenter;
@@ -33,6 +37,7 @@ var railReinforced = <Railcraft:part.rail:4>;
 var railStandard = <Railcraft:part.rail>;
 var woodenTie = <Railcraft:part.tie>;
 var cokeOven = <Railcraft:machine.alpha:7>;
+var waterTank = <Railcraft:machine.alpha:14>;
 var dustClay = <gregtech:gt.metaitem.01:2805>;
 var sand = <minecraft:sand>;
 var water = <liquid:water>;
@@ -244,9 +249,9 @@ recipes.addShaped(TunnelBore, [
 	[hhammer, <Railcraft:cart.track.layer>, wrench]]);
 	
 // Coke Oven to LV age
-// OP sand + iron/plate → 6 crafts (slime / fireclay) and vanilla Railcraft brick+sand paths are
-// cleared in GregTech IISRailcraftRecipes, which also registers hammer + iron-rod + dust table crafts.
-// Do not recipes.remove(cokeOven) here — that would delete the GT NOT_REMOVABLE hammer crafts.
+// Wipe ALL table crafts (vanilla Railcraft / OP leftovers). GregTech IISRailcraftRecipes also
+// force-clears + registers hammer paths; MT remove runs later and would wipe those, so re-add
+// the same IIS/GTNH hammer + rod + dust crafts here. Keep mixer wet brick → furnace.
 NEI.overrideName(wetCokeBrick, "Wet Coke Oven Brick");
 wetCokeBrick.displayName = "Wet Coke Oven Brick";
 
@@ -254,15 +259,18 @@ recipes.remove(wetCokeBrick);
 mods.chisel.Groups.removeVariation(wetCokeBrick);
 Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 16);
 
-// Belt-and-suspenders: strip any remaining removable OP / vanilla shaped crafts.
-recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:slimeball>, <ore:ingotIron>], [sand, sand, sand]]);
-recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:dustFireclay>, <ore:plateIron>], [sand, sand, sand]]);
-recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:ingotIron>, <ore:dustFireclay>, <ore:ingotIron>], [sand, sand, sand]]);
-recipes.removeShaped(cokeOven * 6, [[sand, sand, sand], [<ore:plateIron>, <ore:slimeball>, <ore:plateIron>], [sand, sand, sand]]);
-recipes.removeShaped(cokeOven, [[<ore:ingotBrick>, sand, <ore:ingotBrick>], [sand, <ore:ingotBrick>, sand], [<ore:ingotBrick>, sand, <ore:ingotBrick>]]);
-recipes.removeShaped(cokeOven, [[null, wetCokeBrick, null], [null, sand, null], [null, wetCokeBrick, null]]);
-
+recipes.remove(cokeOven);
+recipes.addShaped(cokeOven, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, dustClay, sand]]);
+recipes.addShaped(cokeOven * 2, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, <ore:dustCoal>, sand]]);
+recipes.addShaped(cokeOven * 4, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, <ore:dustCharcoal>, sand]]);
 furnace.addRecipe(cokeOven, wetCokeBrick);
+
+// Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
+// Assembler routes stay in GregTech IISRailcraftRecipes.
+recipes.remove(waterTank);
+recipes.addShaped(waterTank, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickIron>, hhammer, <ore:stickIron>], [<ore:plankWood>, <IC2:itemHarz>, <ore:plankWood>]]);
+recipes.addShaped(waterTank * 2, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickIron>, hhammer, <ore:stickIron>], [<ore:plankWood>, <ore:dustRubber>, <ore:plankWood>]]);
+recipes.addShaped(waterTank * 4, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:stickWroughtIron>, hhammer, <ore:stickWroughtIron>], [<ore:plankWood>, <ore:dustRubber>, <ore:plankWood>]]);
 
 recipes.remove(<Railcraft:stair>);
 recipes.remove(<Railcraft:wall.alpha:1>);
