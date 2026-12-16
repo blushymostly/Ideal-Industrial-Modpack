@@ -10,9 +10,9 @@ the legacy Ideal-Industrial texture pack and IIS GregTech jar assets:
   (resourcepacks/iia-authored/) — do NOT reintroduce glossy IIA casings
 - Primitive digger/miner + CTM filter sheets from the IIS GregTech jar
 
-Intentionally omits legacy IIA tool materialicons: many pick/axe/shovel base+overlay
-pairs are mismatched sizes (64 vs 32), which shifts heads vs handles in-game.
-Jar 16x16 materialicons stay aligned.
+Tool materialicons are restored via fix_materialicons.py into
+resourcepacks/iia-authored/ (32x32, jar-aligned placement; overlays size-matched).
+Do not reintroduce raw legacy IIA 64x64/32x32 mismatched pairs.
 
 Sources default to paths under .pack-cache/iia-pack-sources/ (or --faithful/--iia/--gregtech).
 """
@@ -140,10 +140,9 @@ def collect_overlay(
             continue
         add(asset, read_asset(iia, asset), "IIA.Official.v1.19.1", "iis iconset gap")
 
-    # 3) Tool materialicons intentionally omitted — legacy IIA pairs are often
-    #    size-mismatched (e.g. toolHeadPickaxe 64x64 vs overlay 32x32), which
-    #    shifts pick/axe/shovel heads. Sword pairs matched and looked fine; jar
-    #    defaults keep all tools aligned under Faithful.
+    # 3) Tool materialicons: provided by resourcepacks/iia-authored/ after
+    #    fix_materialicons.py (jar-aligned 32x32; overlays matched). Merged in
+    #    step 7 — do not copy raw legacy IIA materialicons here.
 
     # 4) Small GUI extras
     for asset in sorted(GUI_EXTRAS):
@@ -231,7 +230,7 @@ def collect_overlay(
 
 def write_pack(files: dict[str, bytes], summary: dict, dest_zip: Path, pack_png: bytes | None) -> None:
     description = (
-        "IIA overlay for GTNH FTI Faithful — IIS machines + pump/BF "
+        "IIA overlay for GTNH FTI Faithful — IIS machines + pump/BF + aligned tools "
         f"({summary['file_count']} files)"
     )
     pack_mcmeta = {
@@ -262,14 +261,14 @@ def _manifest_markdown(summary: dict) -> str:
         "# IIA Faithful Overlay",
         "",
         "Enable **after** GTNH FTI Faithful (or Faithful x32).",
-        "This pack does **not** replace Faithful; it fills IIS machines and Faithful-aligned pump/BF gaps.",
-        "Legacy IIA tool materialicons are omitted (size-mismatched overlays shifted pick/axe/shovel).",
+        "This pack does **not** replace Faithful; it fills IIS machines, Faithful-aligned pump/BF gaps,",
+        "and jar-aligned tool materialicons (pick/axe/shovel restored at 32×32).",
         "",
         "## Sources",
         "",
         "- Base look: GTNH FTI Faithful / Ethryan Faithful x32 (runtime pack; not bundled here)",
         "- IIS / legacy textures: IdealIndustrial `IIA.Official.v1.19.1`",
-        "- Authored pump casings + bronze BF: `resourcepacks/iia-authored/`",
+        "- Authored pump casings + bronze BF + fixed tool materialicons: `resourcepacks/iia-authored/`",
         "- Primitive digger/miner + CTM filter: IIS GregTech jar",
         "",
         "## Contents",
@@ -277,8 +276,9 @@ def _manifest_markdown(summary: dict) -> str:
         f"- Overlay files: **{summary['file_count']}**",
         f"- IIS machine textures (`blocks/iis/`): {summary['categories']['iis_machines']}",
         f"- IIS iconsets / pumps / PA / HSSG: {summary['categories']['iis_iconsets']}",
-        f"- Authored Faithful-aligned iconsets: {summary['categories'].get('authored', 0)}",
-        "- Tool materialicons filled from IIA: **0** (omitted — use jar defaults under Faithful)",
+        f"- Authored Faithful-aligned iconsets + tools: {summary['categories'].get('authored', 0)}",
+        f"- Tool materialicons: **{summary['categories']['tool_materialicons']}** "
+        "(32×32, jar-aligned via `fix_materialicons.py`)",
         f"- CTM filter sheets: {summary['categories']['ctm']}",
         "",
         "## Path remaps",
