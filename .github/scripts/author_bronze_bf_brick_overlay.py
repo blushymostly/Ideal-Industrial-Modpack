@@ -102,6 +102,58 @@ def clean_grey_door(door: Image.Image, *, keep_fire: bool) -> Image.Image:
     return out
 
 
+def fill_interior_holes(im: Image.Image) -> Image.Image:
+    """Fill clear pixels inside the door opaque bbox with nearest grey neighbor.
+
+    Stripping warm brick crumbs otherwise leaves 1–2px holes that show plated
+    bronze through as a bright orange speck on the grey frame.
+    """
+    im = im.copy()
+    w, h = im.size
+    px = im.load()
+    xs: list[int] = []
+    ys: list[int] = []
+    for y in range(h):
+        for x in range(w):
+            if px[x, y][3] > 0:
+                xs.append(x)
+                ys.append(y)
+    if not xs:
+        return im
+    x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+
+    def nearest_grey(sx: int, sy: int) -> tuple[int, int, int, int] | None:
+        best = None
+        best_d = 10**9
+        for rad in range(1, 8):
+            for dy in range(-rad, rad + 1):
+                for dx in range(-rad, rad + 1):
+                    if abs(dx) != rad and abs(dy) != rad:
+                        continue
+                    nx, ny = sx + dx, sy + dy
+                    if not (0 <= nx < w and 0 <= ny < h):
+                        continue
+                    r, g, b, a = px[nx, ny]
+                    if a < 10 or is_fire((r, g, b)):
+                        continue
+                    d = abs(dx) + abs(dy)
+                    if d < best_d:
+                        best_d = d
+                        best = (r, g, b, 255)
+            if best is not None:
+                return best
+        return best
+
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            if px[x, y][3] > 0:
+                continue
+            fill = nearest_grey(x, y)
+            if fill is not None:
+                px[x, y] = fill
+    return im
+
+
 def to_size_binary(im: Image.Image, size: int) -> Image.Image:
     im = nn(im, size)
     px = im.load()
@@ -167,8 +219,14 @@ def main() -> None:
         bf_active = load_zip_png(fti, "MACHINE_CASING_BRICKEDBLASTFURNACE_ACTIVE.png")
         bf_glow = load_zip_png(fti, "MACHINE_CASING_BRICKEDBLASTFURNACE_ACTIVE_GLOW.png")
 
-    idle = to_size_binary(clean_grey_door(door_delta(bf_inactive, dense), keep_fire=False), args.size)
-    active = to_size_binary(clean_grey_door(door_delta(bf_active, dense), keep_fire=True), args.size)
+    idle = to_size_binary(
+        fill_interior_holes(clean_grey_door(door_delta(bf_inactive, dense), keep_fire=False)),
+        args.size,
+    )
+    active = to_size_binary(
+        fill_interior_holes(clean_grey_door(door_delta(bf_active, dense), keep_fire=True)),
+        args.size,
+    )
     glow = to_size_binary(bf_glow, args.size)
 
     for label, im in (("idle", idle), ("active", active)):
