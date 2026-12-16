@@ -248,10 +248,8 @@ recipes.addShaped(TunnelBore, [
 	[BoilerHP, Locomotive, BoilerHP],
 	[hhammer, <Railcraft:cart.track.layer>, wrench]]);
 	
-// Coke Oven to LV age
-// Wipe ALL table crafts (vanilla Railcraft / OP leftovers). GregTech IISRailcraftRecipes also
-// force-clears + registers hammer paths; MT remove runs later and would wipe those, so re-add
-// the same IIS/GTNH hammer + rod + dust crafts here. Keep mixer wet brick → furnace.
+// Coke Oven — GregTech multiblock is the progression path (IISCokeOvenRecipes).
+// Wipe Railcraft coke-oven brick crafts; wet sandy brick smelts to GT coke oven brick.
 NEI.overrideName(wetCokeBrick, "Wet Coke Oven Brick");
 wetCokeBrick.displayName = "Wet Coke Oven Brick";
 
@@ -260,10 +258,8 @@ mods.chisel.Groups.removeVariation(wetCokeBrick);
 Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 16);
 
 recipes.remove(cokeOven);
-recipes.addShaped(cokeOven, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, dustClay, sand]]);
-recipes.addShaped(cokeOven * 2, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, <ore:dustCoal>, sand]]);
-recipes.addShaped(cokeOven * 4, [[sand, sand, sand], [<ore:stickIron>, hhammer, <ore:stickIron>], [sand, <ore:dustCharcoal>, sand]]);
-furnace.addRecipe(cokeOven, wetCokeBrick);
+furnace.remove(cokeOven);
+furnace.addRecipe(<gregtech:iis_coke_oven_brick>, wetCokeBrick);
 
 // Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
 // Assembler routes stay in GregTech IISRailcraftRecipes.
