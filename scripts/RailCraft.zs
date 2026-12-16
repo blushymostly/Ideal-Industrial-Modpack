@@ -260,7 +260,7 @@ Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 1
 
 recipes.remove(cokeOven);
 NEI.hide(cokeOven);
-furnace.addRecipe(<gregtech:iis_coke_oven_brick>, wetCokeBrick);
+furnace.addRecipe(<dreamcraft:CokeOvenBrick>, wetCokeBrick);
 
 // Water Tank Siding — wipe ALL table crafts (OP plank+iron → 6 / vanilla); re-add IIS hammer paths.
 // Assembler routes stay in GregTech IISRailcraftRecipes.
