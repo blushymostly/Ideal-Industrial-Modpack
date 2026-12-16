@@ -78,6 +78,15 @@ Publish that ZIP as an asset of the corresponding `runtime-*` prerelease and com
 Use a new snapshot tag when changing bytes; checksums make accidental replacement fail the build.
 Resource packs are client-only. Backups, generated mod caches and `.disabled` jars are never captured.
 
+### IIA Faithful overlay
+
+`resourcepacks/IIA.zip` is the Ideal Industrial overlay for **GTNH Faithful x32**: IIS machine textures
+(remapped to `assets/gregtech/textures/blocks/iis/`) plus GregTech tool `materialicons` that Faithful still
+lacks. Enable Faithful, then IIA. Prism builds drop the legacy full `IIA.Official.v1.19.1.zip` from the
+runtime snapshot and inject this overlay (`release/resourcepack-overrides.json`). Rebuild with
+`python3 .github/scripts/build_iia_resource_pack.py` after placing Faithful / old IIA / GregTech jars under
+`.pack-cache/iia-pack-sources/`.
+
 For an explicit GregTech update without changing the installed instance, `snapshot` also accepts
 `--gregtech /path/to/gregtech-release.jar`.
 

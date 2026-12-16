@@ -304,6 +304,13 @@ resources/mainmenu/textures/logo1.png
 !tests/**
 !iis-icon.png
 
+# Ideal Industrial Faithful overlay resource pack (zip + docs; unpacked tree is regenerable).
+!resourcepacks/
+!resourcepacks/README.md
+!resourcepacks/IIA.zip
+!resourcepacks/IIA-overlay-summary.json
+/resourcepacks/IIA/
+
 # Local state is never pack source.
 /.pack-build/
 /.pack-cache/

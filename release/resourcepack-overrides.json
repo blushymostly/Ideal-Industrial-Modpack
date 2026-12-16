@@ -1,0 +1,9 @@
+{
+  "remove": [
+    "resourcepacks/IIA.Official.v1.19.1.zip"
+  ],
+  "from_repo": [
+    "resourcepacks/IIA.zip"
+  ],
+  "notes": "IIA.zip is a Faithful overlay (IIS machines + missing GT tools). Keep GTNH-Faithful-x32 from the runtime snapshot and enable IIA above it."
+}
