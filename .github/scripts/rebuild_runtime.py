@@ -43,6 +43,12 @@ def rebuild(args):
             if len(data) != entry["size"] or digest(data) != entry["sha256"]:
                 raise ValueError(f"Base snapshot checksum mismatch: {name}")
             files[name] = data
+    # The IIS fork owns the high-altitude deposits, including the NEI profiles.
+    for name in source.get("remove", []):
+        if not name.startswith("mods/") or name not in files:
+            raise ValueError(f"Unknown runtime mod removal: {name}")
+        del files[name]
+        base_lock["files"] = [entry for entry in base_lock["files"] if entry["path"] != name]
     gregtech_name = f"gregtech-{source['gregtech_tag']}.jar"
     if args.gregtech.name != gregtech_name or not zipfile.is_zipfile(args.gregtech):
         raise ValueError(f"Expected a valid {gregtech_name}")
