@@ -1,0 +1,10 @@
+# GT New Horizons 2.9.0 | ru_RU | bdlib
+bdlib.multiblock.tip.controller=Возможные модули:
+bdlib.multiblock.tip.module=Может быть установлен в:
+bdlib.multiblock.tip.module.max= * %s (вплоть до %s)
+bdlib.oredistribution.error=Не удалось сохранить dump распределение руды: %s
+bdlib.oredistribution.saved=Dump распределение руды в %s
+bdlib.oredistribution.start1=Идёт проверка распределения руд от (%s,%s,%s) до (%s,%s,%s) в измерении %s
+bdlib.oredistribution.start2=Сервер может отставать на некоторое время
+bdlib.oredistribution.usage=/oredistribution <радиус> [<минимальная высота>] [<максимальная высота>] [--файл]
+bdlib.oredistribution.warn=%s Предупреждение: %s сгенерировано несколько вариантов:

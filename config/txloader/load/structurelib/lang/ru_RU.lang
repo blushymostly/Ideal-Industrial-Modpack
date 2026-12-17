@@ -1,0 +1,8 @@
+# GT New Horizons 2.9.0 | ru_RU | structurelib
+structurelib.autoplace.missing_block=§cОтсутствует блок: %s
+structurelib.config.client.hologram.removeColliding.tooltip=Определяет, будет ли предпринята попытка удалить существующую голограмму, которая пересекается с новой.
+structurelib.config.registries=Сортировка реестров
+structurelib.config.registries.inventoryproviders.tooltip=Управляет тем, какие функции работы с инвентарями будут включены при автоматической установке структуры в режиме выживания
+structurelib.config.registries.stackextractors=Извлекатели стаков
+structurelib.config.registries.stackextractors.tooltip=Управляет тем, какие функции извлечения предметов из стаков будут использоваться при автоматической установке структуры в режиме выживания
+structurelib.config.registries.tooltip=Сортировка реестров - это внутренний механизм StructureLib для отслеживания определенных функций. Отдельные элементы можно переупорядочивать, отключать и включать по желанию пользователя. При необходимости изменения будут синхронизированы с сервером.\nЭтот интерфейс также доступен в игре: чтобы открыть его, нажмите Shift+ПКМ по воздуху с Проектором голограммы мультиблоковой структуры.

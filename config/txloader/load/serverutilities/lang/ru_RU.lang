@@ -1,0 +1,16 @@
+# GT New Horizons 2.9.0 | ru_RU | serverutilities
+serverutilities.afk.enabled_singleplayer=Включено в одиночной игре
+serverutilities.auto_shutdown.enabled_singleplayer=Включено в одиночной игре
+serverutilities.backups.backup_timer=Таймер резервного копирования
+serverutilities.backups.backups_to_keep=Резервные копии, которые следует сохранять
+serverutilities.backups.enable_backups=Включить резервное копирование
+serverutilities.invsee.ender_chest=Сундук Края
+serverutilities.invsee.gc_items=GC предметы
+serverutilities.invsee.main=Основной инвентарь
+serverutilities.invsee.personal_backpack=Персональный рюкзак
+serverutilities.invsee.tic_bag=TiC Сумка и Аксессуары
+serverutilities.tasks=Задания
+serverutilities.tasks.cleanup=Очистить
+serverutilities.tasks.cleanup.interval=Интервал
+serverutilities.world.enable_pvp=Включить PVP
+title=Название

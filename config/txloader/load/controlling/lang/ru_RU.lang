@@ -1,0 +1,8 @@
+# GT New Horizons 2.9.0 | ru_RU | controlling
+options.keyMap=Назначение клавиш
+options.toggleFree=Свободный переключатель
+options.visualKeyboard=Визуальная клавиатура
+options.visualKeyboardAux=Вспомогательная
+options.visualKeyboardHint=Нажмите на клавишу для привязки. Нажмите за пределами области для привязки кнопки мыши.
+options.visualKeyboardMain=Основная
+options.visualKeyboardModifier=Модификатор

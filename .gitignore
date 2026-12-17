@@ -412,3 +412,4 @@ resources/mainmenu/textures/logo1.png
 /config/bogosorter/keybinds.json
 !release/notes/
 !release/notes/*.md
+!release/ROADMAP.md

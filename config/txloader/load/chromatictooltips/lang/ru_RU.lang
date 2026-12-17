@@ -1,0 +1,42 @@
+# GT New Horizons 2.9.0 | ru_RU | chromatictooltips
+chromatictooltips.config.enricher.attributeModifierIconsEnabled=Отображать иконки атрибутов
+chromatictooltips.config.enricher.burnTimeEnabled=Отображать время горения
+chromatictooltips.config.enricher.durabilityEnabled=Отображать прочность
+chromatictooltips.config.enricher.enchantmentHintEnabled=Отображать подсказки зачарований
+chromatictooltips.config.enricher.enchantmentIconsEnabled=Отображать иконки зачарований
+chromatictooltips.config.enricher.foodEffectsEnabled=Отображать эффекты еды
+chromatictooltips.config.enricher.foodStatsEnabled=Отображать характеристики еды
+chromatictooltips.config.enricher.hotkeysEnabled=Отобраить горячие клавиши
+chromatictooltips.config.enricher.itemIdEnabled=Показать ID предмета
+chromatictooltips.config.enricher.keyboardModifiersEnabled=Отображать модификаторы клавиатуры
+chromatictooltips.config.enricher.modInfoEnabled=Отображать информацию о моде
+chromatictooltips.config.enricher.oreDictionaryEnabled=Отображать имена из словаря руд
+chromatictooltips.config.enricher.stackAmountEnabled=Отображать количество в стаке
+chromatictooltips.config.general.enabledResourcePackThemes=Темы текстур-паков
+chromatictooltips.config.general.maxWidth=Максимальная ширина подсказки
+chromatictooltips.config.general.scaleFactor=Масштаб подсказки
+chromatictooltips.config.general.tooltipBlacklistLines=Чёрный список (регулярное выражение)
+chromatictooltips.config.general.tooltipShowUpDelay=Задержка появления подсказки
+chromatictooltips.config.general.transformDisabled=Отключить преобразования
+chromatictooltips.config.stackamount.fluidCompactThreshold=Порог компактного отображения жидкостей
+chromatictooltips.config.stackamount.hideWhenBelowMaxStackSize=Скрывать, если меньше максимального стака
+chromatictooltips.config.stackamount.includeContainerInventory=Включать инвентарь контейнера
+chromatictooltips.config.stackamount.itemCompactThreshold=Порог компактного отображения предметов
+chromatictooltips.enricher.attributes.armor.text=§3+%s брони
+chromatictooltips.enricher.attributes.durability.text=§3Прочность: %s / %s
+chromatictooltips.enricher.attributes.fuel.text=§3Время горения: %s
+chromatictooltips.enricher.attributes.hunger.text=§2Еда: %s
+chromatictooltips.enricher.attributes.saturation.text=§6Насыщение: %s
+chromatictooltips.enricher.oreDictionary.title=§7Имена в словаре руд:
+chromatictooltips.enricher.stacksize.container=§8Количество в контейнере: §7%s
+chromatictooltips.enricher.stacksize.container.full=§8Количество в контейнере: §7%s = %s * %s + %s
+chromatictooltips.enricher.stacksize.container.short=§8Количество в контейнере: §7%s = %s * %s
+chromatictooltips.enricher.stacksize.fluid=§8Количество: §7%s
+chromatictooltips.enricher.stacksize.fluid.full=§8Количество: §7%s = %s * %s + %s
+chromatictooltips.enricher.stacksize.fluid.short=§8Количество: §7%s = %s * %s
+chromatictooltips.enricher.stacksize.item.full=§8Количество: §7%s = %s * %s + %s
+chromatictooltips.enricher.stacksize.item.short=§8Количество: §7%s = %s * %s
+chromatictooltips.navigation.page.next_only=§8Страница: %s / %s [Нажмите %s для перехода на след. страницу]
+chromatictooltips.navigation.page.previous_only=Страница: %s / %s [Нажмите %s для перехода на пред. страницу]
+key.chromatictooltips.next_page=След. страница
+key.chromatictooltips.previous_page=Пред. страница

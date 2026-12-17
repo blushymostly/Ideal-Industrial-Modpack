@@ -1,0 +1,14 @@
+# GT New Horizons 2.9.0 | ru_RU | ae2fc
+ae2fc.tooltip.Full-stock.mode=Режим полного запаса
+ae2fc.tooltip.Full-stock.mode.hint=Имеющиеся в наличии предметы и жидкости всегда доступны шинам хранения. Пополнение выполняется только после полного опустошения пополнителя, после чего все запасы восстанавливаются целиком.
+ae2fc.tooltip.Normal.mode=Обычный режим
+ae2fc.tooltip.Normal.mode.hint=Запасённые предметы и жидкости всегда видны шинам хранения. Пополнение происходит только при снижении запаса ниже 50%
+ae2fc.tooltip.item_fluid_packet=§cЕсли вы не ожидали этого, значит, вы используете §6Интерфейс§c вместо §6Двойного интерфейса
+ae2fc.tooltip.level_maintainer.lite_craft_desc=Переключает облегченный режим крафта. Shift+ЛКМ, чтобы сбросить переопределение и восстановить настройки сети по умолчанию.
+ae2fc.tooltip.level_terminal.hint_open_gui=§6CTRL§8 - §7Открыть GUI
+ae2fc.tooltip.level_terminal.hint_other_dimension=§eНевозможно совершить каких либо действий: цель в другом измерении
+ae2fc.tooltip.level_terminal.hint_rename=§6SHIFT§8 - §7Переименовать
+ae2fc.tooltip.open_gui=Открыть GUI
+ae2fc.tooltip.rename=Переименовать
+item.part_fluid_annihilation_plane.name=МЭ плоскость уничтожения жидкости
+item.part_fluid_formation_plane.name=МЭ плоскость формирования жидкости

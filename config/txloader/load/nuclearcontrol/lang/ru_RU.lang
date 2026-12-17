@@ -1,0 +1,13 @@
+# GT New Horizons 2.9.0 | ru_RU | nuclearcontrol
+msg.nc.InfoPanelAE.Bytes=Использовано Байт/Всего
+msg.nc.InfoPanelAE.CraftAMT=Количество крафта: %s
+msg.nc.InfoPanelAE.CraftItem=Текущее создание предмета
+msg.nc.InfoPanelAE.CraftItemMake=В настоящее время создаётся: %s
+msg.nc.InfoPanelAE.CraftStack=Количество предметов для крафта
+msg.nc.InfoPanelAE.DisplayBytes=%s / %s Байты
+msg.nc.InfoPanelAE.DisplayItem=%s / %s Типы предметов
+msg.nc.InfoPanelAE.Items=Используемые Предметы/Всего
+msg.nc.Vanilla.potionType1=1-й тип зелья: %s
+msg.nc.Vanilla.potionType2=2-й тип зелья: %s
+msg.nc.Vanilla.potionType3=3-й тип зелья: %s
+msg.null.craft=Ничего

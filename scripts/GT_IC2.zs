@@ -14,7 +14,6 @@ import mods.ic2.Macerator;
 import mods.gregtech.Autoclave;
 import mods.gregtech.PlateBender;
 import mods.gregtech.FluidSolidifier;
-import mods.gregtech.Extruder;
 
 var EmptyCell = <IC2:itemCellEmpty>;
 
@@ -32,7 +31,6 @@ var specificDenseLeadPlate		= <gregtech:gt.metaitem.01:22089>;
 var specificDenseBronsePlate	= <gregtech:gt.metaitem.01:22300>;
 var MoldIngot          = <gregtech:gt.metaitem.01:32306>;
 var MoldBlock          = <gregtech:gt.metaitem.01:32308>;
-var ShapeBlock         = <gregtech:gt.metaitem.01:32363>;
 var LVMotor            = <gregtech:gt.metaitem.01:32600>;
 var MVMotor            = <gregtech:gt.metaitem.01:32601>;
 var HVMotor            = <gregtech:gt.metaitem.01:32602>;
@@ -877,7 +875,7 @@ NEI.hide(<IC2:itemCropnalyzer:1>.withTag({charge: 100000.0}));
 mods.gregtech.Compressor.addRecipe(<gregtech:gt.blockmetal7:14>, <gregtech:gt.metaitem.01:11098> * 9, 300, 2);
 FluidSolidifier.addRecipe(<gregtech:gt.blockmetal7:14>, MoldBlock * 0, <liquid:molten.uranium> * 1296, 289, 8);
 AlloySmelter.addRecipe(<gregtech:gt.blockmetal7:14>, <gregtech:gt.metaitem.01:11098> * 9, MoldBlock * 0, 6, 64);
-Extruder.addRecipe(<gregtech:gt.blockmetal7:14>, <gregtech:gt.metaitem.01:11098> * 9, ShapeBlock * 0, 11, 128);
+// Registered in GregTech by ProcessingShaping.
 
 NEI.hide(<IC2:itemUran235>);
 NEI.hide(<IC2:itemUran235small>);
@@ -936,7 +934,7 @@ recipes.addShaped(<IC2:itemArmorAdvBatpack>, [
 	
 ArcFurnace.addRecipe([batteryAlloyIngot * 24, annealedCopperIngot * 4, dustAsh * 4], <IC2:itemArmorAdvBatpack:*>, <liquid:oxygen> * 4608, [10000, 10000, 10000], 1280, 96);
 
-// IÑ Wind Turbine
+// Iï¿½ Wind Turbine
 /*
 var KineticGenerator        = <IC2:blockGenerator:9>;
 var WindGenerator           = <IC2:blockKineticGenerator>;

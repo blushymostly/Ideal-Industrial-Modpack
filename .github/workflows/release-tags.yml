@@ -75,12 +75,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          printf '%s' "$PACK_VERSION" > release/version.txt
           args=("$PACK_VERSION" --repo "$GITHUB_REPOSITORY" --verify-tag --title "IIS $PACK_VERSION" --notes-file release/RELEASE_NOTES.md)
           if [[ "$PACK_VERSION" == *-rc* || "$PACK_VERSION" == *-pre* || "$PACK_VERSION" == *-beta* || "$PACK_VERSION" == *-alpha* ]]; then
             args+=(--prerelease)
           fi
           if gh release view "$PACK_VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload "$PACK_VERSION" release/*.zip release/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --clobber
+            gh release upload "$PACK_VERSION" release/*.zip release/SHA256SUMS.txt release/version.txt --repo "$GITHUB_REPOSITORY" --clobber
           else
-            gh release create "${args[@]}" release/*.zip release/SHA256SUMS.txt
+            gh release create "${args[@]}" release/*.zip release/SHA256SUMS.txt release/version.txt
           fi

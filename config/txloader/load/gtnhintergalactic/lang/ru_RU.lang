@@ -1,0 +1,18 @@
+# GT New Horizons 2.9.0 | ru_RU | gtnhintergalactic
+gt.blockcasingsSE.0.name=Основной корпус космического лифта
+gt.blockcasingsSE.1.name=Опорная конструкция космического лифта
+gt.blockcasingsSE.2.name=Внутренняя структура космического лифта
+gt.blockcasingsSEMotor.0.name=Мотор космического лифта Mk-I
+gt.blockcasingsSEMotor.1.name=Мотор космического лифта Mk-II
+gt.blockcasingsSEMotor.2.name=Мотор космического лифта Mk-III
+gt.blockcasingsSEMotor.3.name=Мотор космического лифта Mk-IV
+gt.blockcasingsSEMotor.4.name=Мотор космического лифта Mk-V
+gt.blockmachines.multimachine.ig.elevator.gui.notConnected=Нет подключения к космическому лифту.
+gt.blockmachines.multimachine.project.ig.pump.cfgi.recipe=Рецепт %d
+ig.asteroid.NetherOreAsteroid=Адская руда
+ig.elevator.structure.DataInputHatch=Оптический входной разъём
+ig.elevator.structure.SharedPower=Получает энергию от базовой конструкции
+ig.elevator.structure.SharedResources=Получает энегию, плазму и вычисление от базовой структуры.
+ig.elevator.structure.SwitchToExtended=Переключить на расширенный режим в контроллере
+ig.nei.siphon.baserate=Скорость
+ig.siphon.structure.ControllerPos=Спереди в центре основного корпуса, 16-й слой

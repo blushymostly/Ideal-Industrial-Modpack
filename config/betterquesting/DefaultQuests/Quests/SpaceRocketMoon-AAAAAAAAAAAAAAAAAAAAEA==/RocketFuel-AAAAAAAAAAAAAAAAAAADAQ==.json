@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Pour to mixer Dinitrogen Tetroxide and 1,1-Dimethylhydrazine\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
+      "desc:8": "Mix 1,1-dimethylhydrazine with dinitrogen tetroxide. Supply one in a cell and 1,000 mB of the other in the tank. The mixer returns the cell and 2,000 mB of Rocket Fuel in 3 seconds at 16 EU/t.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

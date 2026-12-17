@@ -18,7 +18,7 @@ CLIENT_ONLY = (
     "chromatictooltips", "controlling-", "craftpresence-", "custommainmenu-",
     "defaultworldgenerator-", "duradisplay-", "esm-legacy-", "ingameinfoxml-", "journeymap-",
     "mousetweaks-", "overloadedarmorbar-", "resourceloader-", "simpleskinbackport-",
-    "tconinventorytabs-", "unilib-",
+    "tconinventorytabs-", "txloader-", "unilib-",
 )
 
 
@@ -74,6 +74,7 @@ def tracked_sources(root=ROOT):
     result = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     return {name: (root / name).read_bytes() for name in result
             if name and (safe_path(name).parts[0] in SOURCE_DIRS or name == "GregTech_ru_RU.lang")
+            and not name.startswith("config/CustomOreGen/")
             and ".bak" not in name and (root / name).is_file()}
 
 
@@ -181,8 +182,8 @@ def build(args):
                 target = "lwjgl3ify-forgePatches.jar" if name.startswith("libraries/lwjgl3ify-") else name
                 server[target] = data
     sources = tracked_sources()
-    if "resources/iis/version.txt" in sources:
-        sources["resources/iis/version.txt"] = (version + "\n").encode()
+    if "config/txloader/load/iis/version.txt" in sources:
+        sources["config/txloader/load/iis/version.txt"] = (version + "\n").encode()
     for entry in json.loads((ROOT / "release/extra-mods.json").read_text()):
         name = entry["path"]
         existing = client.get(".minecraft/" + name, server.get(name))
@@ -197,7 +198,7 @@ def build(args):
             server[name] = content
     for name, data in sources.items():
         client[".minecraft/" + name] = data
-        if not name.startswith("resources/") and not name.startswith("resourcepacks/"):
+        if not name.startswith(("resources/", "resourcepacks/", "config/txloader/")):
             server[name] = data
     # Swap legacy full IIA texture pack for the Faithful-compatible overlay from git.
     overrides_path = ROOT / "release/resourcepack-overrides.json"
@@ -218,6 +219,8 @@ def build(args):
     client["iis-icon.png"] = (ROOT / "iis-icon.png").read_bytes()
     cfg = client["instance.cfg"].decode().replace("@VERSION@", version)
     client["instance.cfg"] = cfg.encode()
+    # Forge's splash thread competes with BetterLoadingScreen for the SDL GL context on first boot.
+    client[".minecraft/config/splash.properties"] = b"enabled=false\n"
     for name in ["start.sh", "start.bat", "java9args.txt", "README.txt"]:
         server[name] = (ROOT / "raw/server" / name).read_bytes()
     server["eula.txt"] = b"# Read https://aka.ms/MinecraftEULA and set eula=true to accept before starting.\neula=false\n"

@@ -1,0 +1,21 @@
+# GT New Horizons 2.9.0 | ru_RU | gendustry
+gendustry.bees.species.derpious=Дерпиус
+gendustry.bees.species.derpious.description=Любопытный экземпляр, похоже, его главные интересы - распространять цветы и заниматься всякой ерундой.
+gendustry.cover.error.any=Любая ошибка
+gendustry.cover.error.hint=(Нажмите на модуль пустой рукой, чтобы изменить)
+gendustry.cover.error.message=Будет выдавать сигнал красного камня если %s обнаружен
+gendustry.cover.error.none=Нет ошибки
+gendustry.cover.label=Модуль: %s
+gendustry.errorstate.ok=Нет ошибки
+gendustry.label.items=%s предметов
+gendustry.req.message=Особые требования
+gendustry.upgrades.ocean.name=Улучшение "Эмуляция океана"
+gendustry.upgrades.scrubber.name=Улучшение "Полотёр пыльцы"
+item.gendustry.EjectCover.name=Модуль извлечения предметов
+item.gendustry.ErrorSensorCover.name=Модуль датчика ошибки
+item.gendustry.HiveSpawnDebugger.name=Отладчик спавна улья
+item.gendustry.HoneyComb.name=Цветные соты
+item.gendustry.HoneyDrop.name=Цветная капля мёда
+item.gendustry.ImportCover.name=Модуль импорта предметов
+item.gendustry.apiary.upgrade.name=Улучшение
+itemGroup.bdew.hives=Другие ульи

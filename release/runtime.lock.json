@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261216.6/runtime-20261216.6.zip",
-  "sha256": "91f02d90a3e6d5139a4ee067b54d2b328f99591b19a1797f26bd2f39f35f6e61",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261217.3/runtime-20261217.3.zip",
+  "sha256": "bf830d7e067c9c6ee61510f9a478fb962a329ae4e6658c51204b7e1853bf4b65",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -104,12 +104,6 @@
       "side": "client",
       "size": 115292,
       "sha256": "6bf9159226ee1fd21741c72ede559bcc26045bf538d66cba398807fcb2187bbf"
-    },
-    {
-      "path": "mods/CustomOreGen-1.7.10-1.2.24.jar",
-      "side": "both",
-      "size": 519020,
-      "sha256": "719929223b83543c6525f2fe62e9a098efeb590d39e32655561b103e90e984c0"
     },
     {
       "path": "mods/EnderIO-2.10.51.jar",
@@ -284,12 +278,6 @@
       "side": "both",
       "size": 3390979,
       "sha256": "f1dd8875ddc23dd17e59df27ab9d86d0cd3862d7079bdbdfd4da089e4b255d36"
-    },
-    {
-      "path": "mods/ResourceLoader-MC1.7.10-1.3.jar",
-      "side": "client",
-      "size": 13037,
-      "sha256": "3c0c928be271565d79154f3b18cc0d6ed3d3a923107e84078018bb63a6c0387a"
     },
     {
       "path": "mods/SGCraft-1.9.5-mc1.7.10 +fix.jar",
@@ -550,10 +538,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.26.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.29.jar",
       "side": "both",
-      "size": 68364458,
-      "sha256": "46e3f5a91141b9403519bda92153f33cddb77df962a6fab6d6ee25f1ac24f704"
+      "size": 68382459,
+      "sha256": "750fd14182e94146c14734c5fc5867bb094ee535000d24383f34594cecb1d2a3"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",

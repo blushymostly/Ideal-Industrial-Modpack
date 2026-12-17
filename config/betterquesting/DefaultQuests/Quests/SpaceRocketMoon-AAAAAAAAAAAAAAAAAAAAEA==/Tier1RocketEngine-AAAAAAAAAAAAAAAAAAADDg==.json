@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The engine for 1 tier rocket.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
+      "desc:8": "Use two MV fluid regulators for this engine.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

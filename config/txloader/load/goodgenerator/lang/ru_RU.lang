@@ -1,0 +1,23 @@
+# GT New Horizons 2.9.0 | ru_RU | goodgenerator
+UniversalChemicalFuelEngineLegacy.hint.hint.0=93x Стабильный титановый корпус
+UniversalChemicalFuelEngineLegacy.hint.hint.1=14x Титановый полый корпус
+UniversalChemicalFuelEngineLegacy.hint.hint.2=14x Титановый редуктор
+UniversalChemicalFuelEngineLegacy.hint.hint.3=14x Покрытый титаном баллон
+UniversalChemicalFuelEngineLegacy.hint.hint.4=14x Корпус впуска двигателя
+UniversalChemicalFuelEngineLegacy.hint.hint.5=0 - Воздух
+UniversalChemicalFuelEngineLegacy.hint.hint.6=1 - Люк техобслуживания
+UniversalChemicalFuelEngineLegacy.hint.hint.7=2 - Выхлопная система
+UniversalChemicalFuelEngineLegacy.hint.hint.8=3 - Входной шлюз
+UniversalChemicalFuelEngineLegacy.hint.hint.9=4 - Энерговывод
+gg.chat.ae_modes.no_access=ДОСТУП_ЗАПРЕЩЁН
+gg.chat.ae_modes.read=ЧИТАТЬ
+gg.chat.ae_modes.read_write=ЧТЕНИЕ_ЗАПИСИ
+gg.chat.ae_modes.write=ЗАПИСЬ
+gg.chat.antimatter_generator.wireless_mode.disable=Режим беспроводной сети отключён.
+gg.chat.antimatter_generator.wireless_mode.enable=Включён режим беспроводной сети.
+gg.chat.antimatter_generator.wireless_mode.enable.hint=Беспроводная связь работает только с UMV основой сверхпроводника или лучше.
+gg.chat.antimatter_output_hatch.front_face_input.disable=Ввод с передней стороны отключён.
+gg.chat.antimatter_output_hatch.front_face_input.enable=Ввод с передней стороны включён
+gg.gui.text.large_essentia_smeltery.requires=Требует §e%s§f в общем §bAqua§f и §cIgnis §fсанти-вис для работы.
+gg.scanner.info.antimatter_generator=Генератор антиматерии
+gui.AntimatterGenerator.2.s=§fЭффективность: ⟨ §b%s §f%% ⟩₁₀

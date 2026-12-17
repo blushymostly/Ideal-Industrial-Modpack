@@ -11,7 +11,7 @@ The repository root is the **Minecraft game directory**, as in
 In the development instance this is `D:\Prism\instances\IIS New Horizons\minecraft`.
 The `.git` directory lives there; the parent directory remains Prism's local instance.
 
-- `config/`, `scripts/`, `resources/`: pack configuration, recipes and bundled resources.
+- `config/`, `scripts/`, `config/txloader/load/`: pack configuration, recipes and bundled resources.
 - `raw/prism/`: portable launcher metadata and component patches, without personal Java paths or account data.
 - `raw/server/`: server bootstrap metadata, arguments and launch scripts.
 - `release/runtime.lock.json`: exact binary dependencies, side assignments, sizes and SHA-256 checksums.
@@ -92,7 +92,22 @@ For an explicit GregTech update without changing the installed instance, `snapsh
 
 ## Reference implementation
 
-### Client-only mod comparison
+### TX Loader and music (1.19.13)
+
+TX Loader 1.9.1 reads client assets from `config/txloader/load/`. Prism and Configs include these files.
+For an existing instance, remove ResourceLoader and install TX Loader before applying the overlay.
+The older `resources/` directory is no longer needed. Use the complete release to update GregTech and Sleeping Bag.
+The menu replaces vanilla music. Flora joins vanilla in-game music. Credits are in `iis/music-credits.txt` under the load directory.
+
+The bundled ru_RU files are a subset of the GT New Horizons 2.9.0 TX Loader translations.
+Only keys present in client English language files were selected. Existing Cyrillic translations and
+GregTech_ru_RU.lang keys take precedence. IIS quests, branding and main menu strings stay separate.
+
+The current version is bundled with the client. The menu reads the latest stable version from
+the version.txt asset at GitHub Releases /latest. Runtime snapshots and prereleases do not replace it.
+See the [1.19.13 release notes](release/notes/1.19.13.md) and [roadmap](release/ROADMAP.md).
+
+### Client-only mod comparison (before 1.19.13)
 
 The initial server selection was checked against DreamAssemblerXXL's `gtnh-assets.json`.
 Exact filename matches and the source checksum are recorded in `release/gtnh-sides.json`.
@@ -136,7 +151,7 @@ Find the filename's Base64 suffix without the trailing `==` in the language file
 Use `%n%n` between paragraphs, `%%` for a literal percent sign and `[note]` or `[warn]` for short hints.
 Run `python -m unittest discover -s tests -v` after editing. Stage new files so the builder sees them.
 
-## Reference data for rc3
+## Reference data
 
 The [GTNH 2.9.0 modpack](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack) supplied the reference quest layout, Forestry settings, NEI filters and Russian language data.
 The GT fork uses the matching strings from the GTNH GregTech language resources and reads dynamic translations from `GregTech_ru_RU.lang` in the game root. The release builder includes that file and the same tracked `config/` files on both sides, excluding backup files.
@@ -148,4 +163,4 @@ The storage and production recipes use the IIS 1.7.10 registry. The [GTNH core m
 - `scripts/IISBarrels.zs` handles Et Futurum. Keep the 11 structural recipes in `scripts/Jabba.zs` in the same order as the tiers in `config/JABBA.cfg`.
 - The IIS GregTech fork populates the Cutter's grouped NEI view after recipe filtering and refreshes it when MineTweaker reloads. Check both `gt.recipe.cuttingsaw` and `gt.recipe.fakecuttingsaw` when testing a runtime update.
 
-The runtime workflow rebuilds rc3 from the published rc2 Prism ZIP and the GregTech jar specified by `release/runtime-source.json`. It also verifies the pinned Hodgepodge download. The generated snapshot and its lock must be published together before a clean CI build can fetch the new runtime. To build directly from a local verified snapshot, use `python .github/scripts/build_pack.py build --version 1.19.12-rc.3 --runtime path/to/runtime-20261216.2.zip`.
+The runtime workflow rebuilds the runtime from the published base Prism ZIP and the GregTech jar specified by `release/runtime-source.json`. It also verifies the pinned Hodgepodge download. The generated snapshot and its lock must be published together before a clean CI build can fetch the new runtime. To build directly from a local verified snapshot, use `python .github/scripts/build_pack.py build --version 1.19.13 --runtime path/to/runtime-20261217.3.zip`.

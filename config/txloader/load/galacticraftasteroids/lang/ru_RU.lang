@@ -1,0 +1,9 @@
+# GT New Horizons 2.9.0 | ru_RU | galacticraftasteroids
+item.canisterPartialLN2.name=Канистра жидкого азота
+item.canisterPartialLOX.name=Канистра жидкого кислорода
+item.itemBasicAsteroids.name=Предмет
+item.itemTier3Rocket.name=Ракета 3-го уровня
+item.thermalPadding.name=Термозащита
+tile.asteroidsBlock.0.name=Астероидный камень/руда
+tile.minerBaseFull.name=База астрономического шахтёра
+tile.telepadFake.name=Короткодистанционный телепорт

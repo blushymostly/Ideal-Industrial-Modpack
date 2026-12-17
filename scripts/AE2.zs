@@ -11,7 +11,6 @@ import mods.gregtech.PrecisionLaser;
 import mods.gregtech.ChemicalBath;
 import mods.gregtech.Assembler;
 import mods.gregtech.Lathe;
-import mods.gregtech.Extruder;
 import mods.appeng.Grinder;
 import mods.gregtech.CuttingSaw;
 import minetweaker.item.IItemStack; 
@@ -847,7 +846,7 @@ recipes.addShaped(<appliedenergistics2:item.ItemMultiPart:300>, [
 [null, null, null]]);
 
 // --- Cable Anchor
-Extruder.addRecipe(<appliedenergistics2:item.ItemMultiPart:120>, <gregtech:gt.metaitem.01:26032>, <gregtech:gt.metaitem.01:32351> * 0, 60, 24);
+// Registered in GregTech by IISProductionRecipes.
 /*
 recipes.addShapeless(<appliedenergistics2:item.ItemMultiPart:120> * 2, [<ore:craftingToolKnife>, <ore:ingotIron>]);
 // -
@@ -1138,7 +1137,7 @@ NEI.hide(<appliedenergistics2:tile.OreQuartz>);
 NEI.hide(<appliedenergistics2:tile.OreQuartzCharged>);
 NEI.hide(<appliedenergistics2:item.ToolChargedStaff>);
 
-//Removing inscriber all recipes except for name press (© Infitech2)
+//Removing inscriber all recipes except for name press (ï¿½ Infitech2)
 //Inscriber.removeRecipe(<appliedenergistics2:item.ItemMultiMaterial:15>);
 //Inscriber.removeRecipe(<appliedenergistics2:item.ItemMultiMaterial:13>);
 //Inscriber.removeRecipe(<appliedenergistics2:item.ItemMultiMaterial:14>);

@@ -1,0 +1,17 @@
+# GT New Horizons 2.9.0 | ru_RU | hodgepodge
+hodgepodge.soundsmenu.downmix_stereo=Стерео-даунмикс
+hodgepodge.soundsmenu.downmix_stereo.tooltip=Преобразует пространственные стерео-звуковые эффекты в моно при загрузке. Это вдвое уменьшает объём декодированной памяти и позволяет старой версии OpenAL позиционировать их в 3D. Потоковая музыка и пластинки остаются без изменений. Обновите звуки для пересборки кэшированного аудио.
+hodgepodge.soundsmenu.enhancements=Улучшения звука...
+hodgepodge.soundsmenu.enhancements.lwjgl3ify=HRTF, ограничение вывода и стерео-позиционирование требуют lwjgl3ify (Java 17+).
+hodgepodge.soundsmenu.enhancements.reload=Обновите звуки, чтобы применить реверберацию к уже воспроизводимым.
+hodgepodge.soundsmenu.enhancements.title=Улучшения звука
+hodgepodge.soundsmenu.environmental_reverb=Эхо окружения
+hodgepodge.soundsmenu.environmental_reverb.tooltip=Добавляет эхо к пространственным звукам в зависимости от того, насколько вы находитесь в закрытом пространстве, чтобы пещеры и помещения звучали менее плоско. Обновите звуки после изменения, чтобы обновить уже воспроизводимые.
+hodgepodge.soundsmenu.hrtf=HRTF для наушников
+hodgepodge.soundsmenu.hrtf.tooltip=Использует специальную обработку звука для наушников, создавая ощущение расположения источников сверху, снизу, спереди или сзади. Лучше всего работает в наушниках; на колонках звук может быть плоским. Режим DEFAULT использует настройку устройства OpenAL. Требуется lwjgl3ify.
+hodgepodge.soundsmenu.output_limiter=Ограничитель вывода
+hodgepodge.soundsmenu.output_limiter.tooltip=Уменьшает громкость финального микса только при угрозе клиппинга, предотвращая резкие искажения при наложении множества громких звуков. Режим DEFAULT использует настройку устройства OpenAL. Требуется lwjgl3ify.
+hodgepodge.soundsmenu.reverb_strength=Сила реверберации
+hodgepodge.soundsmenu.reverb_strength.tooltip=Определяет силу эха от окружения. Изменения применяются сразу. По умолчанию: 30%%.
+hodgepodge.soundsmenu.spatialize_stereo=Стерео-позиционирование
+hodgepodge.soundsmenu.spatialize_stereo.tooltip=Сохраняет пространственные звуки в стерео, позволяя новой версии OpenAL позиционировать их в 3D. Требует lwjgl3ify и имеет приоритет над стерео-даунмиксом, если поддерживается. Обновите звуки после изменения.

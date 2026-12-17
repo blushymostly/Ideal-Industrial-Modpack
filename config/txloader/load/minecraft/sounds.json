@@ -1,0 +1,46 @@
+{
+  "music.menu": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "music/iis/two_stars",
+        "stream": true
+      },
+      {
+        "name": "music/iis/through_the_stars",
+        "stream": true
+      },
+      {
+        "name": "music/iis/people",
+        "stream": true
+      },
+      {
+        "name": "music/iis/to_the_edge_and_beyond",
+        "stream": true
+      },
+      {
+        "name": "music/iis/quasar",
+        "stream": true
+      },
+      {
+        "name": "music/iis/song",
+        "stream": true
+      },
+      {
+        "name": "music/iis/absolute_zero",
+        "stream": true
+      }
+    ]
+  },
+  "music.game": {
+    "category": "music",
+    "replace": false,
+    "sounds": [
+      {
+        "name": "music/iis/flora",
+        "stream": true
+      }
+    ]
+  }
+}

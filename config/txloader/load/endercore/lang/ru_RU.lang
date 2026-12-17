@@ -1,0 +1,8 @@
+# GT New Horizons 2.9.0 | ru_RU | endercore
+endercore.error.ttcore.1=Корректная работа EnderCore с ttCore не гарантирована.
+endercore.error.ttcore.2=Все функции/утилиты ttCore теперь включены в EnderCore.
+endercore.error.ttcore.3=Пожалуйста, удалите ttCore из вашей сборки и попробуйте запустить снова.
+endercore.gui.modlistinfo1=О боже, все по-другому!
+endercore.gui.modlistinfo2=Новое расположение предоставлено:
+endercore.gui.normal=Нормальный
+endercore.gui.search=Поиск:

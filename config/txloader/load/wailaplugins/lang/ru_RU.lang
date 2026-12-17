@@ -1,0 +1,24 @@
+# GT New Horizons 2.9.0 | ru_RU | wailaplugins
+wailaplugins.config.section.railcraft=Настройки Railcraft
+wp.config.IC2Crops.cropName=Показывать название растений
+wp.config.IC2Crops.cropStats=Показывать статистику растений
+wp.config.IC2Crops.envInfo=Показать информацию об окружающей среде
+wp.config.IC2Crops.plantInfo=Показать информацию о растениях
+wp.config.ResourcefulCrops.showHover=Показывать парящий предмет
+wp.config.ResourcefulCrops.showOutputItem=Осколок -> Вывод при наведении
+wp.hud.msg.biomeHumidityRate=Уровень влажности биома: %d
+wp.hud.msg.cantSeeTheSkyRate=Не видно неба: %d
+wp.hud.msg.count=Количество: %d
+wp.hud.msg.countMax=Макс. количество: %d
+wp.hud.msg.currentRate=Текущая скорость: %d (%d Л/с)
+wp.hud.msg.decrAmnt=Уменьшение: %d
+wp.hud.msg.effectiveProductionMul=Эффективность производства: %s
+wp.hud.msg.energyStored=Сохранено: %s
+wp.hud.msg.incrAmnt=Увеличение: %d
+wp.hud.msg.isJubilant=Счастлив
+wp.hud.msg.isNotJubilant=Несчастлив
+wp.hud.msg.rainingRate=Интенсивность дождя: %d
+wp.hud.msg.revealYield=Удерживайте Shift, чтобы увидеть ожидаемые Jubilant yields
+wp.hud.msg.snowingRate=Интенсивность снегопада: %d
+wp.hud.msg.temp=Температура: %d °C
+wp.hud.msg.yieldPerHour=за час

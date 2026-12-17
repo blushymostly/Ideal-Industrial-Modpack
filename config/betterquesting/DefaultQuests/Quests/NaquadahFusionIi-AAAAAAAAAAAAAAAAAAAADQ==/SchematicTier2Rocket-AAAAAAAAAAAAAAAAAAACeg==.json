@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Your task is to find the round hole on the moon. It should be the cave with big boss - skeleton archer. But before start finding him, you have to go through underground with a lot of mobs spawners. So don't forget about nice armor and weapon.",
+      "desc:8": "Find the Tier 2 rocket schematic in a Moon dungeon. Keep it in your inventory or unlock its page at the NASA workbench. A previously learned page counts too.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -51,7 +51,7 @@
       "simultaneous:1": 0,
       "snd_complete:8": "random.levelup",
       "snd_update:8": "random.levelup",
-      "taskLogic:8": "AND",
+      "taskLogic:8": "OR",
       "visibility:8": "ALWAYS"
     }
   },
@@ -88,6 +88,17 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "taskID:8": "bq_standard:scoreboard",
+      "scoreName:8": "iisRocketT2",
+      "scoreDisp:8": "NASA T2",
+      "type:8": "dummy",
+      "target:3": 1,
+      "unitConversion:5": 1.0,
+      "unitSuffix:8": "",
+      "operation:8": "MORE_OR_EQUAL"
     }
   }
 }

@@ -209,7 +209,7 @@
     {
         "news":
         {
-            "text":"web:",
+            "text":"",
             "posX" : -290,
             "posY" : -9,
             "color" : -1,
@@ -245,7 +245,7 @@
 		
 		"latest-version":
         {
-            "text":"web:https://pastebin.com/raw/t7itwUmm",
+            "text":"web:https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/latest/download/version.txt",
             "posX" : -30,
             "posY" : -9,
             "color" : -1,

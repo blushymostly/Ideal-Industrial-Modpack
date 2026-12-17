@@ -1,0 +1,5 @@
+# GT New Horizons 2.9.0 | ru_RU | backhand
+backhand.swap_offhand=Поменять с другой рукой
+backhandconfig.creativeOffhand=Креативный слот доп. руки
+backhandconfig.offhandRest=Рендер пустой другой руки в покое
+backhandconfig.title=Backhand конфигурация клиента

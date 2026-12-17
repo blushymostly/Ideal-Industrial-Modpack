@@ -1,0 +1,5 @@
+# GT New Horizons 2.9.0 | ru_RU | wailaharvestability
+option.harvestability.harvestlevelnum=Уровень добычи нет.
+option.harvestability.harvestlevelnum.sneakingonly=Shift: Уровень добычи нет.
+wailaharvestability.toolclass.cutter=Кусачки
+wailaharvestability.toolclass.wrench=Ключ

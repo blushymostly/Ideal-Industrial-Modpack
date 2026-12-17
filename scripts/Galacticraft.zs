@@ -7,7 +7,6 @@ import mods.gregtech.Assembler;
 import mods.gregtech.BlastFurnace;
 import mods.gregtech.Canner;
 import mods.ic2.Compressor;
-import mods.gregtech.Extruder;
 import mods.gregtech.ImplosionCompressor;
 import mods.ic2.Macerator;
 import mods.gregtech.RA2;
@@ -47,7 +46,8 @@ var MeteorPlate = <gregtech:gt.metaitem.01:17340>;
 var MeteorScrew = <ore:screwMeteoricSteel>;
 var MVConveyor = <gregtech:gt.metaitem.01:32631>;
 var OxygenPipe = <GalacticraftCore:tile.oxygenPipe>;
-var ReinforcedGlass = <ore:glassReinforced>;
+// Quest 789 supplies IC2 glass. The modern glassReinforced entry is a different GT block.
+var ReinforcedGlass = <IC2:blockAlloyGlass>;
 var RubberBlock = <IC2:blockRubber>;
 var SensorLens = <GalacticraftCore:item.sensorLens>;
 var SolarPanel = <gregtech:gt.metaitem.01:32750>;
@@ -581,7 +581,7 @@ recipes.addShaped(<GalacticraftCore:item.oxygenConcentrator>, [
 var RocketEngine = <GalacticraftCore:item.engine>;
 recipes.addShaped(RocketEngine, [
 [<ore:pipeSmallSteel>, HeavyPlating, <ore:pipeSmallSteel>],
-[<gregtech:gt.metaitem.01:32616>, <gregtech:gt.blockcasings4:3>, <gregtech:gt.metaitem.01:32616>],
+[<gregtech:gt.metaitem.01:32661>, <gregtech:gt.blockcasings4:3>, <gregtech:gt.metaitem.01:32661>],
 [HeavyPlating, <ore:pipeHugeTitanium>, HeavyPlating]]);
 
 //Tier 1 Booster
@@ -670,7 +670,7 @@ recipes.addShaped(<GalacticraftCore:item.standardWrench>, [
 //Heavy Rocket Engine
 recipes.addShaped(<GalacticraftMars:item.itemBasicAsteroids:1> , [
 [HeavyDutyPlate, <ore:pipeSmallUltimate>, HeavyDutyPlate],
-[HeavyDutyPlate, <gregtech:gt.metaitem.01:32619>, HeavyDutyPlate],
+[HeavyDutyPlate, <gregtech:gt.metaitem.01:32664>, HeavyDutyPlate],
 [RocketEngine, RocketEngine, RocketEngine]]);
 
 //Heavy Nose Cone
@@ -795,19 +795,7 @@ Canner.addRecipe(<GalacticraftCore:item.basicItem:16>, <minecraft:carrot> * 8, <
 Canner.addRecipe(<GalacticraftCore:item.basicItem:17>,<minecraft:melon> * 8, <GalacticraftCore:item.canister>, 800, 1);
 Canner.addRecipe(<GalacticraftCore:item.basicItem:18>, <minecraft:potato> * 16, <GalacticraftCore:item.canister>, 800, 1);
 
-//Extruder Recipes
-
-//Oxygen Pipe
-Extruder.addRecipe(OxygenPipe *2 , <IC2:blockAlloyGlass>, <gregtech:gt.metaitem.01:32359> * 0, 120, 128);
-
-//Tin Canister
-Extruder.addRecipe(<GalacticraftCore:item.canister>, <GalacticraftCore:item.basicItem:7>, <gregtech:gt.metaitem.01:32354> * 0, 120, 32);
-
-//Copper Canister
-Extruder.addRecipe(<GalacticraftCore:item.canister:1>, <GalacticraftCore:item.basicItem:6>, <gregtech:gt.metaitem.01:32354> * 0, 120, 32);
-
-//Steel Pole
-Extruder.addRecipe(SteelPole, <GalacticraftCore:item.basicItem:9> * 2, <gregtech:gt.metaitem.01:32352> * 0, 600, 32);
+// Oxygen pipes, canisters and steel poles are registered by IISProductionRecipes.
 
 // --- Furnace Recipes ---
 

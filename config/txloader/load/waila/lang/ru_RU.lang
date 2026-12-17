@@ -1,0 +1,6 @@
+# GT New Horizons 2.9.0 | ru_RU | waila
+choice.showicon=Показывать/Скрывать иконки
+hud.msg.tcnodetotalsize=Общий размер
+option.general.showents=Показать объекты
+option.pr.showsignal=Показать силу сигнала провода
+option.thermalexpansion.rfenergybar=Использовать индикатор выполнения для RF

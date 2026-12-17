@@ -1,0 +1,11 @@
+# GT New Horizons 2.9.0 | ru_RU | kekztech
+kekztech.gui.lapotronic_super_capacitor.passive_loss=Пассивная потеря: §c%s§f EU/t
+kekztech.gui.lapotronic_super_capacitor.text.avg_eu_in=Ср. ввод EU: §a%s§f за последние 5с
+kekztech.gui.lapotronic_super_capacitor.text.avg_eu_out=Ср. вывод EU: §c%s§f за последние 5с
+kekztech.gui.lapotronic_super_capacitor.text.stored=EU хранится: §a%s§f EU
+kekztech.gui.lapotronic_super_capacitor.time_to.empty=Время до опустошения: §b%s
+kekztech.gui.lapotronic_super_capacitor.time_to.full=Время до заполнения: §b%s
+kekztech.gui.lapotronic_super_capacitor.time_to.sth=Время до чего-то: §bБесконечные годы
+kekztech.gui.lapotronic_super_capacitor.total_capacity=Общая ёмкость: §9%s§f EU
+kekztech.gui.lapotronic_super_capacitor.used_capacity=Использованная ёмкость: §9%s§f
+kekztech.gui.lapotronic_super_capacitor.wireless_eu=Всего в беспроводной EU сети: §d%s§f EU

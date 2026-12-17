@@ -1,0 +1,13 @@
+# GT New Horizons 2.9.0 | ru_RU | neenergistics
+gui.neenergistics.button.name.disabled=Отключён
+gui.neenergistics.button.name.enabled=Включён
+gui.neenergistics.button.name.whitelist=Белый список
+gui.neenergistics.button.title.combination=Объединить предметы
+gui.neenergistics.button.title.remove=Удалить
+gui.neenergistics.button.tooltip.combination=Текущий режим: %s
+gui.neenergistics.button.tooltip.remove=Удалить и отменить текущий рецепт
+neenergistics.gui.tooltip.crafting.nopreview.result=Запросить результат рецепта (без предварительного просмотра)
+neenergistics.gui.tooltip.crafting.preview.result=Запросить результат рецепта
+neenergistics.gui.tooltip.ingredient.count=Изменить количество
+neenergistics.gui.tooltip.ingredient.permutation=Изменить предмет
+tile.neenergistics.pattern_interface.name=Интерфейс шаблонов

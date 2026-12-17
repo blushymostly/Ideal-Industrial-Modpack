@@ -1,0 +1,13 @@
+# GT New Horizons 2.9.0 | ru_RU | craftingtweaks
+key.craftingtweaks.balance=Сбалансировать сетку
+key.craftingtweaks.clear=Очистить сетку
+key.craftingtweaks.compress=Упаковать предмет
+key.craftingtweaks.decompress=Распаковать предмет
+key.craftingtweaks.rotate=Повернуть сетку
+key.craftingtweaks.toggleButtons=Переключить кнопки
+tooltip.craftingtweaks.balance=Сбалансировать сетку
+tooltip.craftingtweaks.clear=Очистить сетку
+tooltip.craftingtweaks.forceClear=Усиленная очистка сетки
+tooltip.craftingtweaks.forceClearInfo=При необходимости сбрасывает предметы
+tooltip.craftingtweaks.rotate=Повернуть сетку
+tooltip.craftingtweaks.spread=Повернуть сетку

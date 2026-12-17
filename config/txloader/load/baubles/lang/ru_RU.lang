@@ -1,0 +1,4 @@
+# GT New Horizons 2.9.0 | ru_RU | baubles
+slot.universal=§aУниверсальный§7
+tooltip.doesNotFitInSlot=§cНедопустимый слот§r
+tooltip.fitsInSlot=§aДопустимый слот§r

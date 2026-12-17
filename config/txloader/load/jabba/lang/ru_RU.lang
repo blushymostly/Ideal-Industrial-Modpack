@@ -1,0 +1,8 @@
+# GT New Horizons 2.9.0 | ru_RU | jabba
+item.hammer.name=Молоток для бочек
+item.item.upgrade.structural.generic.name=Структурный
+item.upgrade.core.generic.name=Улучшение хранилища
+item.upgrade.side.generic.name=Наклейка / Фасад
+mcp.mobius.betterbarrel=Бочка
+text.jabba.bonk=Боньк!
+tile.blockbarrel.name=Улучшенная бочка

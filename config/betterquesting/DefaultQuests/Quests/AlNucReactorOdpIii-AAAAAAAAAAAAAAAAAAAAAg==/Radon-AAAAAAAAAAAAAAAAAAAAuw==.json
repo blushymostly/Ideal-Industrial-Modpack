@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use any tier chemical reactor to produce Radon from 3 plutonium-239 ingots.\n\n[note]Next on this path — Quantum Eye, Quantum Star, IGP way.[/note]",
+      "desc:8": "Feed 8 plutonium ingots, a tiny pile of uranium dust and 1,000 mB of air to a chemical reactor. After 10 minutes you get 100 mB of radon and 8 plutonium dust.\n\n[note]Next on this path — Quantum Eye, Quantum Star, IGP way.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

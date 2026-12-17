@@ -12,5 +12,19 @@
     "url": "https://github.com/GTNewHorizons/Irontanks/releases/download/1.4.7/irontanks-1.4.7.jar",
     "sha256": "64e8b58781a0ad8416e35f3f3ecf0939710841232ec62603de41d885e3492ab0",
     "reason": "Tiered tanks for GregTech fluid input and output hatches."
+  },
+  {
+    "path": "mods/sleepingbag-0.3.1.jar",
+    "side": "both",
+    "url": "https://github.com/GTNewHorizons/SleepingBags/releases/download/0.3.1/sleepingbag-0.3.1.jar",
+    "sha256": "ae6ac38c4e2bd5d28b64a19b58f6681e477f69492d32231aa0fc12496d2685ae",
+    "reason": "Portable bed for expeditions. Registers a block and item on both sides."
+  },
+  {
+    "path": "mods/txloader-1.9.1.jar",
+    "side": "client",
+    "url": "https://github.com/GTNewHorizons/TX-Loader/releases/download/1.9.1/txloader-1.9.1.jar",
+    "sha256": "f07a4cf1b4c100cd6a3147d727d7bb821be682c4bc6273b80f412f1913855701",
+    "reason": "Load IIS menu, soundtrack and Russian translations on the client."
   }
 ]

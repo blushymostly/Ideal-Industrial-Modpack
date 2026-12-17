@@ -1,0 +1,4 @@
+# GT New Horizons 2.9.0 | ru_RU | neiintegration
+neiintegration.config.integrations=Настройки интеграции модов
+neiintegration.config.integrations.tooltip=Включите или отключите все обработчики рецептов для определенных модов.
+neiintegration.tooltip.unlocalizedName=Разбл. название:

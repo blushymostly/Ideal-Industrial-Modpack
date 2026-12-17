@@ -19,6 +19,66 @@ class PackSourcesTest(unittest.TestCase):
     def setUpClass(cls):
         cls.sources = pack.tracked_sources()
 
+    def test_menu_reads_stable_release_and_bundled_version(self):
+        texts = json.loads(self.sources["config/CustomMainMenu/mainmenu.json"])["texts"]
+        self.assertEqual(texts["current-version"]["text"], "file:iis:version.txt")
+        self.assertEqual(texts["latest-version"]["text"],
+                         "web:https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/latest/download/version.txt")
+        workflow = (pack.ROOT / ".github/workflows/release-tags.yml").read_text(encoding="utf-8")
+        self.assertIn('"$PACK_VERSION" > release/version.txt', workflow)
+        self.assertIn('release/SHA256SUMS.txt release/version.txt', workflow)
+
+    def test_oxygen_mask_uses_quest_glass(self):
+        script = self.sources["scripts/Galacticraft.zs"].decode("utf-8")
+        self.assertIn("var ReinforcedGlass = <IC2:blockAlloyGlass>;", script)
+        mask = script.split("recipes.addShaped(<GalacticraftCore:item.oxygenMask>", 1)[1].split(";", 1)[0]
+        self.assertEqual(mask.count("ReinforcedGlass"), 8)
+        self.assertIn("<IC2:itemArmorHazmatHelmet>", mask)
+
+    def test_expedition_mod_and_music(self):
+        extra = json.loads((pack.ROOT / "release/extra-mods.json").read_bytes())
+        sleeping_bags = [entry for entry in extra if entry["path"].startswith("mods/sleepingbag-")]
+        self.assertEqual(len(sleeping_bags), 1)
+        self.assertEqual(sleeping_bags[0]["side"], "both")
+        tx = [entry["side"] for entry in extra if entry["path"].startswith("mods/txloader-")]
+        self.assertEqual(tx, ["client"])
+        lock = json.loads((pack.ROOT / "release/runtime.lock.json").read_bytes())
+        self.assertFalse(any("resourceloader-" in e["path"].lower() for e in lock["files"]))
+        self.assertFalse(any(path.startswith("resources/") for path in self.sources))
+        self.assertIn("config/txloader/load/iis/version.txt", self.sources)
+        self.assertIn("config/txloader/load/iis/button154.png", self.sources)
+        self.assertIn("config/txloader/load/minecraft/sounds/random/click.ogg", self.sources)
+        events = json.loads(self.sources["config/txloader/load/minecraft/sounds.json"])
+        for event, replace, names in [
+            ("music.menu", True, ["two_stars", "through_the_stars", "people", "to_the_edge_and_beyond", "quasar", "song", "absolute_zero"]),
+            ("music.game", False, ["flora"]),
+        ]:
+            entry = events[event]
+            self.assertEqual(entry["category"], "music")
+            self.assertIs(entry["replace"], replace)
+            self.assertEqual([s["name"] for s in entry["sounds"]], ["music/iis/" + name for name in names])
+            for sound in entry["sounds"]:
+                self.assertIs(sound["stream"], True)
+                data = self.sources["config/txloader/load/minecraft/sounds/" + sound["name"] + ".ogg"]
+                self.assertEqual(data[:4], b"OggS")
+                self.assertIn(b"vorbis", data[:64])
+        self.assertIn(b"Sol IX", self.sources["config/txloader/load/iis/music-credits.txt"])
+
+    def test_txloader_russian_translations(self):
+        names = [name for name in self.sources
+                 if name.startswith("config/txloader/load/") and name.endswith("/lang/ru_RU.lang")]
+        self.assertIn("config/txloader/load/galacticraftcore/lang/ru_RU.lang", names)
+        self.assertIn("config/txloader/load/forestry/lang/ru_RU.lang", names)
+        seen = set()
+        for name in names:
+            for line in self.sources[name].decode("utf-8").splitlines():
+                if not line or line.startswith("#"):
+                    continue
+                key, value = line.split("=", 1)
+                self.assertNotIn(key, seen)
+                self.assertTrue(value.strip())
+                seen.add(key)
+
     def test_release_settings(self):
         for path, values in {
             "forestry/common.cfg": ["B:copper=false", "B:tin=false", "B:apatite=false"],
@@ -122,6 +182,44 @@ class PackSourcesTest(unittest.TestCase):
         self.assertEqual(sum("<1980>" in args for args in diodes), 4)
         for args in diodes:
             self.assertIn("<gregtech:gt.integrated_circuit:4> * 0", args)
+
+    def test_rocket_progression(self):
+        quests = {}
+        for path, data in self.sources.items():
+            if path.startswith("config/betterquesting/DefaultQuests/Quests/") and path.endswith(".json"):
+                row = json.loads(data)
+                quests[row["questIDLow:4"]] = row
+        for i, mod, meta, tier in [(634, "GalacticraftCore", 1, 2), (1956, "GalacticraftMars", 0, 3)]:
+            row = quests[i]
+            self.assertEqual(row["properties:10"]["betterquesting:10"]["taskLogic:8"], "OR")
+            item, learned = (row["tasks:9"][k] for k in ("0:10", "1:10"))
+            self.assertEqual(item["consume:1"], 0)
+            self.assertEqual(item["autoConsume:1"], 0)
+            stack = item["requiredItems:9"]["0:10"]
+            self.assertEqual((stack["id:8"], stack["Damage:2"]), (mod + ":item.schematic", meta))
+            self.assertEqual(learned["taskID:8"], "bq_standard:scoreboard")
+            self.assertEqual(learned["scoreName:8"], f"iisRocketT{tier}")
+            self.assertEqual(learned["target:3"], 1)
+        for i, expected in [(1956, {633}), (9, {10, 11, 12, 1956})]:
+            self.assertEqual({q["questIDLow:4"] for q in quests[i]["preRequisites:9"].values()}, expected)
+        gc = self.sources["scripts/Galacticraft.zs"].decode()
+        self.assertEqual(gc.count("gt.metaitem.01:32661>"), 2)
+        self.assertEqual(gc.count("gt.metaitem.01:32664>"), 1)
+        self.assertNotRegex(gc, r"gt\.metaitem\.01:32(616|619|359|354|352)>")
+
+    def test_rc1_wells_and_ore_generator(self):
+        config = self.sources["config/GregTech/UndergroundFluids.cfg"].decode().replace("\r\n", "\n")
+        self.assertNotIn("-1", config.split("I:DimBlackList <", 1)[1].split(">", 1)[0])
+        for dimension, required in [
+            ("-1", {"oxygen", "lava", "liquid_hydricsulfur", "mercury", "molten.redstone", "molten.gold"}),
+            ("Moon", {"hydrogen", "helium-3", "saltwater"}),
+        ]:
+            wells = config.split("S:Dimension=" + dimension + "\n", 1)[1].split("\n    }", 1)[0]
+            self.assertTrue(required <= set(re.findall(r"S:Registry=(\S+)", wells)))
+            self.assertTrue(all(int(m) > 0 for m in re.findall(r"I:MaxAmount=(\d+)", wells)))
+        self.assertFalse(any(path.startswith("config/CustomOreGen/") for path in self.sources))
+        lock = json.loads((pack.ROOT / "release/runtime.lock.json").read_bytes())
+        self.assertFalse(any("customoregen" in row["path"].lower() for row in lock["files"]))
 
     def test_electronics_progression(self):
         quests = {}

@@ -1,0 +1,5 @@
+# GT New Horizons 2.9.0 | ru_RU | floodlights
+gui.floodlights:tooltipConfigured=Настроенная
+tile.floodlights:smallElectricFloodlightMetaBlock.name=Флуоресцентная лампа
+tile.floodlights:tilePhantomLight.name=Фантомная лампа
+tile.floodlights:tileUVLight.name=Ультрафиолетовая лампа
