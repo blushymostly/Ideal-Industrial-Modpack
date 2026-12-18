@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261218.1/runtime-20261218.1.zip",
-  "sha256": "756c34b5930de1580f32851b61f488d2140c11c49a18de847baf6c637f558457",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261218.2/runtime-20261218.2.zip",
+  "sha256": "1114a132c31b161dea57c2c92777f8f3d47602b558fa09310d3bf704fe7816e2",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -538,10 +538,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.30.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.31.jar",
       "side": "both",
-      "size": 68396594,
-      "sha256": "da42bf6f8df7322a1a37754354ec5d7573916f286abfa3567cc132720a74d65f"
+      "size": 68396361,
+      "sha256": "e61162cfc2b54a9adaa6a1be9ba5efaecc5f4d8686dfef0c3619df0ff5ab941d"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",

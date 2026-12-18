@@ -99,6 +99,8 @@ class PackSourcesTest(unittest.TestCase):
             "GregTech/GregTech.cfg": ["B:craftingUnification=true", "B:inventoryUnification=true"],
             "GregTech/WorldGeneration.cfg": ["B:disableVanillaOres=true"],
             "hodgepodge.cfg": ["B:fixInstantMineGhostBlocks=true", "B:disableExtremeHillsEmeraldOre=true"],
+            "FloodLights.cfg": ["B:IGWNotifierEnabled=false"],
+            "etfuturum/blocksitems.cfg": ["B:enableMutton=true"],
             "etfuturum/world.cfg": ["I:copperClusterSize=0", "B:enableExtraMesaGold=false"],
             "NEI/hiddenitems.cfg": ["Forestry:ingotCopper", "Forestry:ingotTin", "Forestry:resources 0-2",
                                     "Forestry:woodPulp", "GalacticraftCore:item.meteoricIronIngot 0"],
