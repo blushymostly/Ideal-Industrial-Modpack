@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Smelt Silicon Solar Grade dust in the Electric Blast Furnace at 2,273 K and 120 EU/t for 20 seconds. Bend the ingot into a plate, then use it with the Inscriber Silicon Press in the Forming Press.\n\n[note]Next on this path — Logic Processor, Engineering Processor, Calculation Processor.[/note]",
+      "desc:8": "Smelt 3 Silicon Dioxide Dust and 2 Carbon Dust in the Electric Blast Furnace at 1,200 K. Bend the Silicon Ingot into a Silicon Plate using circuit 1. Put the plate and the reusable Inscriber Silicon Press in the Forming Press for 10 seconds at 16 EU/t.\n\n[note]Next on this path — Logic Processor, Engineering Processor, Calculation Processor.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

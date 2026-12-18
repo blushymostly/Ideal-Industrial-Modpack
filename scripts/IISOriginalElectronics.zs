@@ -10,10 +10,16 @@ import mods.gregtech.ChemicalBath;
 import mods.gregtech.ChemicalReactor;
 import mods.gregtech.CircuitAssembler;
 import mods.gregtech.CuttingSaw;
+import mods.gregtech.FormingPress;
 import mods.gregtech.RecipeRemover;
 
+// GT5-II uses ordinary silicon. Only the plate is consumed.
+var siliconPress = <appliedenergistics2:item.ItemMultiMaterial:19>;
+RecipeRemover.remove("gt.recipe.press", [<gregtech:gt.metaitem.01:17856>, siliconPress], [] as IIngredient[]);
+FormingPress.addRecipe(<appliedenergistics2:item.ItemMultiMaterial:20>,
+    <gregtech:gt.metaitem.01:17020>, siliconPress * 0, 200, 16);
+
 // SiliconSolarGrade (856) has automatic EBF recipes disabled in GT iis.31.
-// The bender turns this ingot into the plate for AE2's printed silicon.
 RecipeRemover.remove("gt.recipe.vacuumfreezer", [<gregtech:gt.metaitem.01:12856>], [] as IIngredient[]);
 BlastFurnace.addRecipe([<gregtech:gt.metaitem.01:11856>],
     [<gregtech:gt.metaitem.01:2856>], 400, 120, 2273);

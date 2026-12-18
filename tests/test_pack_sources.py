@@ -150,7 +150,16 @@ class PackSourcesTest(unittest.TestCase):
                 inputs = line.split("[", 1)[1].split("]", 1)[0].split(",")
                 self.assertLessEqual(len(inputs), 6, line)
 
-    def test_solar_grade_silicon_for_ae2(self):
+    def test_ae2_printed_silicon_uses_ordinary_plate(self):
+        source = self.sources["scripts/IISOriginalElectronics.zs"].decode()
+        source = "".join(re.sub(r"//[^\n]*", "", source).split())
+        self.assertIn("varsiliconPress=<appliedenergistics2:item.ItemMultiMaterial:19>;", source)
+        self.assertIn('RecipeRemover.remove("gt.recipe.press",'
+                      '[<gregtech:gt.metaitem.01:17856>,siliconPress],[]asIIngredient[]);', source)
+        self.assertIn("FormingPress.addRecipe(<appliedenergistics2:item.ItemMultiMaterial:20>,"
+                      "<gregtech:gt.metaitem.01:17020>,siliconPress*0,200,16);", source)
+
+    def test_solar_grade_silicon_smelting(self):
         electronics = self.sources["scripts/IISOriginalElectronics.zs"].decode()
         self.assertIn('RecipeRemover.remove("gt.recipe.vacuumfreezer", '
                       '[<gregtech:gt.metaitem.01:12856>], [] as IIngredient[]);', electronics)
