@@ -150,6 +150,19 @@ class PackSourcesTest(unittest.TestCase):
                 inputs = line.split("[", 1)[1].split("]", 1)[0].split(",")
                 self.assertLessEqual(len(inputs), 6, line)
 
+    def test_solar_grade_silicon_for_ae2(self):
+        electronics = self.sources["scripts/IISOriginalElectronics.zs"].decode()
+        self.assertIn('RecipeRemover.remove("gt.recipe.vacuumfreezer", '
+                      '[<gregtech:gt.metaitem.01:12856>], [] as IIngredient[]);', electronics)
+        recipes = []
+        for path, data in self.sources.items():
+            if path.startswith("scripts/") and path.endswith(".zs"):
+                source = re.sub(r"//[^\n]*", "", data.decode("utf-8"))
+                recipes.extend(re.findall(r"BlastFurnace\.addRecipe\(([^;]*11856>[^;]*)\);", source))
+        self.assertEqual(["".join(recipe.split()) for recipe in recipes], [
+            "[<gregtech:gt.metaitem.01:11856>],[<gregtech:gt.metaitem.01:2856>],400,120,2273"
+        ])
+
     def test_silicon_boule_cutting(self):
         source = self.sources["scripts/IISOriginalElectronics.zs"].decode()
         # Both registered matches must be removed before adding one IIS cut.

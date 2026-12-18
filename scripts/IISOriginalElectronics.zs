@@ -5,11 +5,18 @@ import minetweaker.item.IItemStack;
 import minetweaker.liquid.ILiquidStack;
 import mods.gregtech.AlloySmelter;
 import mods.gregtech.Assembler;
+import mods.gregtech.BlastFurnace;
 import mods.gregtech.ChemicalBath;
 import mods.gregtech.ChemicalReactor;
 import mods.gregtech.CircuitAssembler;
 import mods.gregtech.CuttingSaw;
 import mods.gregtech.RecipeRemover;
+
+// SiliconSolarGrade (856) has automatic EBF recipes disabled in GT iis.31.
+// The bender turns this ingot into the plate for AE2's printed silicon.
+RecipeRemover.remove("gt.recipe.vacuumfreezer", [<gregtech:gt.metaitem.01:12856>], [] as IIngredient[]);
+BlastFurnace.addRecipe([<gregtech:gt.metaitem.01:11856>],
+    [<gregtech:gt.metaitem.01:2856>], 400, 120, 2273);
 
 // GT5U and IIS Original Recipes both register these boule/coolant pairs.
 // RecipeRemover ignores fluid amounts and removes one match at a time.
