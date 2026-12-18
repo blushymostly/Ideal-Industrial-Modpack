@@ -28,6 +28,20 @@ class PackSourcesTest(unittest.TestCase):
         self.assertIn('"$PACK_VERSION" > release/version.txt', workflow)
         self.assertIn('release/SHA256SUMS.txt release/version.txt', workflow)
 
+    def test_smooth_stone_tag_is_limited_to_actual_smelting_inputs(self):
+        script = self.sources["scripts/UB.zs"].decode("utf-8")
+        self.assertIn("var meta = [0, 1, 2, 3, 4, 5, 6, 7] as int[];", script)
+        rocks = script.split("var ubSmoothInputs = [", 1)[1].split("] as IItemStack[]", 1)[0]
+        self.assertCountEqual(re.findall(r"<UndergroundBiomes:(\w+)>", rocks),
+                              ["igneousStone", "metamorphicStone", "sedimentaryStone"])
+        tag = "<ore:iisSmoothStoneInput>"
+        self.assertEqual(script.count(tag + ".add("), 2)
+        self.assertIn(tag + ".add(ubStone.definition.makeStack(i));", script)
+        self.assertIn("for stone in " + tag + ".items", script)
+        # Et Futurum registers the vanilla smelt. Include it in the NEI group only.
+        smelt = "furnace.addRecipe(<etfuturum:smooth_stone>, stone);"
+        self.assertLess(script.index(smelt), script.index(tag + ".add(<minecraft:stone>);"))
+
     def test_oxygen_mask_uses_quest_glass(self):
         script = self.sources["scripts/Galacticraft.zs"].decode("utf-8")
         self.assertIn("var ReinforcedGlass = <IC2:blockAlloyGlass>;", script)

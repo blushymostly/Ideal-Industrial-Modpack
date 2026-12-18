@@ -43,9 +43,14 @@ var ubSmoothInputs = [
 ] as IItemStack[];
 for i in meta {
     for ubStone in ubSmoothInputs {
-        furnace.addRecipe(<etfuturum:smooth_stone>, ubStone.definition.makeStack(i));
+        <ore:iisSmoothStoneInput>.add(ubStone.definition.makeStack(i));
     }
 }
+// FurnaceRecipes requires exact stacks. Keep Et Futurum's existing vanilla recipe.
+for stone in <ore:iisSmoothStoneInput>.items {
+    furnace.addRecipe(<etfuturum:smooth_stone>, stone);
+}
+<ore:iisSmoothStoneInput>.add(<minecraft:stone>);
 
 
 /********* adding pulverizing for sedimentary stone from Underground Biomes, 02.08.2018 *********/
