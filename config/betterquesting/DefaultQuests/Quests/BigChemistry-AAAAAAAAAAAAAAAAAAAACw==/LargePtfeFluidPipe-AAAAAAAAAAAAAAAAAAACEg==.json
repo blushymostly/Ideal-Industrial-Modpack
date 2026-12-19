@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An important part of Large Chemical Reactor. Also may be used standalone.\n\n[note]Next on this path — Large Chemical Reactor.[/note]",
+      "desc:8": "Reserve a large PTFE pipe for the large chemical reactor structure before laying any external piping. Check the pipe size against the structure preview.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

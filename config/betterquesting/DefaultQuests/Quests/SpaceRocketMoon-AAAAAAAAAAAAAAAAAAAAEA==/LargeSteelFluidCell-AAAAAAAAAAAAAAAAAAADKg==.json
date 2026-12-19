@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use the MV+ tier assembler to craft it from double steel plate and two steel rings.\n\n[note]Next on this path — Fuel Loader.[/note]",
+      "desc:8": "Use an MV or better assembler with a double steel plate and two steel rings. Set aside the finished cell for the fuel loader before using spare cells for transport.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This card is almost useless by itself but is necessary as a part of some other items.\n\n[note]Next on this path — ME Ore Dictionary Export Bus, Ore Dictionary Filter Card.[/note]",
+      "desc:8": "Install the card in a compatible bus and choose which differences in item damage the filter should tolerate. Test it with one worn tool and one fresh tool.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

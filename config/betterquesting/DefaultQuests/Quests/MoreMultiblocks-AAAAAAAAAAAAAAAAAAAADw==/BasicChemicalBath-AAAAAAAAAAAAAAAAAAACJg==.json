@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Like chemical reactor, but with other features.\n\n[note]Next on this path — Fiber-Reinforced Epoxy Resin, Soul Vial, Dark Concrete.[/note]",
+      "desc:8": "The bath takes a solid item and a fluid. Try the reinforced epoxy recipe with fiber in the item slot and molten resin in the tank. Empty the tank before changing recipes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

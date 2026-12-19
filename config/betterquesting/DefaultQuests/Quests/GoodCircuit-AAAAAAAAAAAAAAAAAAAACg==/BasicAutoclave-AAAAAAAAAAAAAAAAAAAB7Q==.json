@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The machine which can help you to obtain quartzite out of quartzite dust.\n\n[note]Next on this path — Pulsating Crystal, Vibrant Crystal.[/note]",
+      "desc:8": "Try growing quartzite crystals from dust. Compare the fluid options in NEI and check the yield before committing valuable dust to a full batch.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

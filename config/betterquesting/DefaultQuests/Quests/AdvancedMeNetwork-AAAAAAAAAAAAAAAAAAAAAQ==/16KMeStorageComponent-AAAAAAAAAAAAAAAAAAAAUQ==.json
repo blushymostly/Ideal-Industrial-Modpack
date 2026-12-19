@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can be crafted from 4k ME storage components.\n\n[note]Next on this path — 64k ME Storage Component, ME security terminal.[/note]",
+      "desc:8": "Use 4k components to make the 16k tier. Reserve one for the ME security terminal before putting the rest into storage housings.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

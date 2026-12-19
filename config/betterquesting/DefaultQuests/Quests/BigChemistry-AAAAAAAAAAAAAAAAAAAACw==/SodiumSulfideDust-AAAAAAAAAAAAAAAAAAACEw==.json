@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Sodium + Sulfur (by chemical reactor)\n\n[note]Next on this path — Polyphenylene Sulfide Plate.[/note]",
+      "desc:8": "Combine sodium and sulfur in the chemical reactor. Keep the sulfide for the dichlorobenzene reaction on the polyphenylene sulfide line.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

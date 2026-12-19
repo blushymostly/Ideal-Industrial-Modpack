@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier chemical reactor.\n\n[note]Next on this path — Indium Dust, Tungstic Acid Dust, Any EV tier checmical reactor.[/note]",
+      "desc:8": "Check the EV recipes for indium and tungstic acid. Keep the intermediate solutions separate and drain the input tank before switching processing chains.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

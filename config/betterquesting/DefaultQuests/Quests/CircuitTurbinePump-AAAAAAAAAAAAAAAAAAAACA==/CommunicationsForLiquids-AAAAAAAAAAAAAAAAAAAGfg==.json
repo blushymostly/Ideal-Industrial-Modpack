@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "To complete this quest you have to craft to hatches: one for input and one for output. Them are required to work of primitive pump. Them tier should be LV or ULV.",
+      "desc:8": "Fit the primitive pump with one input hatch and one output hatch. Choose ULV or LV for each. Check the direction of both hatches before routing pipes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

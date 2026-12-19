@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use HV+ Autoclave to make crystal from energium dust\n\n[note]Next on this path — NanoSuit Helmet, NanoSuit Leggings, NanoSuit Boots.[/note]",
+      "desc:8": "Use nine piles of energium dust and 288 mB of molten energetic alloy in an HV autoclave. The cycle takes 30 seconds at 240 EU/t. Reserve crystals for the NanoSuit before making upgraded batteries.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

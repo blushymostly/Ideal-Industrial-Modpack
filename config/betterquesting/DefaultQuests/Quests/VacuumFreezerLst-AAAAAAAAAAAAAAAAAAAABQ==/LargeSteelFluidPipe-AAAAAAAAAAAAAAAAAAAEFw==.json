@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created on MV (or better) extruder.\n\n[note]Next on this path — Large Steam Turbine, Concrete Backfiller.[/note]",
+      "desc:8": "Use an MV or better extruder with the large pipe shape. Reserve the pipes required for the steam turbine or concrete backfiller before building the supply line.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

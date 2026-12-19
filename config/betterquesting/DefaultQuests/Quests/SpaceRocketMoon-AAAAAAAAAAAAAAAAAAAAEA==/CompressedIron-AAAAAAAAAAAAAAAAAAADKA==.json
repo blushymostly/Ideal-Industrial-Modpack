@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put two iron plates to implosion compressor to get the 1 compressed iron.\n\n[note]Next on this path — Rocket Launch Pad.[/note]",
+      "desc:8": "Load two iron plates per recipe into the implosion compressor. Check the explosive count for the variant you use. Keep the compressed output with your Galacticraft parts.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

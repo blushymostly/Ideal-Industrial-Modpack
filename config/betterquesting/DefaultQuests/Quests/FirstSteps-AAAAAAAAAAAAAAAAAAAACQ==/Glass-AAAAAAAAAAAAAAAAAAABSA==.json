@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Create a glass block from sand by putting it into a furnace.\n\n[note]Next on this path — Fused Quartz, Glass Pane, Borosilicate Glass Bar.[/note]",
+      "desc:8": "Smelt sand in a furnace. Keep a few blocks whole for grinding into glass dust and turn the rest into panes as needed.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "§dImportant info: §fStarting from this quests set you may meet quests, that require to make (craft) liquids. To make that quests complete, you have to pour required liquid to certus quartz tank, then pick up it by GT wrench or by wrench from buildcraft by clicking right mouse button on certus quartz tank with wrench in your hand.",
+      "desc:8": "Use the quartz tank to buffer a batch before filling cells. A single pentlandite reaction yields enough nickel sulfate solution for two GregTech cells. Take one for the quest and leave the other on the line.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -34,7 +34,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Fluid Quests by Certus Quartz",
+      "name:8": "From Tank to Cell",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better than previous models. It may craft up to IV circuits.\n\n[note]Next on this path — Duct Tape.[/note]",
+      "desc:8": "The HV circuit assembler opens recipes up to EV circuits. Check the cleanroom requirement and solder fluid in NEI before moving your existing circuit patterns to this machine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

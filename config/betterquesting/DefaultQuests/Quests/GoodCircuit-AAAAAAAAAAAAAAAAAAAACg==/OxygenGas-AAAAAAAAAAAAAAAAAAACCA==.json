@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "There so much ways to get it via electrolyzer, so use NEI to find your favorite. The simplest is to get it from water. Note, that to mark this quest as completed, you have to put a bit of oxygen to one of: Universal cell or Certus quartz tank. Only these two items may help you to detect your fluids or gases for this and other liquid quests.",
+      "desc:8": "Set the electrolyzer to circuit 1. Supply one empty cell and 1,000 mB of water for a full oxygen cell. Leave room in the tank for 2,000 mB of hydrogen.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -80,15 +80,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "oxygen"
+          "Count:3": 1,
+          "Damage:2": 30013,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

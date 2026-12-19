@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Faster than LV, and can work with all bending recipes.\n\n[note]Next on this path — Dense Steel Plate.[/note]",
+      "desc:8": "Use the MV bender for dense steel plates. Check the programmed circuit against the dense plate recipe before loading steel, since the same machine also makes ordinary plates and foil.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

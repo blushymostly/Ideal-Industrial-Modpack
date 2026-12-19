@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use any tier assembler to make the raw carbon mesh from raw carbon fiber.\n\n[note]Next on this path — Carbon Plate, Duct Tape Ultimate.[/note]",
+      "desc:8": "Feed raw carbon fiber into an assembler of any tier. Set aside fiber for reinforced epoxy before sending the mesh to the compressor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

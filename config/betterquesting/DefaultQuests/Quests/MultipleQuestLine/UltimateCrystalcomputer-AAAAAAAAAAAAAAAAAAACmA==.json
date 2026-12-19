@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "ZPM tier circuit\n\n[note]Next on this path — Crystalprocessor Mainframe.[/note]",
+      "desc:8": "Load three crystal assemblies and two multilayer boards. Feed four each of SMD diodes, NOR and RAM chips with six fine niobium-titanium wires. Reserve four ZPM computers before starting the UV mainframe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

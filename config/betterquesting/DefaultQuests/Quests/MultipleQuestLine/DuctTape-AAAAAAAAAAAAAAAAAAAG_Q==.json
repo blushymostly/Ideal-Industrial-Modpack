@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Obtain Duct Tape, one of the supplies for a Semi-Automatic Maintenance Hatch.\n\n[note]Next on this path — Auto Maintenance Hatch.[/note]",
+      "desc:8": "Keep a supply of tape beside the semi-automatic maintenance hatch. Check its stock when restarting a multiblock after a long production run.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

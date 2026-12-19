@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A multiblock that allow you to smelt more than 1 item per operation. Depends on coils.",
+      "desc:8": "Fill the coil layers with the same coil type. The coils determine how many items the smelter handles together. Test a full batch before sizing the output buses.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use compressor to get raw compressed fireclay bricks from fireclay dust.\n\n[note]Next on this path — Firebrick.[/note]",
+      "desc:8": "Compress fireclay dust into raw bricks. These still need firing, so send the compressor output to a furnace before trying to assemble blocks.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

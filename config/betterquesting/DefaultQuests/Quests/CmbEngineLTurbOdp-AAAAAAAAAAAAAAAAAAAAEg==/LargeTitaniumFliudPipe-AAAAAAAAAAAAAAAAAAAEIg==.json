@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be used as part of some machines or standalone.\n\n[note]Next on this path — Large HP Steam Turbine.[/note]",
+      "desc:8": "Set aside the large titanium pipes required for the high-pressure steam turbine. Check the pipe size in the turbine recipe before connecting the steam supply.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

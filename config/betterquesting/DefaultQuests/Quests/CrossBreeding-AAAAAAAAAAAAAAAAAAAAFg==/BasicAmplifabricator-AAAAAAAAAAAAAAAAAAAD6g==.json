@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May produce uu amplifier from scrap or scrap boxes\n\n[note]Next on this path — UUA Generation.[/note]",
+      "desc:8": "Feed scrap or scrap boxes to the amplifabricator. Collect the amplifier in a separate tank before connecting the mass fabricator so you can measure how quickly it is consumed.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

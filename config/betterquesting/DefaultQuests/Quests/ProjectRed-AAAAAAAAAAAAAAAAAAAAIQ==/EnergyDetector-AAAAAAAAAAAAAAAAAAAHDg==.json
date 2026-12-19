@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "No Description\n\n[note]Next on this path — IC Gate Automation.[/note]",
+      "desc:8": "Connect the detector to the logic input you want to control. Compare its redstone signal with the power line idle and under load before connecting the rest of the circuit.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

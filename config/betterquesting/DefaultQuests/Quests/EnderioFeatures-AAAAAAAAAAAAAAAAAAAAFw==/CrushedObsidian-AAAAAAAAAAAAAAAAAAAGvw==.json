@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use macerator to make a Crushed Obsidian from common.\n\n[note]Next on this path — Obsidian Dust.[/note]",
+      "desc:8": "Run obsidian through the macerator once. Set aside the crushed material before grinding the rest into dust.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

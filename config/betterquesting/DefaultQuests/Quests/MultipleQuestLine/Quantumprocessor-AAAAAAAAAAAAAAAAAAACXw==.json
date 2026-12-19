@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "EV tier Circuit\n\n[note]Next on this path — Quantumprocessor Assembly.[/note]",
+      "desc:8": "This route makes an EV circuit in a single assembly step. Fit a QBit processing unit and a nano CPU to a fiber-reinforced board. Add two each of SMD capacitors, SMD transistors and fine platinum wires with 72 mB of soldering alloy.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "LuV tier circuit.\n\n[note]Next on this path — Wetwareprocessor Assembly.[/note]",
+      "desc:8": "Combine the neuroprocessor, crystal processing unit and nano CPU in a cleanroom. Add two each of SMD capacitors, SMD transistors and fine YBCO wires. The LuV circuit recipe draws 38,400 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

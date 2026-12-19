@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created by Assembly Line that has ZPM energy hatch.\n\n[note]Next on this path — Ultimate Battery.[/note]",
+      "desc:8": "Check the UV assembly line recipe and the ZPM energy supply before loading the input buses. Check the cost of the central component first. Reserve the full set before starting the final assembly.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of high tech machines.\n\n[note]Next on this path — Scanner, Advanced Miner, Portable Scanner.[/note]",
+      "desc:8": "Open the MV sensor recipe in NEI. Check the sensor icon against the emitter when loading the recipe. Reserve the sensing components separately for scanning equipment.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

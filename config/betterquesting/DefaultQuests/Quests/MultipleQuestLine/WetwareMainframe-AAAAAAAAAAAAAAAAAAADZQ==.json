@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The Max tier circuit\n\n[note]Next on this path — Ultimate Battery, High-Amperage Transformer UV ↔ MAX.[/note]",
+      "desc:8": "The MAX circuit moves to the assembly line. Start with four tritanium frames and eight wetware supercomputers. For the soldering alloy recipe, reserve 2,880 mB of solder and 10,000 mB of IC2 coolant. Check the 300,000 EU/t supply before starting.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

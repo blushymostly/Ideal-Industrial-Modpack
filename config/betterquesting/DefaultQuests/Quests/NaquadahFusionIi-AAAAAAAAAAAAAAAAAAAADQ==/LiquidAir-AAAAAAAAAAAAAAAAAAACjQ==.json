@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put the cell with compressed air to the vacuum freezer to get the cell with liquid air\n\n[note]Next on this path — Argon Gas.[/note]",
+      "desc:8": "Cool a compressed air cell in the vacuum freezer. One cell completes this step, but the centrifuge needs 53 for the argon recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -77,20 +77,6 @@
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
-      "index:3": 0,
-      "requiredFluids:9": {
-        "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "liquidair"
-        }
-      },
-      "taskID:8": "bq_standard:fluid"
-    },
-    "1:10": {
       "autoConsume:1": 1,
       "consume:1": 0,
       "groupDetect:1": 0,

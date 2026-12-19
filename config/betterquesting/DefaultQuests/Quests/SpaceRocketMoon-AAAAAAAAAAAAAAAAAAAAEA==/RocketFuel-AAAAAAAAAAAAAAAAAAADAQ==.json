@@ -17,13 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Mix 1,1-dimethylhydrazine with dinitrogen tetroxide. Supply one in a cell and 1,000 mB of the other in the tank. The mixer returns the cell and 2,000 mB of Rocket Fuel in 3 seconds at 16 EU/t.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
+      "desc:8": "Mix 1,1-dimethylhydrazine with dinitrogen tetroxide. Supply one in a cell and 1,000 mB of the other in the tank. The mixer returns the cell and 2,000 mB of Rocket Fuel in 3 seconds at 16 EU/t.\n\n[note]Fill one IC2 Universal Fluid Cell with 1,000 mB and keep it in your inventory. You keep the contents.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 1001,
+        "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "GalacticraftCore:item.oilCanisterPartial"
+        "id:8": "IC2:itemFluidCell",
+        "tag:10": {
+          "Fluid:10": {
+            "Amount:3": 1000,
+            "FluidName:8": "rocket_fuel"
+          }
+        }
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -76,15 +82,25 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 0,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "rocket_fuel"
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemFluidCell",
+          "tag:10": {
+            "Fluid:10": {
+              "Amount:3": 1000,
+              "FluidName:8": "rocket_fuel"
+            }
+          }
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It can boil water. But it dosn't mean that you have to do this. You may create LV - IV machine to complete this quest.",
+      "desc:8": "For growth medium, start with the LV recipe on circuit 1. The heater sterilizes 500 mB per cycle at 24 EU/t. Run it twice to fill one cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A small item, that can be used to store, copy, and paste settings. Shift + Right Click on a configurable object to save the settings onto the memory card (a click on air will clear settings), then right click on any other block of the same type to paste the settings. They are also used to link the input P2P Tunnel to the correct output P2P Tunnels.",
+      "desc:8": "Save the settings of a configured device, then apply them to a compatible one. When linking P2P tunnels, save the input first and apply it to each output.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

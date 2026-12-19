@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The part of a rocket.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
+      "desc:8": "Place the nose cone at the top of the rocket schematic in the NASA workbench. Count the remaining heavy-duty plates before assembling the body.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

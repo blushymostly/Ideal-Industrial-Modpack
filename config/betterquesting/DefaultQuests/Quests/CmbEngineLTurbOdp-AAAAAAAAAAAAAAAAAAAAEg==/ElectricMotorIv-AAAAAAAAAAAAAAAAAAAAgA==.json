@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of some IV tier machines.\n\n[note]Next on this path — Electric Piston (IV), Assembler Machine Casing, Conveyor Module (IV).[/note]",
+      "desc:8": "Open the IV electric motor recipe in NEI. Prepare motors in batches. Set some aside for pumps, pistons and conveyors before crafting complete machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

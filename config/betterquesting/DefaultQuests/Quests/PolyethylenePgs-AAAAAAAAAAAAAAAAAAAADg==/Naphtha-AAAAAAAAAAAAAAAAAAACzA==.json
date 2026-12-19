@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may get it by chemical reactor from hydrogen and sulfuric naphtha.\n\n[note]Next on this path — Propene recipe - 1, Ethylene - Naphtha Recipe.[/note]",
+      "desc:8": "Use circuit 4 with two hydrogen cells and 12,000 mB of sulfuric naphtha. The reactor returns 12,000 mB of clean naphtha and a hydrogen sulfide cell. Send the naphtha to steam cracking.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -80,15 +80,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "liquid_naphtha"
+          "Count:3": 1,
+          "Damage:2": 30739,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

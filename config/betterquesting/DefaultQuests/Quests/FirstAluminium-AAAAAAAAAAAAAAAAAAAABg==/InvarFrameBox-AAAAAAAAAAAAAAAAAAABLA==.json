@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Main Frame material for an electric blast furnace.\n\n[note]Next on this path — Heat proof machine casing.[/note]",
+      "desc:8": "Make frames from invar rods. Count the frames needed for heatproof casings before cutting your remaining rods into smaller parts.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

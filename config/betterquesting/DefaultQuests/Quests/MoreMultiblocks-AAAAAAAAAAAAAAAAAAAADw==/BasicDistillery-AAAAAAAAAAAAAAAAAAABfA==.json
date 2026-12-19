@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Ohhh! It's a nice machine. It is hard to craft but you ought to have it.\n\n[note]Next on this path — Fertilizer, Methanol, Ammonia.[/note]",
+      "desc:8": "Start with one fluid and select the desired fraction using the recipe in NEI. Drain the output before changing the circuit. A little of the last fraction can block the next batch.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

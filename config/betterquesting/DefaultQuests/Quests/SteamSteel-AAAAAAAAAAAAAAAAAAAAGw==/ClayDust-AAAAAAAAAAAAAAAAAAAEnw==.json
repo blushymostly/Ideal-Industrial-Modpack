@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use mortar (or macerator, if you have it) to craft a clay dust from clay block.\n\n[note]Next on this path — Fireclay Dust.[/note]",
+      "desc:8": "Grind a clay block with a mortar or macerator. Leave some clay balls for firing into bricks, since the fireclay recipe also needs brick dust.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

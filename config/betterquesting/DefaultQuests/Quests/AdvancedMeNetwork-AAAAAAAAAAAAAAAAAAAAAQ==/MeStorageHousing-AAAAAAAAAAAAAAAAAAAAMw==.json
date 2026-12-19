@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is a box with an interface to connect it to a ME chest or to a ME Drive.\n\n[note]Next on this path — 1k ME Storage Cell, 2*3 Spatial Storage Cell.[/note]",
+      "desc:8": "Combine the empty housing with a storage component to make a usable cell. Place that cell in an ME chest or drive and test it with a single stack.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

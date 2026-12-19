@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "One of the best stuff to craft the high-end circuits.\n\n[note]Next on this path — Neuro Processing Unit.[/note]",
+      "desc:8": "Use the assembler at 480 EU/t. Combine a multilayer board, a Petri dish, an LV pump, an LV sensor and a good electronic circuit with 250 mB of sterile growth medium. Save another 250 mB for the neuroprocessor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

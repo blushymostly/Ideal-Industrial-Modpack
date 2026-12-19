@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Same as common but may work in huge area.",
+      "desc:8": "Choose the site from your survey data, then check the EV energy supply and fluid storage. A larger extraction area is only useful while the rig can unload its output.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of LBB (large bronze boiler).\n\n[note]Next on this path — Bronze Firebox Casing, Bronze Pipe Casing.[/note]",
+      "desc:8": "Make frames from bronze rods. Count the frames needed for both the firebox and pipe casings of the large bronze boiler before cutting your remaining rods into smaller parts.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A storage upgrade to up a limit for a Barrel.\n\n[note]Next on this path — Storage upgrade (27).[/note]",
+      "desc:8": "This upgrade adds room for 576 more stacks of the same item. Check the barrel’s free upgrade slots before applying it. Increase the structural tier first if all slots are occupied.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

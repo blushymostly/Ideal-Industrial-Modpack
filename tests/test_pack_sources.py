@@ -335,6 +335,46 @@ class PackSourcesTest(unittest.TestCase):
         for entry in value.values():
             self.check_quest_materials(entry, path, allowed_circuit)
 
+    def test_quest_cells_and_crafting(self):
+        quests = {}
+        for path, data in self.sources.items():
+            if path.startswith("config/betterquesting/DefaultQuests/Quests/") and path.endswith(".json"):
+                quest = json.loads(data)
+                quests[quest["questIDLow:4"]] = quest["tasks:9"]
+
+        for uid, fluid in {769: "rocket_fuel", 845: "potion.poison.strong"}.items():
+            task = quests[uid]["0:10"]
+            self.assertEqual(task["taskID:8"], "bq_standard:retrieval")
+            self.assertEqual(task["consume:1"], 0)
+            self.assertEqual(task["ignoreNBT:1"], 0)
+            self.assertEqual(task["partialMatch:1"], 0)
+            cell = task["requiredItems:9"]["0:10"]
+            self.assertEqual(cell["id:8"], "IC2:itemFluidCell")
+            self.assertEqual(cell["tag:10"]["Fluid:10"], {"Amount:3": 1000, "FluidName:8": fluid})
+
+        for uid, group, damage in [
+            (378, "01", 30720), (653, "01", 30495),
+            (188, "98", 25), (719, "98", 23), (720, "98", 22),
+        ]:
+            self.assertEqual(len(quests[uid]), 1)
+            task = quests[uid]["0:10"]
+            self.assertEqual(task["taskID:8"], "bq_standard:retrieval")
+            self.assertEqual(task["consume:1"], 0)
+            self.assertEqual(task["requiredItems:9"]["0:10"], {
+                "id:8": f"gregtech:gt.metaitem.{group}", "Damage:2": damage, "Count:3": 1, "OreDict:8": "",
+            })
+
+        for uid, count in [(435, 1), (422, 4), (403, 10), (453, 26), (296, 1), (1025, 1)]:
+            task = quests[uid]["0:10"]
+            self.assertEqual(task["taskID:8"], "bq_standard:crafting")
+            self.assertEqual(task["allowCraft:1"], 1)
+            self.assertEqual(task["requiredItems:9"]["0:10"]["Count:3"], count)
+        self.assertEqual(quests[296]["1:10"]["taskID:8"], "bq_standard:optional_retrieval")
+        # RailCraft.zs removes the wooden track workbench recipe.
+        self.assertEqual(quests[1099]["0:10"]["taskID:8"], "bq_standard:retrieval")
+        self.assertEqual(quests[74]["0:10"]["taskID:8"], "bq_standard:crafting")
+        self.assertEqual(quests[74]["2:10"]["taskID:8"], "bq_standard:retrieval")
+
     def test_default_quest_files_and_translations(self):
         root = "config/betterquesting/DefaultQuests/"
         self.assertNotIn(root[:-1] + ".json", self.sources)

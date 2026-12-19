@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "One of the two materials to fuse americium.",
+      "desc:8": "Save the spent thorium rods instead of discarding them. Check their processing chain in NEI and collect the lutetium for americium fusion.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

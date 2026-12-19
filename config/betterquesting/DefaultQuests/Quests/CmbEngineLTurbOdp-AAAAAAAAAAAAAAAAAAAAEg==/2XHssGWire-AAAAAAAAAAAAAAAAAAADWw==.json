@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be used as part of coil block\n\n[note]Next on this path — HSS-G Coil Block.[/note]",
+      "desc:8": "Bundle 2 single hss-g wires. Check the thickness before insulating the bundle. More strands increase the current it can carry while the voltage limit stays the same.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

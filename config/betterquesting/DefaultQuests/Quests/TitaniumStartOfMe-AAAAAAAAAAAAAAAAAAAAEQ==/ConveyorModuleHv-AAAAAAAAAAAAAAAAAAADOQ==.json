@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be used as part of HV machines. Also may be used standalone.\n\n[note]Next on this path — Assembling Requirements.[/note]",
+      "desc:8": "Open the HV conveyor module recipe in NEI. Reserve conveyors for your assembler before fitting them to item pipes. Check the transfer direction on each installed cover.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

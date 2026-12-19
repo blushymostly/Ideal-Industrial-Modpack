@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It may extend inner working area of a nuclear reactor.\n\n[note]Next on this path — Nuclear Reactor.[/note]",
+      "desc:8": "Attach a chamber directly to the IC2 reactor to expand its internal grid. You can add up to six, one on each face. Count the free faces before routing cables and access pipes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

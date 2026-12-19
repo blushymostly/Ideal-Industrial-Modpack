@@ -12,7 +12,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Note, that to mark a quest (that require to get a fluid or a gas) as completed, you have to pour a bit of required fluid (or gas) to one of: \"Universal cell\" or \"Certus quartz tank\". In case if you choose a way to copmlete a quest with help of certus quartz tank (with required gas or fluid inside it) you have to dismount it by wrench to place it to your inventory. Only these two items (Universal cell or Certus quartz tank) may help you to mark a fluid or a gas as detected for the quest system.",
+      "desc:8": "Open the task and check the cell icon before filling anything. For a material cell, use the exact filled item shown. If the task shows an IC2 Universal Fluid Cell, fill it with 1,000 mB of the named fluid. Keep the full cell in your inventory for detection. You can use the contents afterwards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -23,7 +23,7 @@
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Liquid (gas) quests - info",
+      "name:8": "How to Submit Fluids and Gases",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,

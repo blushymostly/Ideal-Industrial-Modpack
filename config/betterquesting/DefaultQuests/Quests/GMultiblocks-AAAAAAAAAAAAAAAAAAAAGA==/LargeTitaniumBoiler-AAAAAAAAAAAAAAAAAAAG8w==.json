@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better than Large Steel Boiler",
+      "desc:8": "Check whether the steel boiler is short of steam at peak demand or the pipes are already full. Upgrade the boiler when production is the limiting factor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

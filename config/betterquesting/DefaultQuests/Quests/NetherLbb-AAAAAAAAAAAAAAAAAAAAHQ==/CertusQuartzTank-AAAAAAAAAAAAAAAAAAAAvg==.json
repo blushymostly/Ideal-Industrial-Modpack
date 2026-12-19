@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an alloy smelter to smelt quartz glass into a certus quartz tank using the mold (block).\n\n[note]Next on this path — Indium Concentrate, Nickel Sulfate Water Solution, Carpenter.[/note]",
+      "desc:8": "Put quartz glass and a block mold in the alloy smelter. Use the tank to accumulate small batches, then transfer the required fluid to the cell shown in the quest.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

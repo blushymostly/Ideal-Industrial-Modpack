@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The main part of all ZPM machines (monoblocks).\n\n[note]Next on this path — ZPM Energy Hatch, ZPM Voltage Transformer, Auto Maintenance Hatch.[/note]",
+      "desc:8": "Check the ZPM cable recipe before wiring the casing. Reserve finished hulls for the automatic maintenance hatch and transformer. A bare casing will not fit the wired hull slot.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

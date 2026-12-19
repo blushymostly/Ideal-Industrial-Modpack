@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use EBF to get a Pulsating Iron Ingot from Pulsating Iron Dust.\n\n[note]Next on this path — Yeta Wrench, Item Conduit, Pulsating Crystal.[/note]",
+      "desc:8": "Smelt pulsating iron dust in the electric blast furnace. Reserve the first ingots for the Yeta Wrench and item conduits before making crystals.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

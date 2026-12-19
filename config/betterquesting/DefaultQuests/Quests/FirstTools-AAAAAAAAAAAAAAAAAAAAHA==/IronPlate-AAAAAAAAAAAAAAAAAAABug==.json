@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft an Iron Plate with a hammer and two iron ingots.\n\n[note]Next on this path — Bucket, Cauldron, Water Tank.[/note]",
+      "desc:8": "Hammer two iron ingots into one plate. Budget three plates for a bucket and seven for a cauldron. Check the forge hammer recipe before making larger batches.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

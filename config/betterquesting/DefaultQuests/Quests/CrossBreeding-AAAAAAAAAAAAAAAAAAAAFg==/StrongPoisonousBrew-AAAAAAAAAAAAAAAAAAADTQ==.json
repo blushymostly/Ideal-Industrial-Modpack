@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use brewing machine.\n\n[note]Next on this path — Weed-EX.[/note]",
+      "desc:8": "Brew a pufferfish with 750 mB of water. Run twice to collect 1,500 mB of strong poison. Fill a universal cell for the quest and keep the remaining 500 mB for Weed-EX.\n\n[note]Fill one IC2 Universal Fluid Cell with 1,000 mB and keep it in your inventory. You keep the contents.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -30,8 +30,8 @@
         "id:8": "IC2:itemFluidCell",
         "tag:10": {
           "Fluid:10": {
-            "Amount:3": 1,
-            "FluidName:8": "potion.poison.splash"
+            "Amount:3": 1000,
+            "FluidName:8": "potion.poison.strong"
           }
         }
       },
@@ -86,15 +86,25 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 0,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "potion.poison.strong"
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "IC2:itemFluidCell",
+          "tag:10": {
+            "Fluid:10": {
+              "Amount:3": 1000,
+              "FluidName:8": "potion.poison.strong"
+            }
+          }
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

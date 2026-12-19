@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A base for any HV tier machines.\n\n[note]Next on this path — Universal Macerator, High Voltage Transformer, HV Dynamo hatch.[/note]",
+      "desc:8": "Check the HV cable recipe before wiring the casing. Reserve finished hulls for the universal macerator and dynamo hatch. A bare casing will not fit the wired hull slot.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

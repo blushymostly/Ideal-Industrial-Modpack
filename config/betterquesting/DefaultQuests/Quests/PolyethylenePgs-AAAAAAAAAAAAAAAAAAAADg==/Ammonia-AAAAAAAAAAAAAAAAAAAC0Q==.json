@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Early tier chemical stuff that may be used to craft the nitric acid. Currently, you have only one way to get this liquid - by using the distillery machine. Later you may create it from hydrogen and nitrogen by HV+ chemical reactor.",
+      "desc:8": "If you are building a nitric acid line, reserve a steady supply of ammonia. Its first stop is a chemical reactor with oxygen, where it becomes nitric oxide.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -76,15 +76,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "ammonia"
+          "Count:3": 1,
+          "Damage:2": 30659,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

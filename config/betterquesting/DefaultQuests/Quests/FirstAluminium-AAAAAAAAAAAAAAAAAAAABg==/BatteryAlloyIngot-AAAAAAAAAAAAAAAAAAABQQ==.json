@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an Alloy Smelter to get 5 battery alloy ingots from 4 lead and 1 antimony ingots.\n\n[note]Next on this path — Small Battery Hull, Medium Battery Hull.[/note]",
+      "desc:8": "Smelt four lead ingots with one antimony ingot to get five battery alloy ingots. Divide the batch between small and medium battery hulls according to the batteries you plan to build.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

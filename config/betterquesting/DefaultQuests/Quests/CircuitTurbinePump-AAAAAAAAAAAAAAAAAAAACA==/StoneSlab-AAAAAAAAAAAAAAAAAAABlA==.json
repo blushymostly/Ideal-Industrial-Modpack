@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a saw to cut stone into stone slabs.\n\n[note]Next on this path — Paper.[/note]",
+      "desc:8": "Saw stone into slabs at the workbench. Keep the slabs with your paper-making supplies so you can turn the ground cane into sheets.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -73,11 +73,12 @@
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "allowAnvil:1": 0,
+      "allowCraft:1": 1,
+      "allowCraftedFromStatistics:1": 0,
+      "allowSmelt:1": 1,
       "index:3": 0,
+      "ignoreNBT:1": 1,
       "partialMatch:1": 1,
       "requiredItems:9": {
         "0:10": {
@@ -87,7 +88,7 @@
           "id:8": "minecraft:stone_slab"
         }
       },
-      "taskID:8": "bq_standard:retrieval"
+      "taskID:8": "bq_standard:crafting"
     }
   }
 }

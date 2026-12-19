@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "High-tech sensor\n\n[note]Next on this path — Heavy Nose Cone, Electric Prospector's Scanner (LuV, ZPM or UV).[/note]",
+      "desc:8": "Check the LuV assembly line recipe and the IV energy supply before loading the input buses. Check the sensor icon against the emitter when loading the recipe. Reserve the sensing components separately for scanning equipment.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

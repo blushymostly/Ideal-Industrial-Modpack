@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The important machine to pour the rocket fuel to fuel tank of the rocket.\n\n[note]Next on this path — Tier 1 Rocket (use 3 chests).[/note]",
+      "desc:8": "Place the loader beside the launch pad, connect power and supply rocket fuel. Start loading with the rocket in place and check its fuel gauge before boarding.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

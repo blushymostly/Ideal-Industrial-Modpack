@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "To build this, you have to place these blocks as a cube, but with an empty center block on the middle layer. This multiblock will work as a small source of water, but anyway, it should be enough for a few bronze coal boilers, if your home is not in a desert, of course, since WTS may conjure water out of the air, and its collection speed depends on the biome. Rain increases collection speed significantly, but there are no rainfalls in the desert. And one more hint: place this structure under the open sky, otherwise the workrate will be low.",
+      "desc:8": "Craft 26 water tank blocks and build a hollow 3×3×3 cube. Leave the center of the middle layer empty. Let water accumulate before connecting your boiler.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -31,7 +31,7 @@
       },
       "isMain:1": 0,
       "isSilent:1": 0,
-      "lockedProgress:1": 0,
+      "lockedProgress:1": 1,
       "name:8": "Water Tank",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
@@ -77,11 +77,12 @@
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "allowAnvil:1": 0,
+      "allowCraft:1": 1,
+      "allowCraftedFromStatistics:1": 0,
+      "allowSmelt:1": 1,
       "index:3": 1,
+      "ignoreNBT:1": 1,
       "partialMatch:1": 1,
       "requiredItems:9": {
         "0:10": {
@@ -91,7 +92,7 @@
           "id:8": "Railcraft:machine.alpha"
         }
       },
-      "taskID:8": "bq_standard:retrieval"
+      "taskID:8": "bq_standard:crafting"
     }
   }
 }

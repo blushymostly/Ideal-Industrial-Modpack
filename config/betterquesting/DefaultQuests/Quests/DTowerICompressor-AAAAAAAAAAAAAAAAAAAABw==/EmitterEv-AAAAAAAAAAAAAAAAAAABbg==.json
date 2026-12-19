@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier Emitter.\n\n[note]Next on this path — Advanced Circuit Assembling III, Emitter (LuV), Stargate Ring Block.[/note]",
+      "desc:8": "Open the EV emitter recipe in NEI. Keep emitters separate from sensors. Check the required tier before spending the last emitter on an upgrade.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier Conveyor.\n\n[note]Next on this path — Advanced Assembling Machine III.[/note]",
+      "desc:8": "Open the EV conveyor module recipe in NEI. Reserve conveyors for your assembler before fitting them to item pipes. Check the transfer direction on each installed cover.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

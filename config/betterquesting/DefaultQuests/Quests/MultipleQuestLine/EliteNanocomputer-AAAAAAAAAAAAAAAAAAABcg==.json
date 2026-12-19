@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An IV tier Circuit.\n\n[note]Next on this path — Nanoprocessor Mainframe.[/note]",
+      "desc:8": "Three EV nano assemblies and two epoxy boards form the basis of this IV circuit. Prepare four each of SMD diodes, NOR and RAM chips. Use six fine electrum wires and 144 mB of soldering alloy. Four computers go into one nano mainframe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

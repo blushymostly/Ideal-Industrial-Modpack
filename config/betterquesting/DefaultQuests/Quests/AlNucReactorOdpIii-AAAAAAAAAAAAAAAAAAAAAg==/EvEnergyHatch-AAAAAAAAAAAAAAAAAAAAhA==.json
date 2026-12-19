@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier energy hatch - it can consume up to 2048 eu/t.\n\n[note]Next on this path — Ore Drilling Plant III, Oil Drilling Rig III.[/note]",
+      "desc:8": "Use a EV energy hatch for the third drilling rig. Check that each incoming packet stays within 2048 EU. The hatch supplies the structure with power. A dynamo hatch handles output.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

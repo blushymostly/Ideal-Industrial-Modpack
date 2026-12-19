@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of tier 3 rocket.\n\n[note]Next on this path — Tier 3 Rocket (with 3 chests).[/note]",
+      "desc:8": "Use the nose cone specified by the tier 3 schematic. Check the sensor requirement early, since preparing a LuV sensor can take longer than the rest of the cone.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

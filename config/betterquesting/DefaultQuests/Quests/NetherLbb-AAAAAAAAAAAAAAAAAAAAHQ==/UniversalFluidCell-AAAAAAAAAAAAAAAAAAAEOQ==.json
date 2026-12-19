@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created with help of assembling machine from tin item casing and glass pane. It is nice stuff to complete §dfluid quests§f. To do that, you have to pour fluid to it by right mouse click with §3§f§buniversal fluid cell§f in hand on machine that contain fluid. This will pull liquid from machine to your cell.",
+      "desc:8": "Assemble a tin item casing and a glass pane. Use the empty universal cell on a machine output to collect fluid. Check the quest icon before filling it. A recipe that asks for a specific GregTech cell requires that exact item.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put any wood or wood planks to macerator.\n\n[note]Next on this path — Wood Plank (compressed).[/note]",
+      "desc:8": "Craft wood pulp using a workbench recipe from NEI. For later batches, grind logs or planks in the macerator. Eight piles go into one compressed wooden plate.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -27,7 +27,7 @@
       },
       "isMain:1": 0,
       "isSilent:1": 0,
-      "lockedProgress:1": 0,
+      "lockedProgress:1": 1,
       "name:8": "Wood Pulp",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
@@ -73,11 +73,12 @@
   },
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 1,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "allowAnvil:1": 0,
+      "allowCraft:1": 1,
+      "allowCraftedFromStatistics:1": 0,
+      "allowSmelt:1": 1,
       "index:3": 0,
+      "ignoreNBT:1": 1,
       "partialMatch:1": 1,
       "requiredItems:9": {
         "0:10": {
@@ -87,7 +88,7 @@
           "id:8": "gregtech:gt.metaitem.01"
         }
       },
-      "taskID:8": "bq_standard:retrieval"
+      "taskID:8": "bq_standard:crafting"
     }
   }
 }

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Drop any raw meat to macerator\n\n[note]Next on this path — Sterilized Growth Medium.[/note]",
+      "desc:8": "Macerate raw meat and take the mince to the mixer. Add salt, sugar and distilled water for the growth medium, then sterilize it in a fluid heater.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

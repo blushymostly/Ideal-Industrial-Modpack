@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The most powerful energy generator in a game. It consuming plasma to generate a lot of energy.",
+      "desc:8": "Check the plasma fuel list in NEI before connecting the fusion reactor. Leave a buffer between them so you can compare the reactor output with generator consumption.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

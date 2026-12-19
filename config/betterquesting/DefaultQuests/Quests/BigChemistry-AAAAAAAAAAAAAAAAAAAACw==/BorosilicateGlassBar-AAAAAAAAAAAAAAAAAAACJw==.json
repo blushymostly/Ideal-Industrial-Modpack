@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Mix the boron and glass dusts and smelt the result to get this.\n\n[note]Next on this path — Glass Fiber, Volumetric Flask, Borosilicate Glass.[/note]",
+      "desc:8": "Mix boron dust with glass dust and smelt the mixture. Reserve bars for the wire extruder before using the rest for flasks and glass blocks.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

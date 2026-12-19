@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It exports selected item(s) to a selected chest/machine.\n\n[note]Next on this path — ME Ore Dictionary Export Bus.[/note]",
+      "desc:8": "Place the bus on the machine input and set its filter. Export moves items out of ME storage. Start with one ingredient and check the destination slot before adding more.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

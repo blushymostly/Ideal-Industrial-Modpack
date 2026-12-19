@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "HV tier chemical reactor\n\n[note]Next on this path — Tetrafluoroethylene, Multilayer Fiber-Reinforced c.b, Raw Styrene-Butadiene Rubber.[/note]",
+      "desc:8": "The HV reactor opens the tetrafluoroethylene and styrene-butadiene rubber routes. Check the required input cells before connecting the fluid line. The reactor needs room to return the empties.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

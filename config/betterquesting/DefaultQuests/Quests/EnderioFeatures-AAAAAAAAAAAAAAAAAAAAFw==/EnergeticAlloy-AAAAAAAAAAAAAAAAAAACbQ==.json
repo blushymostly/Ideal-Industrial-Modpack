@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Gold ingot + glowstone + molten redstone ->> to EBF.\n\n[note]Next on this path — Octadic Capacitor.[/note]",
+      "desc:8": "Feed gold and glowstone to the electric blast furnace and supply molten redstone through a fluid hatch. Reserve alloy for capacitors before upgrading the rest to vibrant alloy.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

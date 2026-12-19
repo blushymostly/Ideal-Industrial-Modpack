@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may use compressor to collect air to empty cell.\n\n[note]Next on this path — Liquid Air, Any Air Source.[/note]",
+      "desc:8": "Place an empty cell in the compressor. Empty the result into a centrifuge for nitrogen or cool the full cell in a vacuum freezer for liquid air.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

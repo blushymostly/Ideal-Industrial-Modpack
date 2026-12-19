@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Chloroform + Hydrofluoric. Use HV tier chemical reactor.\n\n[note]Next on this path — Polytetrafluoroethylene Sheet.[/note]",
+      "desc:8": "Feed two chloroform cells and four hydrofluoric acid cells to the chemical reactor at 120 EU/t. The batch produces 1,000 mB of tetrafluoroethylene and six hydrochloric acid cells. Keep the item output clear.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -84,15 +84,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "tetrafluoroethylene"
+          "Count:3": 1,
+          "Damage:2": 30666,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

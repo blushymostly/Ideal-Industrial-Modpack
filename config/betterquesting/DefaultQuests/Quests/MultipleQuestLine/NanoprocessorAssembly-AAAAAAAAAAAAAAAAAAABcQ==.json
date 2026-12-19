@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier Circuit.\n\n[note]Next on this path — Elite Nanocomputer.[/note]",
+      "desc:8": "Mount two nanoprocessors on an epoxy board. Add four each of small coils, SMD capacitors and RAM chips, six fine electrum wires and 144 mB of soldering alloy. Make three EV assemblies for the first elite nanocomputer.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

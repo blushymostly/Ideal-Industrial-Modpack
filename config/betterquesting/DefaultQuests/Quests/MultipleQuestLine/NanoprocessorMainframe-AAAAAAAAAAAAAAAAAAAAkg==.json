@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An LuV Tier Circuit.\n\n[note]Next on this path — Ore Drilling Plant III, Advanced Processing Array, Advanced Circuit Assembling IV.[/note]",
+      "desc:8": "One LuV mainframe takes four elite nanocomputers. That means twelve nano assemblies, or 24 individual nanoprocessors. For the final step reserve an aluminium frame, four small coils, 24 SMD capacitors, 16 RAM chips and twelve annealed copper wires.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

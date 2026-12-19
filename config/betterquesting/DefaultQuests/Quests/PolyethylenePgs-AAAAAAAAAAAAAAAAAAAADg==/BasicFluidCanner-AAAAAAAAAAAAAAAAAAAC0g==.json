@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This machine may put in and out fluids of cells.\n\n[note]Next on this path — Nitrogen Gas, Weed-EX, RE-Battery.[/note]",
+      "desc:8": "Use the canner to transfer fluid between a pipe and a cell. Feed empty cells to fill them, or insert a full one and connect the fluid output to the next machine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

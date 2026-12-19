@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can be used for crafting the most of conduit types.\n\n[note]Next on this path — Item Conduit, Travel Anchor.[/note]",
+      "desc:8": "Prepare binder in bulk for your first conduit network. Count the runs for items and fluids separately, since both draw from the same binder stock.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

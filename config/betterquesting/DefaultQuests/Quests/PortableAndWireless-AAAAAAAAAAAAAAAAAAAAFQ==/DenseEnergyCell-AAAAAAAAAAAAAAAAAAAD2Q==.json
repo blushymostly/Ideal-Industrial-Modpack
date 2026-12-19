@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Advanced energy cell\n\n[note]Next on this path — Wireless Terminal.[/note]",
+      "desc:8": "Connect the cell to the ME network and let it charge. Watch the stored energy when a large craft starts. The buffer covers brief peaks while the power supply catches up.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 63,

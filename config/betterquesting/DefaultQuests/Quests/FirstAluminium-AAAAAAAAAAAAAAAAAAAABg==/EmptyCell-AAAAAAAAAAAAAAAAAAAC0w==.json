@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use bending machine with programmed circuit #12 to make the cell from tin or steel plates",
+      "desc:8": "Set the bending machine circuit to 12 and supply tin or steel plates. Keep empty cells near your fluid canner. Check the requested cell type before filling a whole stack.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

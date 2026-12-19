@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may use it as a source of power to move you train. But don't forget to fill it up with coal and water.",
+      "desc:8": "Fill the locomotive with water and coal before coupling the train. Run one short return trip and check what remains before planning the next refueling stop.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

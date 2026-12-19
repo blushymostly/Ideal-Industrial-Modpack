@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier piston.\n\n[note]Next on this path — Robot Arm (EV).[/note]",
+      "desc:8": "Open the EV electric piston recipe in NEI. Start with a motor of the same tier. Reserve a piston for the robot arm before using the rest in machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

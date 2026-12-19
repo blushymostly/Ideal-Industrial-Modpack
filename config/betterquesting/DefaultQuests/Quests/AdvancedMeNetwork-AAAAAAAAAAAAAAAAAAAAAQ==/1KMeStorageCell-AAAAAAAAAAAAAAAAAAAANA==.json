@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is like a flash card - it can store your items. Also it is ready to be plugged into a ME chest / ME Drive.\n\n[note]Next on this path — Portable Cell.[/note]",
+      "desc:8": "Install the cell in an ME chest or drive. A 1k cell holds 1,024 bytes. Each new item type uses some of that space, so try storing a single bulk resource first.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

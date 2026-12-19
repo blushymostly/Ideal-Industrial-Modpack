@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is significantly stronger than wooden pickaxe.\n\n[note]Next on this path — Cobaltite Dust, Any 1 level pickaxe.[/note]",
+      "desc:8": "Use the stone pickaxe to collect cobblestone for a furnace. Check the required mining level on an ore before wearing out the pick on a block it cannot harvest.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "LuV tier circuit\n\n[note]Next on this path — Quantumprocessor Mainframe.[/note]",
+      "desc:8": "For one LuV circuit, feed three quantum assemblies and two fiber-reinforced boards to the circuit assembler. Stock four each of SMD diodes, NOR and RAM chips. The final mainframe takes four of these computers.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

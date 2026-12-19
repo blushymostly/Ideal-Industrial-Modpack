@@ -17,19 +17,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Purified Chalcopyrite Ore + Nitric Acid by chemical reactor...\n\n[note]Next on this path — Sulfuric Acid.[/note]",
+      "desc:8": "Use circuit 1 in the chemical reactor. One purified chalcopyrite ore and 1,000 mB of sulfuric acid yield 2,000 mB of copper sulfate solution. Fill a GregTech cell and collect the platinum group byproduct.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 0,
+        "Damage:2": 22,
         "OreDict:8": "",
-        "id:8": "extracells:certustank",
-        "tag:10": {
-          "tileEntity:10": {
-            "Amount:3": 1,
-            "FluidName:8": "solution.bluevitriol"
-          }
-        }
+        "id:8": "gregtech:gt.metaitem.98"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -82,15 +76,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 1,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "solution.bluevitriol"
+          "Count:3": 1,
+          "Damage:2": 22,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.98"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

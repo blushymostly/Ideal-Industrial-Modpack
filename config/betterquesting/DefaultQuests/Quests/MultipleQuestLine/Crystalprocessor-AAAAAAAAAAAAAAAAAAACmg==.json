@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "IV tier circuit\n\n[note]Next on this path — Crystalprocessor Assembly.[/note]",
+      "desc:8": "This IV circuit starts with a multilayer fiber-reinforced board, a crystal processing unit and a nano CPU. Add two SMD capacitors, two SMD transistors and two fine niobium-titanium wires. The soldering alloy route uses 72 mB.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Compress the raw carbon mesh to get this.\n\n[note]Next on this path — Reinforced Glass, NanoSuit Helmet, NanoSuit Leggings.[/note]",
+      "desc:8": "Compress raw carbon mesh into plates. If you only have loose fibers, combine them in the assembler first.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

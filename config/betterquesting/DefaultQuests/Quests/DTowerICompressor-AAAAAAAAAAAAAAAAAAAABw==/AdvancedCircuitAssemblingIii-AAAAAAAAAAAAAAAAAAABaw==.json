@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It may craft circuits up to LuV tier.\n\n[note]Next on this path — Epoxy Circuit Board.[/note]",
+      "desc:8": "The EV circuit assembler opens recipes up to IV circuits. Check the cleanroom requirement and solder fluid in NEI before moving your existing circuit patterns to this machine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A template of you logic. It can be changed and reused.\n\n[note]Next on this path — IC Workbench.[/note]",
+      "desc:8": "Use the blueprint to save your gate design at the IC workbench. Test the inputs and outputs before taking the design to the printer.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

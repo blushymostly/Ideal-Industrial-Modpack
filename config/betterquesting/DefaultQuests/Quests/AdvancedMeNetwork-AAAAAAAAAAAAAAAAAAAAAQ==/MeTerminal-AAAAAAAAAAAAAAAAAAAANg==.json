@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The \"window\" through which you can see what items do you have in this network.\n\n[note]Next on this path — ME Drive, ME Pattern Terminal, ME Interface Terminal.[/note]",
+      "desc:8": "Connect the terminal to the same network as your drive. Deposit one item and take it back. If the terminal opens but accepts nothing, check for a writable cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is an empty card that may be used as a part of other cards.\n\n[note]Next on this path — Capacity Card.[/note]",
+      "desc:8": "Make a blank card and check which upgrade the bus needs. Extra filter slots and faster transfers use different finished cards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

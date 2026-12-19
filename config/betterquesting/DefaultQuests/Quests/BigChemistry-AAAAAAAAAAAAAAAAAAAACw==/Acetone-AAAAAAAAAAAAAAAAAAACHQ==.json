@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use MV+ distillery for wood vinegar\n\n[note]Next on this path — Epoxy Resin Sheet, Solvent Spray.[/note]",
+      "desc:8": "Use circuit 5 in an MV distillery. A 500 mB batch of wood vinegar gives 25 mB of acetone. Plan for 20 buckets of vinegar to fill a cell. Save the acetone for the epoxy reactor.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -76,15 +76,19 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
-      "requiredFluids:9": {
+      "taskID:8": "bq_standard:retrieval",
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
         "0:10": {
-          "Amount:3": 1,
-          "FluidName:8": "acetone"
+          "Count:3": 1,
+          "Damage:2": 30672,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.metaitem.01"
         }
-      },
-      "taskID:8": "bq_standard:fluid"
+      }
     }
   }
 }

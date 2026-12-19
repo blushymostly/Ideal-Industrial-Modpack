@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better and faster then previuos version.\n\n[note]Next on this path — Quartz Fiber.[/note]",
+      "desc:8": "For quartz fiber, open the wiremill recipe and check the quartz input before loading it. Return the circuit to the wire setting when you switch back to metals.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

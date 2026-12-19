@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "LuV tier circuit\n\n[note]Next on this path — Ultimate Crystalcomputer.[/note]",
+      "desc:8": "Mount two IV crystal processors on a multilayer board. Set aside four each of coils, SMD capacitors and RAM chips, plus six fine niobium-titanium wires. The next ZPM circuit takes three of these LuV assemblies.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

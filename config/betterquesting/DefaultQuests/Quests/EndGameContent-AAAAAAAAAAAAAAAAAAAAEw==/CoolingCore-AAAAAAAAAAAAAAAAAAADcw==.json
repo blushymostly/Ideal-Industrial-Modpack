@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The part of gravitation engine.\n\n[note]Next on this path — Gravitation Engine.[/note]",
+      "desc:8": "Count the coolant cells in the core recipe before assembling the gravitation engine. Set aside the correct capacities so they do not end up in the reactor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

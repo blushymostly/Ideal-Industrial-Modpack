@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Naphtha + advanced distillery\n\n[note]Next on this path — Propene.[/note]",
+      "desc:8": "Prepare lightly steam-cracked naphtha in the chemical reactor. Use a naphtha cell and 1,000 mB of steam on circuit 1. Collect 5,000 mB of cracked feedstock for the distillery.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

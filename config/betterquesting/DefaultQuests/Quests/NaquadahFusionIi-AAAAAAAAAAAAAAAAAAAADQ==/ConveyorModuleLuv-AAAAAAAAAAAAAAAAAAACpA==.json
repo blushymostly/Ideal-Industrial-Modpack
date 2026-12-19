@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created by AL.\n\n[note]Next on this path — Advanced Circuit Assembling V.[/note]",
+      "desc:8": "Check the LuV assembly line recipe and the IV energy supply before loading the input buses. Reserve conveyors for your assembler before fitting them to item pipes. Check the transfer direction on each installed cover.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

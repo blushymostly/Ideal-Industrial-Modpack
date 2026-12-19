@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May convert voltage between 128 and 512 eu/t to both sides.\n\n[note]Next on this path — Hi-Amp Transformer (EV).[/note]",
+      "desc:8": "Use this transformer between 128 and 512 EU/t lines. Check the high-voltage face before connecting either cable. A soft mallet reverses the direction. Size the lower-voltage cable for the extra amperage.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

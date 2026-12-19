@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It shows you what recipes have already been added to an autocraft config.\n\n[note]Next on this path — ME Processing Pattern Terminal.[/note]",
+      "desc:8": "Insert a blank pattern, enter the recipe and encode it. For a machine recipe, switch to processing mode and specify exactly what the machine returns.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

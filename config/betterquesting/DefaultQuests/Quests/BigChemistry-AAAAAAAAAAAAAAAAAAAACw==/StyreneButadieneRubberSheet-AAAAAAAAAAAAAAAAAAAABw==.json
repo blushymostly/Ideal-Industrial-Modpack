@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use any chemical reactor to make rubber from raw pulp. Then you may cast it into plates. Plates may be used as parts for IV+ tier conveyors.",
+      "desc:8": "Process the raw rubber in a chemical reactor and cast the product into sheets. Reserve a batch for IV conveyor modules before using any for other components.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

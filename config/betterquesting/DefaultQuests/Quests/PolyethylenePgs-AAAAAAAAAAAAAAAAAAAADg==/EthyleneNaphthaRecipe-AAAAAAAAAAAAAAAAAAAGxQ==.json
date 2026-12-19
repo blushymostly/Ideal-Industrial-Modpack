@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may use Advanced Distillery to produce an ethylene from naphtha.\n\n[note]Next on this path — Ethylene.[/note]",
+      "desc:8": "Feed lightly steam-cracked naphtha to the distillery on circuit 10. A bucket gives 200 mB of ethylene. Leave room for the carbon byproduct.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

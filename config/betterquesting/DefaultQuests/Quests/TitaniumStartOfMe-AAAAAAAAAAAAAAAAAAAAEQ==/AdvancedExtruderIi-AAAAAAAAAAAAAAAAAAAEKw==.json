@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better then previous (it works faster)\n\n[note]Next on this path — Huge Tungstensteel Fluid Pipe.[/note]",
+      "desc:8": "Fit the HV extruder with the huge pipe shape before loading tungstensteel. Check the number of ingots per operation so the last batch can finish.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

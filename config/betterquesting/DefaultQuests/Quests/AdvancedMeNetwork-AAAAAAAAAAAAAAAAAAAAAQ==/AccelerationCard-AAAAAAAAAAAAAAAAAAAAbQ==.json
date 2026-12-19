@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Increases work rate rate of import/export buses.\n\n[note]Next on this path — Fuzzy Card.[/note]",
+      "desc:8": "Add one card to a busy import or export bus. Check that the receiving machine has room before adding more speed upgrades.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

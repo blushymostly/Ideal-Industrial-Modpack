@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use MV+ extruder with wire shape to get the glass fiber from borosilicate glass bar.",
+      "desc:8": "Fit the MV extruder with a rod shape. One borosilicate glass bar gives eight glass fibers in eight seconds at 96 EU/t. Save the fibers for reinforced epoxy boards.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

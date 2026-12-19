@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft a bucket with a hammer and 3 iron plates.\n\n[note]Next on this path — Small Coal Boiler, Lava Bucket, Well.[/note]",
+      "desc:8": "Use a hammer and three iron plates to make a bucket. Fill it before lighting the first boiler so that water is ready when you need it.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
