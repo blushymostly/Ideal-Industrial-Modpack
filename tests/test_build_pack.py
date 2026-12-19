@@ -11,6 +11,29 @@ spec.loader.exec_module(pack)
 
 
 class BuildPackTest(unittest.TestCase):
+    def test_shared_core_checks_hash_and_both_archives(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "release").mkdir()
+            name = "IdealIndustrialCoreMod-0.1.0.jar"
+            jar = root / "raw/shared/mods" / name
+            jar.parent.mkdir(parents=True)
+            with zipfile.ZipFile(jar, "w") as z:
+                z.writestr("mcmod.info", '[{"modid":"idealindustrialcore","version":"0.1.0"}]')
+            data = jar.read_bytes()
+            (root / "release/ideal-core.json").write_text(json.dumps({"file": name, "sha256": pack.digest(data)}))
+            core = pack.shared_core(root)
+            client, server = {}, {}
+            pack.install_core(core, client, server)
+            self.assertEqual(client[".minecraft/mods/" + name], server["mods/" + name])
+            with self.assertRaises(ValueError):
+                pack.install_core(core, client, server)
+            with self.assertRaises(ValueError):
+                pack.install_core(core, {".minecraft/mods/iis-orbit-1.0.jar": b""}, {})
+            jar.write_bytes(data + b"x")
+            with self.assertRaises(ValueError):
+                pack.shared_core(root)
+
     def test_client_selection_matches_pinned_gtnh_reference(self):
         reference = json.loads((pack.ROOT / "release/gtnh-sides.json").read_text())
         for mod in reference["matched_files"]:

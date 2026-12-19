@@ -224,6 +224,7 @@ config/amazingtrophies/lang/*.lang
 # Better Loading Screen tips localization
 config/Betterloadingscreen/tips/*.txt
 !config/Betterloadingscreen/tips/en_US.txt
+!config/BetterLoadingScreen/tips/iis.txt
 
 # CustomTooltips localization
 CustomToolTips_*.xml
@@ -413,3 +414,6 @@ resources/mainmenu/textures/logo1.png
 !release/notes/
 !release/notes/*.md
 !release/ROADMAP.md
+/config/idealindustrialcore/client.cfg
+/config/idealindustrialcore/server.cfg
+/config/idealindustrialcore/version.txt

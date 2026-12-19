@@ -20,10 +20,6 @@
         "stream": true
       },
       {
-        "name": "music/iis/quasar",
-        "stream": true
-      },
-      {
         "name": "music/iis/song",
         "stream": true
       },
@@ -39,6 +35,10 @@
     "sounds": [
       {
         "name": "music/iis/flora",
+        "stream": true
+      },
+      {
+        "name": "music/iis/quasar",
         "stream": true
       }
     ]

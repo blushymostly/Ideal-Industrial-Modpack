@@ -1,5 +1,13 @@
 [
   {
+    "path": "mods/betterloadingscreen-1.7.19-GTNH.jar",
+    "replaces": "mods/betterloadingscreen_IIA_1.3.10.jar",
+    "side": "client",
+    "url": "https://github.com/GTNewHorizons/BetterLoadingScreen/releases/download/1.7.19-GTNH/betterloadingscreen-1.7.19-GTNH.jar",
+    "sha256": "9b780d3072f75846a9cfbf92c8ec1e83e3046414287321f59bf40d2953070218",
+    "reason": "Client loading slideshow, progress and rotating IIS tips."
+  },
+  {
     "path": "mods/forgelin-2.1.0-GTNH.jar",
     "side": "both",
     "url": "https://github.com/GTNewHorizons/Forgelin/releases/download/2.1.0-GTNH/forgelin-2.1.0-GTNH.jar",

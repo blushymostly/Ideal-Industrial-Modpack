@@ -14,9 +14,9 @@ ROOT = Path(__file__).resolve().parents[2]
 # Only the ZIPs listed in resourcepack-overrides.json belong in the client.
 SOURCE_DIRS = {"config", "scripts", "resources"}
 CLIENT_ONLY = (
-    "angelica-", "betterachievements-", "bettercrashes-", "betterloadingscreen_",
+    "angelica-", "betterachievements-", "bettercrashes-", "betterloadingscreen_", "betterloadingscreen-",
     "chromatictooltips", "controlling-", "craftpresence-", "custommainmenu-",
-    "defaultworldgenerator-", "duradisplay-", "esm-legacy-", "ingameinfoxml-", "journeymap-",
+    "defaultworldgenerator-", "duradisplay-", "esm-legacy-", "iis-orbit-", "ingameinfoxml-", "journeymap-",
     "mousetweaks-", "overloadedarmorbar-", "resourceloader-", "simpleskinbackport-",
     "tconinventorytabs-", "txloader-", "unilib-",
 )
@@ -92,6 +92,9 @@ def snapshot(args):
             raise ValueError(f"Symlink in runtime: {source}")
         relative = source.relative_to(game) if source.is_relative_to(game) else source.relative_to(instance)
         name = relative.as_posix()
+        # The shared distribution supplies the core on both sides.
+        if name.startswith("mods/") and source.name.lower().startswith(("idealindustrialcoremod-", "iis-orbit-")):
+            continue
         if args.gregtech and source.name.startswith("gregtech-"):
             source = args.gregtech
             name = "mods/" + source.name
@@ -123,7 +126,42 @@ def validate_lock(lock):
             raise ValueError(f"Invalid runtime checksum/size: {path}")
 
 
+def shared_core(root):
+    """Verify the same local build for both sides, before adding it to either ZIP."""
+    manifest = root / "release/ideal-core.json"
+    if not manifest.exists():
+        if list((root / "raw/shared/mods").glob("IdealIndustrialCoreMod-*.jar")):
+            raise ValueError("Missing shared core manifest")
+        return None
+    entry = json.loads(manifest.read_text(encoding="utf-8"))
+    name = entry["file"]
+    if not re.fullmatch(r"IdealIndustrialCoreMod-\d+\.\d+\.\d+\.jar", name):
+        raise ValueError(f"Invalid core filename: {name}")
+    data = (root / "raw/shared/mods" / name).read_bytes()
+    if digest(data) != entry["sha256"]:
+        raise ValueError(f"Core checksum mismatch: {name}")
+    with zipfile.ZipFile(io.BytesIO(data)) as jar:
+        info, = json.loads(jar.read("mcmod.info"))
+        if info["modid"] != "idealindustrialcore" or name != f"IdealIndustrialCoreMod-{info['version']}.jar":
+            raise ValueError("Core metadata mismatch")
+    return "mods/" + name, data
+
+
+def install_core(core, client, server):
+    if not core:
+        return
+    name, data = core
+    for path in (*client, *server):
+        if PurePosixPath(path).name.lower().startswith(("iis-orbit-", "idealindustrialcoremod-")) and path.endswith(".jar"):
+            raise ValueError(f"Conflicting core mod: {path}")
+    client[".minecraft/" + name] = server[name] = data
+
+
 def check():
+    if not shared_core(ROOT):
+        raise ValueError("Missing IdealIndustrialCoreMod distribution")
+    if list((ROOT / "raw/prism/.minecraft/mods").glob("iis-orbit-*.jar")):
+        raise ValueError("Remove IIS Orbit from the Prism template before enabling IdealIndustrialCoreMod")
     lock = json.loads((ROOT / "release/runtime.lock.json").read_text())
     validate_lock(lock)
     for entry in json.loads((ROOT / "release/extra-mods.json").read_text()):
@@ -182,10 +220,23 @@ def build(args):
                 target = "lwjgl3ify-forgePatches.jar" if name.startswith("libraries/lwjgl3ify-") else name
                 server[target] = data
     sources = tracked_sources()
+    # GTNH uses this exact case on Linux. Keep legacy IIA presets in the checkout only.
+    for path in list(sources):
+        if path.startswith("config/BetterLoadingScreen/"):
+            data = sources.pop(path)
+            if path.endswith("/betterloadingscreen.cfg") or "/tips/" in path:
+                sources[path.replace("BetterLoadingScreen/", "Betterloadingscreen/")] = data
     if "config/txloader/load/iis/version.txt" in sources:
         sources["config/txloader/load/iis/version.txt"] = (version + "\n").encode()
+    core = shared_core(ROOT)
+    sources["config/idealindustrialcore/version.txt"] = sources["config/txloader/load/iis/version.txt"]
     for entry in json.loads((ROOT / "release/extra-mods.json").read_text()):
         name = entry["path"]
+        if "replaces" in entry:
+            old = safe_path(entry["replaces"])
+            if entry["side"] != "client" or old.parts[0] != "mods" or old.suffix != ".jar":
+                raise ValueError(f"Invalid client replacement: {old}")
+            client.pop(".minecraft/" + old.as_posix(), None)
         existing = client.get(".minecraft/" + name, server.get(name))
         if existing is not None:
             if digest(existing) != entry["sha256"]:
@@ -198,7 +249,7 @@ def build(args):
             server[name] = content
     for name, data in sources.items():
         client[".minecraft/" + name] = data
-        if not name.startswith(("resources/", "resourcepacks/", "config/txloader/")):
+        if not name.startswith(("resources/", "resourcepacks/", "config/txloader/", "config/Betterloadingscreen/")):
             server[name] = data
     # Swap legacy full IIA texture pack for the Faithful-compatible overlay from git.
     overrides_path = ROOT / "release/resourcepack-overrides.json"
@@ -216,6 +267,7 @@ def build(args):
     for path in (ROOT / "raw/prism").rglob("*"):
         if path.is_file():
             client[path.relative_to(ROOT / "raw/prism").as_posix()] = path.read_bytes()
+    install_core(core, client, server)
     client["iis-icon.png"] = (ROOT / "iis-icon.png").read_bytes()
     cfg = client["instance.cfg"].decode().replace("@VERSION@", version)
     client["instance.cfg"] = cfg.encode()

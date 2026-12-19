@@ -19,6 +19,20 @@ class PackSourcesTest(unittest.TestCase):
     def setUpClass(cls):
         cls.sources = pack.tracked_sources()
 
+    def test_menu_and_loading_assets_are_tracked(self):
+        menu = json.loads(self.sources["config/CustomMainMenu/mainmenu.json"])
+        self.assertNotIn("refresh", menu["buttons"])
+        self.assertEqual(menu["other"]["splash-text"]["alignment"], "emblem")
+        self.assertTrue(self.sources["config/txloader/load/iis/splashes.txt"])
+        self.assertTrue(self.sources["config/BetterLoadingScreen/tips/iis.txt"])
+        slides = menu["other"]["background"]["slideshow"]["images"]
+        self.assertEqual(len(set(slides)), 7)
+        cfg = self.sources["config/BetterLoadingScreen/betterloadingscreen.cfg"].decode()
+        loading = set(re.findall(r"iis:orbit/loading/\w+\.png", cfg))
+        self.assertEqual(len(loading), 6)
+        for path in loading.union(re.findall(r"iis:orbit/[\w/]+\.png", json.dumps(menu))):
+            self.assertIn(path.replace("iis:", "config/txloader/load/iis/"), self.sources)
+
     def test_menu_reads_stable_release_and_bundled_version(self):
         texts = json.loads(self.sources["config/CustomMainMenu/mainmenu.json"])["texts"]
         self.assertEqual(texts["current-version"]["text"], "file:iis:version.txt")
@@ -64,8 +78,8 @@ class PackSourcesTest(unittest.TestCase):
         self.assertIn("config/txloader/load/minecraft/sounds/random/click.ogg", self.sources)
         events = json.loads(self.sources["config/txloader/load/minecraft/sounds.json"])
         for event, replace, names in [
-            ("music.menu", True, ["two_stars", "through_the_stars", "people", "to_the_edge_and_beyond", "quasar", "song", "absolute_zero"]),
-            ("music.game", False, ["flora"]),
+            ("music.menu", True, ["two_stars", "through_the_stars", "people", "to_the_edge_and_beyond", "song", "absolute_zero"]),
+            ("music.game", False, ["flora", "quasar"]),
         ]:
             entry = events[event]
             self.assertEqual(entry["category"], "music")
