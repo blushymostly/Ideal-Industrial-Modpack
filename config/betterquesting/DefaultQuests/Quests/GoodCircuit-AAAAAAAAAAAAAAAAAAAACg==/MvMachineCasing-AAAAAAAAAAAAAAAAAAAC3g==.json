@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The frame for MV machines\n\n[note]Next on this path — MV Machine Hull.[/note]",
+      "desc:8": "Set the assembler to circuit 8 and supply eight aluminium plates. The casing still needs wiring to become a machine hull. Reserve the cables before making a batch.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

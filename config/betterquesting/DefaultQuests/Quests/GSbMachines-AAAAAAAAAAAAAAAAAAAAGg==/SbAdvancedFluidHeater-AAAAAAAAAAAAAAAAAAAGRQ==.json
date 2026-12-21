@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Heat fluid before the next reaction. Keep hot and cold streams in separate pipes.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "With circuit 1 the heater turns 6 mB of water into 960 mB of steam at 30 EU/t. Size the outlet for steam volume, which is 160 times the water input.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

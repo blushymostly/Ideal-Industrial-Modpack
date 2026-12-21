@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the machine tooltip before placing it. Magical generators use different energy sources and conventional fuel will not help here.",
+      "desc:8": "The magic fuel list includes experience bottles, Eyes of Ender and ghast tears. One ghast tear has five times the fuel value of a bottle. Filter the supply so the converter cannot spend your stock of portal materials.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Fill cells from a tank or drain them back into a fluid line. Leave room for the empty containers in a closed loop.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "The same canner fills and empties cells. Keep full and empty cells on separate routes. Iron plasma needs 144 mB per cell, while oxygen plasma needs 1,000 mB.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

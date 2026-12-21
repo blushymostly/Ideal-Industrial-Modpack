@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Analog for tin wire, but with larger energy losing.\n\n[note]Next on this path — Lead Cable.[/note]",
+      "desc:8": "Analog for tin wire, but with larger energy losing.\n\n[note]Wiremill · 1 × Lead rod + circuit 1 → 1 × Lead 1x wire (4 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

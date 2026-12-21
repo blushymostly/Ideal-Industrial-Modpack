@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 4 in the MV distillery with 500 mB of wood tar per cycle. Collect 50 mB of toluene each time. The same setup on circuit 2 produces phenol, so empty the output before switching.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Use circuit 4 in the MV distillery with 500 mB of wood tar per cycle. Collect 50 mB of toluene each time. The same setup on circuit 2 produces phenol, so empty the output before switching.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

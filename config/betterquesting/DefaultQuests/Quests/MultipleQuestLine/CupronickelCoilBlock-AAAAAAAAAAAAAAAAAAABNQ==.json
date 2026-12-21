@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "These blocks are designed to be a source of heat for blast furnaces in order to smelt metals and alloys. You need to craft 16 coils for one blast furnace. Also these coils can be used to build a pyrolyse oven.",
+      "desc:8": "Build two rings of eight coils around a hollow centre. The 16 cupronickel coils provide enough heat for aluminium at 1,700 K. When you replace them with hotter coils, save the old set for a pyrolyse oven.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

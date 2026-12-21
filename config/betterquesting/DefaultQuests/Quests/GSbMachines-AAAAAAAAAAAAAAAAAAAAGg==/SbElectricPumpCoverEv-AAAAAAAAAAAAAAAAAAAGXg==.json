@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Place the pump above fluid and supply mining pipes. Connect the output to a tank to watch the filling rate.",
+      "desc:8": "Mount the pump on the face next to a pipe or tank. Select export to drain the machine or import to fill it. If fluid stays put, check that the adjacent face accepts the selected direction.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

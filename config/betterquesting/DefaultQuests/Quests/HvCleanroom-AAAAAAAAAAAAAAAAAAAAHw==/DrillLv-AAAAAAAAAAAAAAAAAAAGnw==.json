@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Now, when you have stainless steel, you may craft your first electric mining tool - a drill. To complete this quest you may craft any LV tier drill with any drill tip and with any lv battery (sodium/cadmium/lithium)",
+      "desc:8": "Pick the drill tip for the material you want to mine. The LV battery sets how long you can work between charges. Compare sodium, cadmium and lithium capacity before committing the battery to a tool.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

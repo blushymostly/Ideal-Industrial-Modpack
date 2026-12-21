@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Mix alloy dust. Check ingredient ratios and the circuit number before filling the hoppers with whole stacks.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "Circuit 1 mixes three copper dust and one tin dust into four bronze dust. For IC2 biomass use bio chaff and a bucket of water instead. Drain the fluid output before changing recipes.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Crush ore before smelting it. Compare raw and washed ore in NEI. Sometimes the byproduct is the real prize.\n\n[note]The HV input limit is 512 EU per packet.[/note]",
+      "desc:8": "Crush ore before smelting it. Compare the byproducts from crushing immediately with those from washing first. Send excess dust to a separate buffer so a full drawer cannot stop the line.\n\n[note]HV · 512 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

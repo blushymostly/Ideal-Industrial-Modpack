@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Turn ingots into rods. Collect the shavings from the second slot and send them back to the smelter.\n\n[note]The EV input limit is 2048 EU per packet.[/note]",
+      "desc:8": "Turn a tin bolt into a screw at 4 EU/t. A cutter supplies four bolts per tin rod, so allow four lathe cycles per cutting operation.\n\n[note]EV · 2048 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

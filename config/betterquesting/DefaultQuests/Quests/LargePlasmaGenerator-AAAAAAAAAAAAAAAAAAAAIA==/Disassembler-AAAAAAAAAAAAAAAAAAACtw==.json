@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You have to craft an any tier Disassembler (LV - IV) to complete this quest. Note that an IV tier Disassembler may disassemble tools and machines with 100% efficiency. Also each new tier has more efficient and may give you a stemcells with higher chance. But if you want you may use even LV tier.",
+      "desc:8": "Test a spare device first. Check which components you actually recover before dismantling the rest. Save rare recovered parts separately so they do not feed straight back into the same assembly line.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

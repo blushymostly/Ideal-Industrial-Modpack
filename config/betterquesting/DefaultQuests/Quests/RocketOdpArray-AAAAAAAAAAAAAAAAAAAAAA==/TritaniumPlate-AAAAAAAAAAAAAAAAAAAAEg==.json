@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can be created from molten titanium and molten duranium in a tier 2 fusion reactor.\n\n[note]Next on this path — Heavy Duty Alloy Ingot T3, Wetware Mainframe.[/note]",
+      "desc:8": "Can be created from molten titanium and molten duranium in a tier 2 fusion reactor.\n\n[note]Bending machine · 1 × Tritanium ingot + circuit 1 → 1 × Tritanium plate (24 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,19 +17,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use the quartz tank to buffer a batch before filling cells. A single pentlandite reaction yields enough nickel sulfate solution for two GregTech cells. Take one for the quest and leave the other on the line.",
+      "desc:8": "One pentlandite reaction yields enough nickel sulfate solution for two GregTech cells. Use a quartz tank to split the batch without tying up the reactor output.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "extracells:certustank",
-        "tag:10": {
-          "tileEntity:10": {
-            "Amount:3": 1,
-            "FluidName:8": "nitrogendioxide"
-          }
-        }
+        "id:8": "ae2fc:certus_quartz_tank"
       },
       "isMain:1": 0,
       "isSilent:1": 0,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of Combustion Engine (multiblock)\n\n[note]Next on this path — Titanium Gear box Casing, Large HP Steam Turbine.[/note]",
+      "desc:8": "Set aside titanium for the gearbox before making the turbine casing. The alloy smelter uses eight ingots per gear. Casting 576 mB of molten titanium in a gear mold uses only four ingots’ worth.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a hammer / forge hammer to make a tin plate.\n\n[note]Next on this path — Tin Rotor, Tin Electron Tube, 1x Tin Wire.[/note]",
+      "desc:8": "Use a hammer / forge hammer to make a tin plate.\n\n[note]Bending machine · 1 × Tin ingot + circuit 1 → 1 × Tin plate (24 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

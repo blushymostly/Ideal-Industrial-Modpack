@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Turn boiler steam into electricity. Compare the turbine demand with boiler output and pipe throughput.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Connect the output to a LV cable. Compare the boiler output with the steam pipe limit in the same units. If the boiler is full while the turbine stalls, check the narrowest section of pipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

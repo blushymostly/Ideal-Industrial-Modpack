@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Multiblock generator. Require any turbine (rotor) and optimal steam flow to work with max efficiently.",
+      "desc:8": "Choose a rotor by the steam flow your boilers can sustain. Compare its optimal flow with the narrowest pipe on the route. A buffer tank can hide a shortfall at startup, so watch its level after the turbine spins up.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Lens colour selects the operation. Store lenses by the engraver and swap them when changing wafers.\n\n[note]The EV input limit is 2048 EU per packet.[/note]",
+      "desc:8": "The lens selects the engraving operation. Leave one colour installed for a dedicated line and send only the workpiece. Check the wafer and the lens if the engraver stalls.\n\n[note]EV · 2048 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

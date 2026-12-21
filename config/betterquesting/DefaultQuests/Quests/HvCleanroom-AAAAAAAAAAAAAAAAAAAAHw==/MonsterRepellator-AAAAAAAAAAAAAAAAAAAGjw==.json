@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This machine can work even without energy, but within a low range. By default it prevents monsters from spawning in 16 blocks range. But if you connect it to a source of energy, the range will be increased to 64 blocks. Energy consuming is 4 eu/t for LV tier, and each next tier it will be four times higher (16, 64, 256 and etc). To complete the quest, you have to craft a Repellator of LV - IV tier. A screwdriver can change the working mode.",
+      "desc:8": "Use a screwdriver to change the operating mode. Check the edge of the protected area after connecting power and again after disconnecting it. The unpowered range is much smaller.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

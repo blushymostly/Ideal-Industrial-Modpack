@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine it with any storage component to get the crafting storage. Then connect it to your ME network. Without this block(s) you can't order items to autocraft them.",
+      "desc:8": "A crafting CPU keeps track of a job until all its outputs return. Combine a crafting unit with a storage component to make crafting storage. Start with that block connected to the network and request a small batch before expanding the CPU.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the gas fuel list. A buffer between your chemical line and turbine bridges pauses between reactions.",
+      "desc:8": "Compare hydrogen and ethane in the gas fuel list. Ethane supplies more energy per bucket. Keep a buffer between the reactor and the MV turbine so the power line stays live between batches.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

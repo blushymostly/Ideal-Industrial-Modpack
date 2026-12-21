@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine two metals in the right ratio. For cast parts one input holds a reusable mold.\n\n[note]The LuV input limit is 32768 EU per packet.[/note]",
+      "desc:8": "One iron ingot and one tin ingot yield two tin alloy ingots at 15 EU/t. For casting, leave the mold in the second slot and feed metal into the first.\n\n[note]LuV · 32768 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

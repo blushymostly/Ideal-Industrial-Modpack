@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Save some sticky resin and compare rubber yields with ordinary processing. You will need the rubber for cable insulation.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "Extract a brick block to recover four individual bricks. This saves a trip for clay when a building project leaves you with blocks but a machine needs loose bricks.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

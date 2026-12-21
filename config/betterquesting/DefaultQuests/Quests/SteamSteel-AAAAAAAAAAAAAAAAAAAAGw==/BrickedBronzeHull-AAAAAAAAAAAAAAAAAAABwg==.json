@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine brick blocks and bronze plates with a hammer. Keep a few spare hulls at your workbench, since several early steam machines share this base.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Combine brick blocks and bronze plates with a hammer. Keep a few spare hulls at your workbench, since several early steam machines share this base.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

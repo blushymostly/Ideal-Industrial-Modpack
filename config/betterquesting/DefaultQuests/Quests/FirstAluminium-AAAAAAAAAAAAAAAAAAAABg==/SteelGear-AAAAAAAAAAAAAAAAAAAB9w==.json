@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This is a part of some machines.\n\n[note]Next on this path — Basic Combustion Generator, Wrench (from build craft), Large Steam Turbine.[/note]",
+      "desc:8": "The alloy smelter takes eight steel ingots and a reusable gear mold. Once you can melt steel, move the mold to the fluid solidifier. Each gear then costs 576 mB, equivalent to four ingots.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

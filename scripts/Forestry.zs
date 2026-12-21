@@ -13,7 +13,7 @@ import mods.gregtech.FluidExtractor;
 
 # Aliases
 var analyzer = <Forestry:core>;
-var bcTank = <extracells:certustank>;
+var bcTank = <ae2fc:certus_quartz_tank>;
 var blockGlass = <ore:blockGlass>;
 var bogEarth = <Forestry:soil:1>;
 var book = <minecraft:book>;

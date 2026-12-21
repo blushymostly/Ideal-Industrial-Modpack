@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Look up the data you can obtain from a sample. Supply the recording medium shown in the recipe and save the result for the next machine.\n\n[note]The EV input limit is 2048 EU per packet.[/note]",
+      "desc:8": "Choose the intended use of the scan before loading the sample. Check which recording medium the recipe expects and keep completed media apart from blanks so the next scan has a free destination.\n\n[note]EV · 2048 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

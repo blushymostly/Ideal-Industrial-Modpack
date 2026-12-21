@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Build a stone generator. Place water and lava against different faces and leave the item output accessible.\n\n[note]The HV input limit is 512 EU per packet.[/note]",
+      "desc:8": "Place water and lava against different faces and keep the output accessible. Test the layout with a chest before connecting it to a hammer. The hammer can turn gravel into sand for glass production.\n\n[note]HV · 512 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

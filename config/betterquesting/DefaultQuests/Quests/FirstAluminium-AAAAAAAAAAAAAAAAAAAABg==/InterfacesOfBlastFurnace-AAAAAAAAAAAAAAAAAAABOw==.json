@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A large crafting multitask. The task list is below. All crafted blocks will be used to build a Blast Furnace.",
+      "desc:8": "Feed dust through the input bus and collect ingots from the output bus. Leave the exhaust face of the muffler clear. Connect both LV energy hatches before starting the first aluminium run. One unpowered hatch can leave you short of the required 120 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

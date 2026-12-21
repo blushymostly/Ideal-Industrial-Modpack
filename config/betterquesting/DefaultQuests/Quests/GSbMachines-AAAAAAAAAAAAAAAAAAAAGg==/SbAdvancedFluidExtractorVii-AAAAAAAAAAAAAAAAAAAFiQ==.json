@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Melt metal and send it to a solidifier. A standard ingot yields 144 L so you can calculate the amount for a casting.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "One carbon dust yields 144 mB of molten carbon at 120 EU/t. Each oxygen plasma run draws 125 mB, leaving 19 mB for the next cycle.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

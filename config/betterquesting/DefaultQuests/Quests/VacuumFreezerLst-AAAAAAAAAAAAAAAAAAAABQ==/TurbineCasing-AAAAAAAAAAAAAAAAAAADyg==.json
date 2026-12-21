@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of turbine.\n\n[note]Next on this path — Stainles Steel Turbine Casing, Large Steam Turbine, Titanium Turbine Casing.[/note]",
+      "desc:8": "Combine six magnalium plates with a blue steel frame in the assembler. This base casing is shared by several turbine designs. Add the outer plates only after choosing the turbine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

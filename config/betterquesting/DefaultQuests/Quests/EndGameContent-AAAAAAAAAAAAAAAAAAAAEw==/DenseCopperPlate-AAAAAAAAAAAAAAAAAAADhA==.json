@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "...from 9 ingots (or plates)\n\n[note]Next on this path — Heat-Capacity Reactor Plating.[/note]",
+      "desc:8": "...from 9 ingots (or plates)\n\n[note]Bending machine · 9 × Copper ingot + circuit 9 → 1 × Copper dense plate (96 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

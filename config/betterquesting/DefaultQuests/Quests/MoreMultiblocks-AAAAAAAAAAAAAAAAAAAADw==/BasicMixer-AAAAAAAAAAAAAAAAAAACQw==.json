@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This machine looks simple. But in fact it may do a lot of useful things. For example: concrete, industrial biomass, drilling fluid and some other things.",
+      "desc:8": "Start with bronze. Circuit 1 turns three copper dust and one tin dust into four bronze dust at 7 EU/t. For IC2 biomass, remove the circuit and supply bio chaff and 1,000 mB of water. The product goes into the output tank.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

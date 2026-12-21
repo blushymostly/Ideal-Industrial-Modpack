@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Smelt an aluminium dust in the EBF at 1,700 K and 120 EU/t for 85 seconds. Check your power supply before starting the run.\n\nTurn the first ingots into MV machine casings. An engraver and cutter of this tier unlock ILC and RAM chips.",
+      "desc:8": "The first aluminium ingot takes 85 seconds at 120 EU/t and 1,700 K. That is 204,000 EU before cable losses. If the furnace stops midway, check sustained power at the hatches before adding more dust.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

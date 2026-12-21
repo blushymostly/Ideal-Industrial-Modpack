@@ -21,13 +21,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put quartz glass and a block mold in the alloy smelter. Use the tank to accumulate small batches, then transfer the required fluid to the cell shown in the quest.",
+      "desc:8": "Use eight quartz glass blocks and a reusable block mold in the alloy smelter for a 32-bucket tank. Reserve some tanks for Forestry machines and ME fluid storage components.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "extracells:certustank"
+        "id:8": "ae2fc:certus_quartz_tank"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -88,7 +88,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "extracells:certustank"
+          "id:8": "ae2fc:certus_quartz_tank"
         }
       },
       "taskID:8": "bq_standard:retrieval"

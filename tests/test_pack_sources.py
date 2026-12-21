@@ -439,8 +439,120 @@ class PackSourcesTest(unittest.TestCase):
                 self.assertTrue(translations.get(key, "").strip(), key)
                 self.assertTrue(props[field + ":8"].strip(), path)
                 self.assertFalse(props[field + ":8"].startswith("bq.quest"), path)
+                if kind == "quest" and field == "desc":
+                    for text in (props["desc:8"], translations[key]):
+                        for redundant in (
+                            "Take the result from the crafting grid yourself",
+                            "Keep one full cell of the type shown in the task",
+                            "Заберите результат крафта с верстака сами",
+                            "Положите в инвентарь одну полную капсулу, как на значке задания",
+                        ):
+                            self.assertNotIn(redundant, text, path)
 
         self.assertEqual(set(order), chapters)
-        self.assertGreaterEqual(len(chapters), 36)
-        self.assertGreaterEqual(len(quests), 1953)
+        self.assertGreaterEqual(len(chapters), 34)
+        self.assertEqual(names.count("Applied Energistics 2"), 1)
+        self.assertGreaterEqual(len(quests), 2067)
         self.assertFalse(references - quests, references - quests)
+
+    def test_ae2fc_storage_progression(self):
+        script = self.sources["scripts/AE2Storage.zs"].decode("utf-8-sig")
+        lines = set(script.splitlines())
+        for i in range(8):
+            k = 4**i
+            part = f"FluidSComponent{k}K"
+            self.assertIn(f"val {part} = <ae2fc:fluid_part:{i}>;", lines)
+            self.assertIn(f"recipes.remove({part});", lines)
+            self.assertIn(f"recipes.addShapedMirrored({part}, [", lines)
+            routes = [s for s in lines if s.startswith(f"Assembler.addRecipe({part},")]
+            self.assertEqual(sum(s.endswith("null, 180, 1920);") for s in routes), 1)
+            fast = [s for s in routes if s.endswith("mEuropuim * 36, 30, 30720);")]
+            self.assertEqual(len(fast), int(i >= 2))
+            if i == 2:
+                self.assertIn("[RAMchip*32, <ore:dyeBlue>*32, SoCchip]", fast[0])
+            elif i > 2:
+                chip = "SoCchip" if i == 3 else "ASoCchip"
+                self.assertIn(f"FluidSComponent{k//4}K*3, {chip}]", fast[0])
+            for prefix, offset in (("", 0), ("multi_", 2)):
+                cell = f"<ae2fc:{prefix}fluid_storage{k}>"
+                housing = f"<ae2fc:fluid_storage_housing:{offset + int(k >= 256)}>"
+                self.assertIn(f"recipes.remove({cell});", lines)
+                self.assertIn(f"recipes.addShapeless({cell}, [{part}, {housing}]);", lines)
+        self.assertNotRegex(script, r"Assembler\.addRecipe\([^\n]*extracells:")
+        self.assertIn("val FluidTank = <ae2fc:certus_quartz_tank>;", lines)
+        forestry = self.sources["scripts/Forestry.zs"].decode("utf-8-sig")
+        self.assertIn("var bcTank = <ae2fc:certus_quartz_tank>;", forestry)
+        self.assertNotIn("<extracells:certustank>", forestry)
+
+    def test_ae2fc_quest_targets(self):
+        expected = {100: "ae2fc:fluid_interface", 2117: "ae2fc:part_fluid_interface",
+                    190: "ae2fc:certus_quartz_tank"}
+        for path, data in self.sources.items():
+            if not path.startswith("config/betterquesting/DefaultQuests/Quests/") or not path.endswith(".json"):
+                continue
+            q = json.loads(data)
+            number = q["questIDLow:4"]
+            if number in expected:
+                item = expected.pop(number)
+                self.assertEqual(q["properties:10"]["betterquesting:10"]["icon:10"]["id:8"], item)
+                self.assertEqual(q["tasks:9"]["0:10"]["requiredItems:9"]["0:10"]["id:8"], item)
+        self.assertFalse(expected)
+
+    def test_ae2_terminal_tools(self):
+        script = self.sources["scripts/AE2.zs"].decode("utf-8-sig")
+        self.assertIn("var SHammer = <ore:craftingToolSoftMallet>;", script)
+        self.assertNotIn("<ore:craftingToolSoftHammer>", script)
+        for terminal in ("CraftingTerminal", "InterfaceTerminal", "PatternTerminal"):
+            recipe = script.split(f"recipes.addShaped({terminal}, [", 1)[1].split("]);", 1)[0]
+            self.assertIn("[Screwdriver, Terminal, SHammer]", recipe)
+
+    def test_ae2_advanced_storage_routes(self):
+        script = self.sources["scripts/AE2Storage.zs"].decode("utf-8-sig")
+        lines = {line.strip() for line in script.splitlines()}
+        self.assertIn("val UAdvStorageHousing = <appliedenergistics2:item.ItemMultiMaterial:61>;", lines)
+        self.assertEqual(script.count("recipes.addShapedMirrored(UAdvStorageHousing,"), 2)
+        previous = "StorageComponent64K"
+        for i, circuit in enumerate(("DataCircuit", "DataControlCircuit", "EFlow", "DataOrb")):
+            k = 256 * 4**i
+            component = f"StorageComponent{k}K"
+            cell = f"<appliedenergistics2:item.ItemAdvancedStorageCell.{k}k>"
+            for line in (
+                f"val {component} = <appliedenergistics2:item.ItemMultiMaterial:{57+i}>;",
+                f"recipes.remove({component});",
+                f"recipes.remove({cell});",
+                f"recipes.addShapeless({cell}, [{component}, UAdvStorageHousing]);",
+                f"recipes.addShapedMirrored({component}, [",
+                f"Assembler.addRecipe({component}, [{circuit}*3, {previous}*4, DiamondCircuit], null, 180, 1920);",
+                f"Assembler.addRecipe({component}, [{circuit}*3, {previous}*3, ASoCchip], mEuropuim * 36, 30, 30720);",
+            ):
+                self.assertIn(line, lines)
+            previous = component
+
+    def test_ae2_chapter(self):
+        root = "config/betterquesting/DefaultQuests/"
+        quests, nodes = {}, {}
+        for path, data in self.sources.items():
+            if not path.endswith(".json") or path.endswith("/QuestLine.json"):
+                continue
+            if path.startswith(root + "Quests/"):
+                row = json.loads(data)
+                quests[row["questIDLow:4"]] = row
+            elif path.startswith(root + "QuestLines/AdvancedMeNetwork-"):
+                row = json.loads(data)
+                nodes[row["questIDLow:4"]] = row
+        self.assertTrue({81, 822, 988, 1128, 1137, 1796, 2161, 2162, 2163} <= nodes.keys())
+        occupied = set()
+        titles = set()
+        for number, node in nodes.items():
+            titles.add(quests[number]["properties:10"]["betterquesting:10"]["name:8"])
+            x, y = node["x:3"], node["y:3"]
+            for dx in range(node["sizeX:3"]):
+                for dy in range(node["sizeY:3"]):
+                    point = (x + dx, y + dy)
+                    self.assertNotIn(point, occupied, number)
+                    occupied.add(point)
+        for k in (1, 4, 16, 64, 256, 1024, 4096, 16384):
+            for kind in ("Fluid Component", "Fluid Storage Cell", "Crafting Storage"):
+                self.assertIn(f"{k}k {kind}", titles)
+        for multiplier in (4, 16, 64, 256, 1024, 4096):
+            self.assertIn(f"Co-Processing x{multiplier}", titles)

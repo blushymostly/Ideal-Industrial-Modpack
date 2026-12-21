@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use HV (or better) assembling machine to make a turbine (rotor) from 8 any blades and long titanium rod.",
+      "desc:8": "Set aside eight matching blades and one long titanium rod for the HV assembler. Compare rotor efficiency and optimal flow before committing the blades. A larger flow requirement only helps if the fuel line can keep up.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

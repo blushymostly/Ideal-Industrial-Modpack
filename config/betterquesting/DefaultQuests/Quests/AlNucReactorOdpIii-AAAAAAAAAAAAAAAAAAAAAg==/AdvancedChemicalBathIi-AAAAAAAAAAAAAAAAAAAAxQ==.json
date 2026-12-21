@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An HV tier Chemical Bath.\n\n[note]Next on this path — Quantum Eye.[/note]",
+      "desc:8": "To make a quantum eye, supply an Eye of Ender and 250 mB of radon. This recipe draws 384 EU/t, above the MV limit. A litre of radon covers four runs.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a wiremill to make it.\n\n[note]Next on this path — Transistor.[/note]",
+      "desc:8": "Use a wiremill to make it.\n\n[note]Wiremill · 1 × Tin rod + circuit 3 → 4 × Tin fine wire (4 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

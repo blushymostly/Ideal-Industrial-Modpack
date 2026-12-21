@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an extruder and a rod shape.\n\n[note]Next on this path — Electric Motor (EV), Titanium Frame Box, Long Titanium Rod.[/note]",
+      "desc:8": "Use an extruder and a rod shape.\n\n[note]Lathe · 1 × Titanium ingot → 1 × Titanium rod + 2 × Titanium small dust pile (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

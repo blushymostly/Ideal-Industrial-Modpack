@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Build the turbine from an LV hull, two motors, two tin rotors, two medium bronze pipes, a tin cable and your first electronic circuit.\n\nSupply boiler steam and face the electric output toward an LV machine. Place it directly against the output for a first test to avoid cable losses.\n\nStart with a wiremill to make wiring cheaper for every machine that follows.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Build the turbine from an LV hull, two motors, two tin rotors, two medium bronze pipes, a tin cable and your first electronic circuit.\n\nSupply boiler steam and face the electric output toward an LV machine. Place it directly against the output for a first test to avoid cable losses.\n\nStart with a wiremill to make wiring cheaper for every machine that follows.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

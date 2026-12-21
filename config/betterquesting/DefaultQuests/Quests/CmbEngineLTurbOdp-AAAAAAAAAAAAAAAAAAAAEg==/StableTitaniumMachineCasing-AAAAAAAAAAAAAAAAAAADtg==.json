@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of Combustion Engine (multiblock)\n\n[note]Next on this path — Engine Intake Casing, Oil Drilling Rig II, Large Heat Exchanger.[/note]",
+      "desc:8": "Use circuit 1 for the multiblock casing. Each titanium frame takes six matching plates in the assembler. Circuit 8 with eight plates produces a different casing for single machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 2,

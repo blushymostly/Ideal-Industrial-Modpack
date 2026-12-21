@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An EV tier Robot Arm.\n\n[note]Next on this path — Nuclear Reactor, Processing Array, Advanced Circuit Assembling III.[/note]",
+      "desc:8": "Reserve two EV motors and one EV piston per arm. Add two titanium rods, three aluminium cables and a workstation in the assembler with circuit 5. Each run draws 240 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

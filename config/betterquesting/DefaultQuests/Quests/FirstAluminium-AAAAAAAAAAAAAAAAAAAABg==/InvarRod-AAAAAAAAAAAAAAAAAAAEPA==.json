@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use Lathe to make an invar rod from invar ingot\n\n[note]Next on this path — Invar Frame Box.[/note]",
+      "desc:8": "Use Lathe to make an invar rod from invar ingot\n\n[note]Lathe · 1 × Invar ingot → 1 × Invar rod + 2 × Invar small dust pile (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

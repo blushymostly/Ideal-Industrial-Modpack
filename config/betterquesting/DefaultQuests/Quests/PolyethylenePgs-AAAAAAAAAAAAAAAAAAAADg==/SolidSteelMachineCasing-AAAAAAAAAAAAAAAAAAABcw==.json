@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of certain machines.\n\n[note]Next on this path — Implosion Compressor, Oil Drilling Rig.[/note]",
+      "desc:8": "Use circuit 1 for the multiblock casing. Each steel frame takes six matching plates in the assembler. Circuit 8 with eight plates produces a different casing for single machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

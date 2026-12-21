@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An alloy of silver and gold (use an alloy smelter).\n\n[note]Next on this path — Fine Electrum Wire, Electrum Rod, Electrum Foil.[/note]",
+      "desc:8": "An alloy of silver and gold (use an alloy smelter).\n\n[note]Alloy smelter · 1 × Gold dust + 1 × Silver dust → 2 × Electrum ingot (15 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Trade for 1 × HV Machine Hull. Check the coin icon in the task first. [note]This trade spends 2 coins.[/note]",
+      "desc:8": "Trade for 1 × HV Machine Hull. [note]This trade spends 2 coins.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

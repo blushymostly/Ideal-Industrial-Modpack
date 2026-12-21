@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Sure, for scanning you also may use the LV scanner, but the difference in energy is not that great for your current industrial level, yet it will work 2 times faster than an LV tier scanner. Anyway, to complete this quest, you have to craft any scanner with a tier between LV and IV.",
+      "desc:8": "Start with one sample and check the scan time in NEI. For a replication line, label the recorded data by material so you can tell identical storage media apart.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 3 in the electrolyzer with 1,000 mB of water and two empty cells. The hydrogen comes out in both cells and 1,000 mB of oxygen goes to the tank. Circuit 1 puts the oxygen in a cell instead.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Use circuit 3 in the electrolyzer with 1,000 mB of water and two empty cells. The hydrogen comes out in both cells and 1,000 mB of oxygen goes to the tank. Circuit 1 puts the oxygen in a cell instead.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

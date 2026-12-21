@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Prepare in your inventory next items: 1) 16 Aluminium ingots 2) 24 Iron ingots 3) 32 Tin ingots 4) 1 Advanced Wafer These are items you need to create the spaсe station. To do it, just fly up with help of any rocket from any planet. But before you create and visit it, prepare all machines what you need to craft your first Raw Crystal Chip. It is the only one way to craft the first chip if you don't have one yet.",
+      "desc:8": "Before launch, pack sixteen aluminium ingots, twenty-four iron ingots, thirty-two tin ingots and one advanced wafer for the station. Pack the machines and materials for your first raw crystal chip separately so the station construction cannot use them up.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

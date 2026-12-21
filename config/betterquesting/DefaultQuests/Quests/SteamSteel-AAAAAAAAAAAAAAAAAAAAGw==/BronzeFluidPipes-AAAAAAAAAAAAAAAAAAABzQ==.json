@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Compare boiler output and pipe throughput in NEI. Several machines on one pipe share its steam supply.\n\nKeep two medium bronze pipes for an LV turbine and another for the first electric pump.\n\n[note]Craft a medium pipe or have the smaller pipe in your inventory.[/note]",
+      "desc:8": "Compare boiler output and pipe throughput in NEI. Several machines on one pipe share its steam supply.\n\nKeep two medium bronze pipes for an LV turbine and another for the first electric pump.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

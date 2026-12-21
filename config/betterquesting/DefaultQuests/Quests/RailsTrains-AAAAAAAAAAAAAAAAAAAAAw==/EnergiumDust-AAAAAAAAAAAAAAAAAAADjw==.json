@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Ruby and Redstone mix\n\n[note]Next on this path — Energy Crystal.[/note]",
+      "desc:8": "Five redstone and four ruby dust give nine energium dust in the mixer at 120 EU/t. That is one energy crystal batch. For a single pile use tiny piles of both ingredients in the same ratio.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

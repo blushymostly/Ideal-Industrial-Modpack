@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a matter condenser - put the 64k ME storage component in its top slot, then provide them with 256k of any trash items or liquids - it will produce the Singularity for you.",
+      "desc:8": "Fit a 64k storage component in the condenser and select singularity mode. Route surplus inexpensive material here. Check the mode before enabling input or the material may simply be voided.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

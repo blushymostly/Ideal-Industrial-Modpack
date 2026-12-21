@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Turn spare energy into matter. Compare a cycle with and without amplifier before committing to a continuous power draw.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "The mass fabricator can consume amplifier as well as energy. Compare the two recipes before wiring it up. A separate buffer for amplifier helps you see when scrap production is falling behind.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

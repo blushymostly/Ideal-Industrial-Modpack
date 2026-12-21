@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of Pyrolyse oven\n\n[note]Next on this path — Pyrolyse Oven.[/note]",
+      "desc:8": "The assembler makes two casings from six wrought iron plates and one iron frame. Divide the number of missing casings by two and round up before preparing the frames.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

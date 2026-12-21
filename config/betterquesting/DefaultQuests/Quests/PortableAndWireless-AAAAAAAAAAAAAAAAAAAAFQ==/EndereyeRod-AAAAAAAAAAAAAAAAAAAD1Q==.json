@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use endereye on lathe\n\n[note]Next on this path — Wireless Reciver.[/note]",
+      "desc:8": "The lathe turns an Eye of Ender into a rod at 16 EU/t. Leave a second slot for the two small piles of dust and reserve the rod for the wireless receiver.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 64,

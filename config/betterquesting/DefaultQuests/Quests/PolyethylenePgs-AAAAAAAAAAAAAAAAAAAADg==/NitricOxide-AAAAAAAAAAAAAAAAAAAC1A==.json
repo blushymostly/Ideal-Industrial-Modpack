@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "React ammonia with oxygen. Keep the oxygen supply connected to the next reactor too, since NO needs another oxidation step before you can make nitric acid.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "React ammonia with oxygen. Keep the oxygen supply connected to the next reactor too, since NO needs another oxidation step before you can make nitric acid.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

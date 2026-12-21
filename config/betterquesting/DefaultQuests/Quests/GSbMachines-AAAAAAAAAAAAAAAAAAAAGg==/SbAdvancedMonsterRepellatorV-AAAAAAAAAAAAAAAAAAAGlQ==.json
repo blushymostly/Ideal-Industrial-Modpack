@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the range and cover the workshop with it. Keep the lights on as a backup during power cuts.\n\n[note]The LuV input limit is 32768 EU per packet.[/note]",
+      "desc:8": "Use a screwdriver to select the operating mode. Disconnect power briefly to check the smaller fallback radius before relying on the machine to protect an entire workshop.\n\n[note]LuV · 32768 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

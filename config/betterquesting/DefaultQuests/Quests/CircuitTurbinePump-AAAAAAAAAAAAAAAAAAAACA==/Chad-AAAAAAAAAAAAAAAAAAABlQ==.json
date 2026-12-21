@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Grind sugar cane with a mortar at the workbench. Prepare the full batch before shaping paper, since the first circuit needs paper for both tubes and resistors.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Grind sugar cane with a mortar at the workbench. Prepare the full batch before shaping paper, since the first circuit needs paper for both tubes and resistors.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

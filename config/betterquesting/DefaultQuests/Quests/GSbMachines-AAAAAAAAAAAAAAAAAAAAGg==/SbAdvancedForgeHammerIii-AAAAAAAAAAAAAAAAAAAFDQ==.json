@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Let the machine do the hammering. Compare the metal cost per plate with the bender before forging a whole stack.\n\n[note]The EV input limit is 2048 EU per packet.[/note]",
+      "desc:8": "One gravel block becomes one sand block at 15 EU/t. Split the gravel line before the hammer to keep a supply for flint production.\n\n[note]EV · 2048 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

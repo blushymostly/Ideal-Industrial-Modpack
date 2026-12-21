@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Cut copper foil with wire cutters. Two vacuum tubes and a batch of resistors for the first circuit take eight fine wires.\n\nA wiremill set to 3 later makes that many in one cycle from a copper ingot.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Cut copper foil with wire cutters. Two vacuum tubes and a batch of resistors for the first circuit take eight fine wires.\n\nA wiremill set to 3 later makes that many in one cycle from a copper ingot.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Place a tin ring in the center and four plates in the corners. Fit a tin screw, hammer, file and screwdriver into the remaining slots as shown in NEI.\n\nMake three rotors. The turbine needs two and the pump takes the third.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Place a tin ring in the center and four plates in the corners. Fit a tin screw, hammer, file and screwdriver into the remaining slots as shown in NEI.\n\nMake three rotors. The turbine needs two and the pump takes the third.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

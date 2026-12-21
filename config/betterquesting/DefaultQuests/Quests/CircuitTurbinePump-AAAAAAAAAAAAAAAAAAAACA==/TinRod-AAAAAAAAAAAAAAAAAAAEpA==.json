@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a file on tin ingot to create a tin rod.\n\n[note]Next on this path — Tin bolt, Tin Ring.[/note]",
+      "desc:8": "Use a file on tin ingot to create a tin rod.\n\n[note]Lathe · 1 × Tin ingot → 1 × Tin rod + 2 × Tin small dust pile (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

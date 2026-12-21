@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft wood pulp using a workbench recipe from NEI. For later batches, grind logs or planks in the macerator. Eight piles go into one compressed wooden plate.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Craft wood pulp using a workbench recipe from NEI. For later batches, grind logs or planks in the macerator. Eight piles go into one compressed wooden plate.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

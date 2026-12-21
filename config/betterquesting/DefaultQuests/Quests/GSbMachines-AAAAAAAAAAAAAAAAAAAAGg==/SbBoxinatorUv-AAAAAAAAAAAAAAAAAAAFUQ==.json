@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine small dust piles into full dusts at the end of the ore line. Choose a packing pattern that matches the pile size.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "One lead wire and a rubber sheet make an insulated cable at 7 EU/t. Split off bare wire first if you also need it for machine parts.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

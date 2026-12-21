@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Turn scrap into amplifier and pipe it to the mass fabricator. Your recycling line can now save power.\n\n[note]The IV input limit is 8192 EU per packet.[/note]",
+      "desc:8": "Nine scrap or one scrap box give 1 mB of amplifier at 30 EU/t. Feed it into the mass fabricator and keep a small reserve so the next batch starts with amplifier.\n\n[note]IV · 8192 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

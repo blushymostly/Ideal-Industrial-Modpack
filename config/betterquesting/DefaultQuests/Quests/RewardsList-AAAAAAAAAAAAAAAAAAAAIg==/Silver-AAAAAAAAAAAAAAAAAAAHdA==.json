@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Trade for 16 × Silver. Check the coin icon in the task first. [note]This trade spends 1 coin.[/note]",
+      "desc:8": "Trade for 16 × Silver. [note]This trade spends 1 coin.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

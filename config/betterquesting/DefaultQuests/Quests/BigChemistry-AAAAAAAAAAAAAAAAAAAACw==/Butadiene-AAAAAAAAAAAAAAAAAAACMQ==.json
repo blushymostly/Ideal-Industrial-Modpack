@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Reuse the lightly steam-cracked naphtha line from the butene quest. Drain the output and switch the distillery from circuit 5 to 6. Each 1,000 mB gives 150 mB of butadiene, enough for a cell after seven runs.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Reuse the lightly steam-cracked naphtha line from the butene quest. Drain the output and switch the distillery from circuit 5 to 6. Each 1,000 mB gives 150 mB of butadiene, enough for a cell after seven runs.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

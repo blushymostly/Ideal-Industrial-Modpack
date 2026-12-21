@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Send part of the benzene from wood tar distillation to a chemical reactor with chlorine. Check that the selected recipe yields dichlorobenzene.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Send part of the benzene from wood tar distillation to a chemical reactor with chlorine. Check that the selected recipe yields dichlorobenzene.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

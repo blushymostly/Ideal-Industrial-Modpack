@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Place the block into a cutting saw, and then send one of the plates into an HV+ tier lathe.\n\n[note]Next on this path — NAND Memory Chip (Wafer).[/note]",
+      "desc:8": "Place the block into a cutting saw, and then send one of the plates into an HV+ tier lathe.\n\n[note]Lathe · 1 × Ender Pearl plate → 1 × Ender Pearl lens + 1 × Ender Pearl small dust pile (120 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Supply mining pipes and storage for the spoils. Check the depth below the miner before leaving it unattended.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "Measure the depth to bedrock before stocking mining pipes. Put a chest on the output and check how quickly it fills with ordinary stone before leaving the miner unattended.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

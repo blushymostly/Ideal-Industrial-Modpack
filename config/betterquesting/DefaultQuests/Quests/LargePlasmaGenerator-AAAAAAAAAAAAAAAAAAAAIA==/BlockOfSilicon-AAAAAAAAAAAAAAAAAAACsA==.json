@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use compressor to make the block from ingots (as always).\n\n[note]Next on this path — Naquadah Doped Boule.[/note]",
+      "desc:8": "Use compressor to make the block from ingots (as always).\n\n[note]Compressor · 9 × Silicon ingot → 1 × Silicon block (2 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

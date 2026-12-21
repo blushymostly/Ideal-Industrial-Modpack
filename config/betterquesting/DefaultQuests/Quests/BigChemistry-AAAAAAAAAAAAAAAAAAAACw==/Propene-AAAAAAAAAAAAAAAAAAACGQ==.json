@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Distil lightly steam-cracked naphtha on circuit 8. Each bucket gives 200 mB of propene. Five runs fill a cell for the epichlorohydrin line.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Distil lightly steam-cracked naphtha on circuit 8. Each bucket gives 200 mB of propene. Five runs fill a cell for the epichlorohydrin line.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

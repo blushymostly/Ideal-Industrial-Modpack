@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Centrifuge hydrogen in batches of 160 mB. Each cycle gives 40 mB of deuterium, so 4,000 mB of hydrogen fills the first cell. Reserve some deuterium for tritium.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Centrifuge hydrogen in batches of 160 mB. Each cycle gives 40 mB of deuterium, so 4,000 mB of hydrogen fills the first cell. Reserve some deuterium for tritium.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

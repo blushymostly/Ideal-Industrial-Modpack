@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A mix of Aluminium + Iron + Chrome.\n\n[note]Next on this path — Hot Kanthal Ingot.[/note]",
+      "desc:8": "Use circuit 1 in the mixer with one dust each of iron, aluminium and chromium. One batch gives three kanthal dust at 120 EU/t. Save oxygen if you want to speed up the next smelting step.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

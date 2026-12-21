@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It can be used in multblock turbines as consumables. It may be crafted from tungstensteel long rod and any 12 turbine blades.",
+      "desc:8": "The large rotor uses twelve matching blades and a long tungstensteel rod in an assembler at 1,600 EU/t. Compare its optimal flow with your fuel production before replacing a smaller rotor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

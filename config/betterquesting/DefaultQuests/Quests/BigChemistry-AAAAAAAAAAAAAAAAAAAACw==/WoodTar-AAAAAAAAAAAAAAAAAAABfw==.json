@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "On circuit 9, the pyrolyse oven converts 16 logs into 20 charcoal and 1,500 mB of wood tar. Direct the tar to separate distillation runs for phenol, benzene and toluene.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "On circuit 9, the pyrolyse oven converts 16 logs into 20 charcoal and 1,500 mB of wood tar. Direct the tar to separate distillation runs for phenol, benzene and toluene.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

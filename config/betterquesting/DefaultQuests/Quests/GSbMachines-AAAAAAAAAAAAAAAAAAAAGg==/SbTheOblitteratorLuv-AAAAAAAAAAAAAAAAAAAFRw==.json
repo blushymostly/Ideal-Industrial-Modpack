@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Turn excess cobblestone into scrap. Filter the input so valuable parts never reach the recycler.\n\n[note]The LuV input limit is 32768 EU per packet.[/note]",
+      "desc:8": "Feed surplus cobblestone into the recycler after filling your building stock. Collect scrap in batches of nine for the amplifier line.\n\n[note]LuV · 32768 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

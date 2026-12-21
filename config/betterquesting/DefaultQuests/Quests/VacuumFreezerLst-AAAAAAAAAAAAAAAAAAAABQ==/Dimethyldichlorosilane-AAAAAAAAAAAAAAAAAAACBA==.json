@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Feed silicon and chloromethane into an MV or better chemical reactor. Check the gas before connecting the pipe, since chloroform comes from the same starting materials.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Feed silicon and chloromethane into an MV or better chemical reactor. Check the gas before connecting the pipe, since chloroform comes from the same starting materials.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

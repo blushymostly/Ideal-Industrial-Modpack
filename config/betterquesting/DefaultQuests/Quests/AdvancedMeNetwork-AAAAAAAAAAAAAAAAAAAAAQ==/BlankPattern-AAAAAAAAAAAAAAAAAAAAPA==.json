@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may setup a pattern of any recipe to configure autocraft. Even if it doesn't use crafting table and has to be processed by any machine of gregtech.",
+      "desc:8": "For a workbench recipe, encode the grid and put the pattern in an interface next to a molecular assembler. For a furnace, switch to processing mode and record what goes in and what comes back. Try one clay ball and one brick.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

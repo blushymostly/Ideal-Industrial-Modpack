@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Grow crystals from dust in pressurized fluid. Compare the success chance with regular and distilled water.\n\n[note]The ZPM input limit is 131072 EU per packet.[/note]",
+      "desc:8": "Nine energium dust and 288 mB of molten energetic alloy produce an energy crystal at 240 EU/t. The conductive iron route takes twice as much melt and twice as long at base speed.\n\n[note]ZPM · 131072 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

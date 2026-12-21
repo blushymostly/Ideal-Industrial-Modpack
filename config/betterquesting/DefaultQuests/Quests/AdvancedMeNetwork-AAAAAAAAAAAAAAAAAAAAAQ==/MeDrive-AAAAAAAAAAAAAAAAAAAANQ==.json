@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Insert storage cells into the drive and connect a terminal to the same powered network. Open the terminal to deposit items. The drive interface manages the cells themselves.",
+      "desc:8": "An ME chest gives direct access to one cell. A drive holds ten and uses a separate terminal for access. If free bytes remain but a new item is refused, check the type limit.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

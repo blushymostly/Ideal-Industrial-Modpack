@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Shape a blank under pressure. Check NEI to see which input holds the reusable die.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "A gold plate and a reusable logic press yield a printed logic circuit. Leave the press installed and send the printed parts to the processor line.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use press shapes with this machine to get different printed stuffs. To complete this quest you may creaft any tier machine between LV and IV",
+      "desc:8": "Keep reusable presses separate from disposable materials. For printed silicon, pair the silicon press with a silicon plate. For printed logic circuits, switch both the press and the plate to the logic press and gold.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

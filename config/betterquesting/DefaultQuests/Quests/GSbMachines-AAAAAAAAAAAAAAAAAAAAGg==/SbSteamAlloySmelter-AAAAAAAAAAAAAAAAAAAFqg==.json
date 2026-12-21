@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine two metals in the right ratio. For cast parts one input holds a reusable mold.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Combine two metals in the right ratio. For cast parts one input holds a reusable mold.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

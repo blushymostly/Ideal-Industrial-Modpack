@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This casing is used to build the Advanced Processing Array.\n\n[note]Next on this path — Advanced Processing Array.[/note]",
+      "desc:8": "Use circuit 1 for the multiblock casing. Each tungstensteel frame takes six matching plates in the assembler. Circuit 8 with eight plates produces a different casing for single machines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

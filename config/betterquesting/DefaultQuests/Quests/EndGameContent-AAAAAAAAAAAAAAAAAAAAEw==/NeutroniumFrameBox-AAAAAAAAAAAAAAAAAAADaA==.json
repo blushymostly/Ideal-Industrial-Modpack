@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "From rods by wrench or assembler (with circuit #4).\n\n[note]Next on this path — Emitter (UV).[/note]",
+      "desc:8": "From rods by wrench or assembler (with circuit #4).\n\n[note]Assembler · 4 × Neutronium rod + circuit 4 → 1 × Neutronium frame (30720 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

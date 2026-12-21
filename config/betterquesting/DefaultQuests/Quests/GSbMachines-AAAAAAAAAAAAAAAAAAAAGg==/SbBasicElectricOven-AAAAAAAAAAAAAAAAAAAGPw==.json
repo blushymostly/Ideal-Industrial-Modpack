@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Set up a food processing line and check the recipes under the oven tab.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Reserve the oven for food. Link the farm to a buffer first so you can keep part of the harvest raw for planting and send only the surplus for cooking.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

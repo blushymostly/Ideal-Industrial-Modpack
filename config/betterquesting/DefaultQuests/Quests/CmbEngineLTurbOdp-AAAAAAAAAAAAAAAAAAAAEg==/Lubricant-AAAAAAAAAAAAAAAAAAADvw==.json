@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Distil creosote from the coke oven. Compare the cutting machine recipes for water and lubricant in NEI before choosing which fluid to supply for large batches.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Distil creosote from the coke oven. Compare the cutting machine recipes for water and lubricant in NEI before choosing which fluid to supply for large batches.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

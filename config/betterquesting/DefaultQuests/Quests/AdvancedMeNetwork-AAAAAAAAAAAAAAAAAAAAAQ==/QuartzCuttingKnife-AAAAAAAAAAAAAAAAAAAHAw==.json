@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Good way to rename ME interface. New name of renamed ME interface will be visible in ME terminal.",
+      "desc:8": "Name interfaces after the machine and its permanent setup, for example “Bender 9”. The name appears in the interface terminal and distinguishes identical machines on different lines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

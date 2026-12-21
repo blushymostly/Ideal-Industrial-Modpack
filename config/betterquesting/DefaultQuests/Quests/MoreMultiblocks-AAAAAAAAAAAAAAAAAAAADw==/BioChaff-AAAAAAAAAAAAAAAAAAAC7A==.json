@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "What is this and what is for? The answer is next: This is the early tier fuel that may be processed to different energy liquids and gases, witch may be the fuel source for gas turbines and combustion generators. You may get this via grinding most of plants products. Also this is the source of dirt for Forestry Farm Multiblock. Just grind bio chaff again.",
+      "desc:8": "Mix one portion with a bucket of water at 8 EU/t. After 20 seconds you will have a bucket of IC2 industrial biomass. Keep it separate from the Forestry biomass tank feeding your fermenter.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

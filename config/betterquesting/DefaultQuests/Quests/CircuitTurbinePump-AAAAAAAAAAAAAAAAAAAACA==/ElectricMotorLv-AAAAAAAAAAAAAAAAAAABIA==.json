@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Prepare four bare copper wires for the winding and two insulated tin cables for the connections. Put the magnetic rod in the center and arrange the two plain iron rods and cables in the corners as shown in NEI.\n\nBuild two motors for the first turbine. The next pair goes into a conveyor.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Prepare four bare copper wires for the winding and two insulated tin cables for the connections. Put the magnetic rod in the center and arrange the two plain iron rods and cables in the corners as shown in NEI.\n\nBuild two motors for the first turbine. The next pair goes into a conveyor.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

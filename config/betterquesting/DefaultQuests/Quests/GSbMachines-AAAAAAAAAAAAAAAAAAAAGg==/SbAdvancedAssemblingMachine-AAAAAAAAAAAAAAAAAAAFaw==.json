@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Browse assembly recipes for the part and check the circuit setting. A fluid ingredient needs its own supply line.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "Four metal rods and circuit 4 make a frame. Keep the circuit in the assembler and count four rods for each frame in your multiblock.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Main veins (with a lot of aluminium inside): height for search: 50-90 BAUXITE vein (Bauxite, Aluminium, Ilmenite), 10-40 SAPPHIRE vein (Almandine, Pyrope, Sapphire, Green Sapphire). As you now are on LV tier, currently you may pull aluminium as dust only from anuminium ore, supphire dust or green sapphire dust. But there are secondary veins (with a small part of aluminium inside): height for search: 50-60 SALTS vein (Rock Salt, Salt, Lepidolite, Spodumene), 5 - 30 BERILLIUM vein (Beryllium, Emerald, Thorium), 10 - 40 OLIVINE (Bentonite, Magnesite, Olivine, Glauconite). Ores, to get aluminium dust as subproduct, are: Spodumene, Almandine, Emerald, Bentonite, Glauconite.",
+      "desc:8": "Look for aluminium ore in bauxite veins at Y 50–90. Sapphire veins at Y 10–40 offer a second route through sapphire and green sapphire dust. Check the voltage of the exact decomposition recipe before mining a full inventory. An LV electrolyzer can also process four aluminium fluoride dust into one aluminium dust and 3,000 mB of fluorine. Leave room for the gas.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a steam compressor to make the block of iron from 9 iron ingots.\n\n[note]Next on this path — Anvil, Rocket Launch Pad.[/note]",
+      "desc:8": "Use a steam compressor to make the block of iron from 9 iron ingots.\n\n[note]Compressor · 9 × Iron ingot → 1 × Iron block (2 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

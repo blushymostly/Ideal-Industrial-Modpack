@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Steam at last! Supply water, connect a pipe to a consumer and only then add fuel. Give the boiler time to heat up.\n\n[warn]If it runs dry, cut off the water supply and let it cool completely. Water entering a hot, dry boiler causes an explosion.[/warn]\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Steam at last! Supply water, connect a pipe to a consumer and only then add fuel. Give the boiler time to heat up.\n\n[warn]If it runs dry, cut off the water supply and let it cool completely. Water entering a hot, dry boiler causes an explosion.[/warn]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

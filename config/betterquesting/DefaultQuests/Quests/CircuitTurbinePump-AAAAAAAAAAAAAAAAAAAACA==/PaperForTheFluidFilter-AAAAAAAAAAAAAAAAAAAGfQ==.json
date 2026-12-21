@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft an extra sheet for the fluid filter. Keep it apart from the paper you set aside for resistors and vacuum tubes.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Set aside one sheet for the fluid filter before turning the rest into resistors and vacuum tubes.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "If you want to use extruder, you should use the HV tier or better of it.\n\n[note]Next on this path — Electric Motor (IV), Tungstensteel Frame Box, Long Tungstensteel Rod.[/note]",
+      "desc:8": "If you want to use extruder, you should use the HV tier or better of it.\n\n[note]Lathe · 1 × Tungsten Steel ingot → 1 × Tungsten Steel rod + 2 × Tungsten Steel small dust pile (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

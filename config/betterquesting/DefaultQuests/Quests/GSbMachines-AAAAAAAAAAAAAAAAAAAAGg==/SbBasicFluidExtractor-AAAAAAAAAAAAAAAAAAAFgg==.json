@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Melt metal and send it to a solidifier. A standard ingot yields 144 L so you can calculate the amount for a casting.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "A standard metal ingot gives 144 mB of melt. A casting that needs 576 mB takes four such ingots. Drain the last few drops before switching metals.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

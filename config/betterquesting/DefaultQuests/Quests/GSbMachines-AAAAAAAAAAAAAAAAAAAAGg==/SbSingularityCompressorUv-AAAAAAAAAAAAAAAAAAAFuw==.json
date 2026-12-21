@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Compress your first batch of dust. Check the exact input count so leftovers do not block the next recipe.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "Four fired bricks make a brick block. The extractor reverses that recipe, so keep its output away from the compressor input to avoid an endless loop.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

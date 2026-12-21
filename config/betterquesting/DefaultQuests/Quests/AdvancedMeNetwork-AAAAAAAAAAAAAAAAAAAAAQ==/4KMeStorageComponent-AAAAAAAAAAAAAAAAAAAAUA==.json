@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine four 1k components into a 4k component. Choose this upgrade when you need deeper stacks. Extra cells are more useful when you run out of item types.",
+      "desc:8": "Moving from 1k to 4k quadruples the capacity. Fit it into a cell housing for item storage. Keep some components unhoused for the next tier.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Place the pump above fluid and supply mining pipes. Connect the output to a tank to watch the filling rate.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "Place the pump over the pool and supply mining pipes for the descent. Connect a tank close to the outlet. If it fills but the distant machine stays dry, check the transfer pipe first.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

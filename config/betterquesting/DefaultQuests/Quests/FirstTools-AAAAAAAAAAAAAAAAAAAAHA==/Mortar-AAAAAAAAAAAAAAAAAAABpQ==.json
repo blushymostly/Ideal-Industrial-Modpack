@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft a mortar from stone and flint. Try it on sugar cane for paper, then keep it at the workbench for mixing your first bronze dust.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Craft a mortar from stone and flint. Try it on sugar cane for paper, then keep it at the workbench for mixing your first bronze dust.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

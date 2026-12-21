@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Compare the energy cost of your methane recipe with the output of the gas turbine. Leave a branch for chlorine chemistry before feeding the turbine.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Compare the energy cost of your methane recipe with the output of the gas turbine. Leave a branch for chlorine chemistry before feeding the turbine.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

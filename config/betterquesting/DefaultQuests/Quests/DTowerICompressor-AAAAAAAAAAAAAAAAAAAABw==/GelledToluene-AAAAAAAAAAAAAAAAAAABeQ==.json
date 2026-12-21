@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a mold (ball) with a solidifier.\n\n[note]Next on this path — TNT.[/note]",
+      "desc:8": "The fluid solidifier uses the ball mold and 100 mB per piece. For bulk production the chemical reactor combines a bucket of toluene, eight sugar and one plastic dust into sixteen pieces at 192 EU/t.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

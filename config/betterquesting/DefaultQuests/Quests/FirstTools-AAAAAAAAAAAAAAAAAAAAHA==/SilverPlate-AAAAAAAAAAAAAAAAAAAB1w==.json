@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use a forge hammer to craft 2 silver plates from 3 silver ingots.\n\n[note]Next on this path — Simple Solar Boiler, Silver Chest.[/note]",
+      "desc:8": "Use a forge hammer to craft 2 silver plates from 3 silver ingots.\n\n[note]Bending machine · 1 × Silver ingot + circuit 1 → 1 × Silver plate (24 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

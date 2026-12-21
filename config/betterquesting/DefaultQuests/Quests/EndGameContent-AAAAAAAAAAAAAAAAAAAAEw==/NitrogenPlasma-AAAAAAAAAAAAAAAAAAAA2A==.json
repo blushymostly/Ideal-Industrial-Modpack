@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Supply 16 mB of molten beryllium and 375 mB of deuterium per fusion cycle. Reserve 3,000 mB of deuterium for the eight cycles needed to fill a cell.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Supply 16 mB of molten beryllium and 375 mB of deuterium per fusion cycle. Reserve 3,000 mB of deuterium for the eight cycles needed to fill a cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

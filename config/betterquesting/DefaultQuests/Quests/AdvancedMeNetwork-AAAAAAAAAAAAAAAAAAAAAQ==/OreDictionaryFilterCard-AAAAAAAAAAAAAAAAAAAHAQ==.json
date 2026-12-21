@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You can put it to Import, Export, Storage Bus. Allows you to define filters as string expressions. Supports logical operators: AND “&”, OR “|”, NOT “!”. Allows you to operate with OreDict tags and the “*” symbol that replaces any substring. If you set just “*” as a filter value, it allows you to load off all items that ME-system contain via the Export Bus.",
+      "desc:8": "Use dustTiny* to match tiny piles across materials. The asterisk stands for any suffix. Combine conditions with \u0026 (both), OR (either, written as the vertical bar) and ! (exclude). Test a narrow filter before attaching it to bulk storage.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

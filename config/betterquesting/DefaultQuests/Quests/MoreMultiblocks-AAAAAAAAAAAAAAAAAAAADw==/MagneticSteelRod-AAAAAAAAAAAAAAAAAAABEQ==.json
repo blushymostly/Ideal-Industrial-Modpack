@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The only way to obtain it from a regular steel rod is using an Electromagnetic Polarizer.\n\n[note]Next on this path — Electric Motor (MV), Electric Motor (HV).[/note]",
+      "desc:8": "The only way to obtain it from a regular steel rod is using an Electromagnetic Polarizer.\n\n[note]Polarizer · 1 × Steel rod → 1 × Steel Magnetic rod (15 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

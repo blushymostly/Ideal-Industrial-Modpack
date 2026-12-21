@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use assembling machine MV (or better) tier, to craft a turbine rotor from long magnalium rod and any 4 blades.",
+      "desc:8": "Four matching blades and a long magnalium rod make a small rotor in the assembler at 100 EU/t. Check the optimal flow before fitting it. Keep a spare if the turbine powers its own fuel supply.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

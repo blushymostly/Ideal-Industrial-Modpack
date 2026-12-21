@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Gelled Toluene + sulfuric acid.\n\n[note]Next on this path — Explosive.[/note]",
+      "desc:8": "In the chemical reactor, circuit 1 uses four gelled toluene and 250 mB of sulfuric acid per block at 24 EU/t. A batch of sixteen gelled toluene pairs with one bucket of acid.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

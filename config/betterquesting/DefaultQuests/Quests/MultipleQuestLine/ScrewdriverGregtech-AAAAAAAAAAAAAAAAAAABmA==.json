@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Screwdriver is one of useful tools that you will require to setup your base in order to configure automatic resource processing and build production lines. You may choose a certain rule for machines (setting output mode) and covers (adjusting other settings such as flow directions for pumps or flow speed for fluid regulators) by clicking RMB on them while you hold a screwdriver. And one more ability - you may set max fuel capacity of the internal buffer of single block generators lower than it is by default.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Screwdriver is one of useful tools that you will require to setup your base in order to configure automatic resource processing and build production lines. You may choose a certain rule for machines (setting output mode) and covers (adjusting other settings such as flow directions for pumps or flow speed for fluid regulators) by clicking RMB on them while you hold a screwdriver. And one more ability - you may set max fuel capacity of the internal buffer of single block generators lower than it is by default.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

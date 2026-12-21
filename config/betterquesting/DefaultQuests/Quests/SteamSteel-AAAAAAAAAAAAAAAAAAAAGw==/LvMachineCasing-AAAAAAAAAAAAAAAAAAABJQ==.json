@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Craft the steel casing first. Add plates and two tin cables in a separate craft to turn it into a wired LV machine hull.\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Craft the steel casing first. Add plates and two tin cables in a separate craft to turn it into a wired LV machine hull.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

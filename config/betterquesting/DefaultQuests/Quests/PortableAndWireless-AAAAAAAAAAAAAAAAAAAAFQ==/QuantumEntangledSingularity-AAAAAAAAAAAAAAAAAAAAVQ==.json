@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "To make a pair of it, prepare any explosives. Then, drop the singularity and 1 enderpearl (not endereye) dust near (not on top) the explosives block, and make the bang.",
+      "desc:8": "Drop a singularity and ender pearl dust together and detonate AE2 Tiny TNT nearby. Keep the resulting pair together until installation. Singularities from different pairs will not link the chambers.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

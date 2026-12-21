@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A material for an LV emitter or for item pipes. It is an alloy of zinc(1) and copper(3).\n\n[note]Next on this path — Brass Item Pipe, Blue Steel Dust, Brass Rod.[/note]",
+      "desc:8": "A material for an LV emitter or for item pipes. It is an alloy of zinc(1) and copper(3).\n\n[note]Alloy smelter · 3 × Copper dust + 1 × Zinc dust → 4 × Brass ingot (15 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

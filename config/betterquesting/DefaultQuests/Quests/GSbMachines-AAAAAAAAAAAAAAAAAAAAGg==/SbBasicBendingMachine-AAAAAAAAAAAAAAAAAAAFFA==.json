@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Roll a single ingot into a plate. Check the programmed circuit number because it selects the shape and thickness.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Circuit 1 turns one iron ingot into a plate at 24 EU/t. Keep a dedicated bender on this setting if your assembler regularly runs out of plates.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

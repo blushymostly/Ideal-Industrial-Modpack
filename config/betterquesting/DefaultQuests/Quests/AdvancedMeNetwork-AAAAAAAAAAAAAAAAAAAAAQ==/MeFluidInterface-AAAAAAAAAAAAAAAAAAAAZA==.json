@@ -17,18 +17,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A regular interface + any blue dye. This block is a kind of a connector between an ME network and outside world. But unlike a regular ME interface, it can work with fluids. So, you may pour any liquid into this block, and if it is connected to an ME chest or drive with fluid storage components with enough free space, the liquids will be stored in there...",
+      "desc:8": "Combine an ME interface with blue dye to make a dual interface. Place it at the machine output and check that the network has room for both items and fluids.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "extracells:ecbaseblock"
+        "id:8": "ae2fc:fluid_interface"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "ME Fluid Interface",
+      "name:8": "ME Dual Interface",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -84,7 +84,7 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "extracells:ecbaseblock"
+          "id:8": "ae2fc:fluid_interface"
         }
       },
       "taskID:8": "bq_standard:retrieval"

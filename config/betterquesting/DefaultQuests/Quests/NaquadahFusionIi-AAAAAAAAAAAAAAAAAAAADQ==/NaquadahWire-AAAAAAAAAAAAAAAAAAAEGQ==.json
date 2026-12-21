@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use wiremill on ingot.\n\n[note]Next on this path — Naquadah coil Block, Naquadah Cable.[/note]",
+      "desc:8": "Use wiremill on ingot.\n\n[note]Wiremill · 1 × Naquadah rod + circuit 1 → 1 × Naquadah 1x wire (4 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Do you have some iron ingots? Actually, you may use bronze, but that would be a bit expensive. Anyway, it is time to craft a saw. Two plates, a file and a hammer to craft the saw blade, then just add a stick to it in order to get a tool fully ready for use. A saw will help you to obtain planks from wood blocks as well as sticks from planks with increased efficiency. But more importantly, you may create two plates of stone from a stone block. They are required to make paper from chad (and chad from sugar canes).\n\n[note]Take the result from the crafting grid yourself. Picking up a finished item does not count.[/note]",
+      "desc:8": "Do you have some iron ingots? Actually, you may use bronze, but that would be a bit expensive. Anyway, it is time to craft a saw. Two plates, a file and a hammer to craft the saw blade, then just add a stick to it in order to get a tool fully ready for use. A saw will help you to obtain planks from wood blocks as well as sticks from planks with increased efficiency. But more importantly, you may create two plates of stone from a stone block. They are required to make paper from chad (and chad from sugar canes).",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

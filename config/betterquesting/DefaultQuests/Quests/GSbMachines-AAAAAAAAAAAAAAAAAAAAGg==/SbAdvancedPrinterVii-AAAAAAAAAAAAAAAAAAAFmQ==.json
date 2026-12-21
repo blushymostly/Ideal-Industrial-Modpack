@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Prepare the blank and the dye for your copy. Check the recipe before filling the tank so you do not have to drain the ink.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "Paperboard and 36 mB of squid ink give a punch card at 2 EU/t. Set aside 144 mB for four cards and empty the ink tank before changing colours.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

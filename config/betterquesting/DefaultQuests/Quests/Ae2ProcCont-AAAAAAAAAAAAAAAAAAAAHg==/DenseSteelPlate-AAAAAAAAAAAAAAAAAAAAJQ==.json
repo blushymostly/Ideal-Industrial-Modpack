@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may create it from 9 steel ingots.\n\n[note]Next on this path — Inscriber Engineering Press, Inscriber Calculation Press, Inscriber Silicon Press.[/note]",
+      "desc:8": "You may create it from 9 steel ingots.\n\n[note]Bending machine · 9 × Steel ingot + circuit 9 → 1 × Steel dense plate (96 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

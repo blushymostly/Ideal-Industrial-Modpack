@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the outputs of your distillation tower before building a dedicated line. Collect methanol separately from ethanol. The glycerol recipe needs methanol.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Check the outputs of your distillation tower before building a dedicated line. Collect methanol separately from ethanol. The glycerol recipe needs methanol.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

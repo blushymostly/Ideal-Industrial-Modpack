@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 4 with two hydrogen cells and 12,000 mB of sulfuric naphtha. The reactor returns 12,000 mB of clean naphtha and a hydrogen sulfide cell. Send the naphtha to steam cracking.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Use circuit 4 with two hydrogen cells and 12,000 mB of sulfuric naphtha. The reactor returns 12,000 mB of clean naphtha and a hydrogen sulfide cell. Send the naphtha to steam cracking.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

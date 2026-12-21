@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Start a Mark I fusion reactor with 80 million EU stored. Each cycle consumes 125 mB of molten carbon and 125 mB of helium-3 at 4,096 EU/t. Extract 144 mB of molten carbon per pile of carbon dust. Collect eight cycles for one plasma cell.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Start a Mark I fusion reactor with 80 million EU stored. Each cycle consumes 125 mB of molten carbon and 125 mB of helium-3 at 4,096 EU/t. Extract 144 mB of molten carbon per pile of carbon dust. Collect eight cycles for one plasma cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Save washed gem ores for the sifter. It can recover several grades of gems that a macerator would turn into dust.\n\n[note]The ZPM input limit is 131072 EU per packet.[/note]",
+      "desc:8": "Sift gravel for flint. The rolls are independent, so leave room for more than one piece at a time. For gem ores, compare the possible gem grades before choosing a route.\n\n[note]ZPM · 131072 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

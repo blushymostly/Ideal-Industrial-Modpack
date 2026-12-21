@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Copper + redstone (using an alloy smelter) to get a red alloy ingot. Then create a plate from it.\n\n[note]Next on this path — Illuminated Panel, Basic Card.[/note]",
+      "desc:8": "Copper + redstone (using an alloy smelter) to get a red alloy ingot. Then create a plate from it.\n\n[note]Bending machine · 1 × Red Alloy ingot + circuit 1 → 1 × Red Alloy plate (24 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

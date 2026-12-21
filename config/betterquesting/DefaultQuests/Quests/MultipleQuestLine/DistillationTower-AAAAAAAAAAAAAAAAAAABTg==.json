@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Many times better, but much more expensive than the regular single block distillery. The main feature is that it can distill one fluid to obtain multiple different liquids at same time.",
+      "desc:8": "A distillery selects one fraction with a circuit. The tower collects several fractions in the same run. Give each output its own tank and label the pipes before switching feedstocks. Leave room for the fractions you are not using yet.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Heat and spinning recover another fraction from ore. Compare the byproducts before and after washing before you connect the machines.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "A depleted single thorium rod can be processed at 48 EU/t. Allow three free output slots before feeding in more rods.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "It is a material for crafting next tier coil blocks for a Blast Furnace / pyrolyse oven / multi smelter. Now it is HOT! Don't keep it in your inventory for a long time, at least not without a rubber suit. To cool it, you have to use a vacuum freezer.",
+      "desc:8": "At 1,800 K and 480 EU/t the blast furnace takes 60 seconds on circuit 1. Circuit 11 and 1,000 mB of oxygen cut the base time to 45 seconds. Route hot ingots to the vacuum freezer before making coils.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

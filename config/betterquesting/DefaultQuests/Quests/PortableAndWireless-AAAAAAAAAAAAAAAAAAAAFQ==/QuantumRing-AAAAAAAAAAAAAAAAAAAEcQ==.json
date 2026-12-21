@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Now you are ready to build and ran a pair of quantum rings to connect two any ME networks.",
+      "desc:8": "Build an eight-block ring with a link chamber at its centre at each endpoint. Split a matched pair of singularities between the chambers. Power both sides and keep both chunks loaded before testing the link.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

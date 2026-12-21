@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Supply 16 mB of molten potassium and 144 mB of fluorine per fusion cycle at 30,720 EU/t. One cycle produces exactly enough nickel plasma to fill a 144 mB cell.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Supply 16 mB of molten potassium and 144 mB of fluorine per fusion cycle at 30,720 EU/t. One cycle produces exactly enough nickel plasma to fill a 144 mB cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

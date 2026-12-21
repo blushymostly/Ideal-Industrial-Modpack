@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Nice alloy, that you may create from tin and copper. It is a main material for steam machines.\n\n[note]Next on this path — Hammer (gregtech), Bronze Plate, Bronze Rod.[/note]",
+      "desc:8": "Nice alloy, that you may create from tin and copper. It is a main material for steam machines.\n\n[note]Alloy smelter · 3 × Copper dust + 1 × Tin dust → 4 × Bronze ingot (15 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

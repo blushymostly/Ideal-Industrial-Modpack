@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Feed nitric oxide and oxygen to the second reactor. Send the resulting NO₂ to the nitric acid line. Keep the NO and NO₂ tanks separate.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Feed nitric oxide and oxygen to the second reactor. Send the resulting NO₂ to the nitric acid line. Keep the NO and NO₂ tanks separate.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

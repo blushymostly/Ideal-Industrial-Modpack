@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Feed two chloroform cells and four hydrofluoric acid cells to the chemical reactor at 120 EU/t. The batch produces 1,000 mB of tetrafluoroethylene and six hydrochloric acid cells. Keep the item output clear.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Feed two chloroform cells and four hydrofluoric acid cells to the chemical reactor at 120 EU/t. The batch produces 1,000 mB of tetrafluoroethylene and six hydrochloric acid cells. Keep the item output clear.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

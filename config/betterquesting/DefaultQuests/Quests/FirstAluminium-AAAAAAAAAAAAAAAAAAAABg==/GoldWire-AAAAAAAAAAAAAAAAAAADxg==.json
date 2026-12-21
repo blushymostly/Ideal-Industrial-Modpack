@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "May be created from gold ingot by wiremill\n\n[note]Next on this path — Basic Electrolyzer, Gold Cable.[/note]",
+      "desc:8": "May be created from gold ingot by wiremill\n\n[note]Wiremill · 1 × Gold rod + circuit 1 → 1 × Gold 1x wire (4 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

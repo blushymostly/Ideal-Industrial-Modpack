@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Combine seed oil, methanol and sodium hydroxide in a chemical reactor. Collect the glycerol separately and feed it to the reactor with nitration mixture.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Combine seed oil, methanol and sodium hydroxide in a chemical reactor. Collect the glycerol separately and feed it to the reactor with nitration mixture.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

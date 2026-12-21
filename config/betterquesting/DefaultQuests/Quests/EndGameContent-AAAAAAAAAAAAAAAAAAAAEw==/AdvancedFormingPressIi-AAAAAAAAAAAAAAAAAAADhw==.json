@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Better than common.\n\n[note]Next on this path — Reactor Plating.[/note]",
+      "desc:8": "Pair one advanced alloy with a lead plate to make reactor plating at 480 EU/t. The lead plate is consumed, so supply a new one for every piece of plating.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

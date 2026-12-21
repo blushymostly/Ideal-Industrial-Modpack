@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Choose a sample and check the data and matter needed for a copy. Make one first and measure the cost.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Aluminium dust costs 49 mB of UU-Matter per pile. Select the matching data and budget for a single run before placing a large order. Compare that cost with processing ore.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

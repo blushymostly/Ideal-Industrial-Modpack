@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Supply boards, components and molten solder. Tin and lead take larger volumes. Prepare a cleanroom before making microprocessors.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Feed molten solder separately from boards and parts. If a full set of components sits idle, check the solder fluid and whether NEI marks the recipe as requiring a cleanroom.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

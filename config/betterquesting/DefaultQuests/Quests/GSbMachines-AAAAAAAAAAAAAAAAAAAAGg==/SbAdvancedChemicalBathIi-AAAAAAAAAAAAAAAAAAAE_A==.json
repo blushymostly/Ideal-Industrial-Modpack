@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the reagent for your ore. Changing the bath fluid can change the most valuable byproduct even with the same input.\n\n[note]The HV input limit is 512 EU per packet.[/note]",
+      "desc:8": "One log absorbs 750 mB of creosote to make treated wood. Three buckets cover four logs. Drain the bath before switching to an ore treatment reagent.\n\n[note]HV · 512 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

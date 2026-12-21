@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use circuit 24 in the large chemical reactor. Combine 9,000 mB of hypochlorous acid, 8,000 mB of ammonia and 12,000 mB of methanol. At 480 EU/t the 52-second run gives 12,000 mB of fuel component and 15,000 mB of diluted hydrochloric acid. Provide two separate outputs.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Use circuit 24 in the large chemical reactor. Combine 9,000 mB of hypochlorous acid, 8,000 mB of ammonia and 12,000 mB of methanol. At 480 EU/t the 52-second run gives 12,000 mB of fuel component and 15,000 mB of diluted hydrochloric acid. Provide two separate outputs.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

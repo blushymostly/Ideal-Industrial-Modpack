@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of LBB (large bronze boiler).\n\n[note]Next on this path — Large Bronze Boiler.[/note]",
+      "desc:8": "Use circuit 12 with four medium bronze fluid pipes, four plates and a frame of the same metal. Sort pipes by diameter before supplying the assembler.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

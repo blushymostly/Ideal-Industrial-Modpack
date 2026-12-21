@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Put an Exquisite Gem into a Lathe.\n\n[note]Next on this path — Lens (diamond or glass).[/note]",
+      "desc:8": "Put an Exquisite Gem into a Lathe.\n\n[note]Lathe · 1 × Diamond plate → 1 × Diamond lens + 1 × Diamond small dust pile (30 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

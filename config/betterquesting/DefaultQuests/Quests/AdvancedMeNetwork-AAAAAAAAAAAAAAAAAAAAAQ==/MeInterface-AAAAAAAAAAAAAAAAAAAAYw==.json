@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This block is some kind of a connector between an ME network and outside world. You can input any items into this block, and if it is connected to a ME chest or drive with storage components with enough free space, the items will be stored in there...",
+      "desc:8": "Put the brick processing pattern in the interface facing the furnace input. Send fired bricks back into the ME network through an import bus. If the job stays active after smelting, check the furnace output and the return path.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

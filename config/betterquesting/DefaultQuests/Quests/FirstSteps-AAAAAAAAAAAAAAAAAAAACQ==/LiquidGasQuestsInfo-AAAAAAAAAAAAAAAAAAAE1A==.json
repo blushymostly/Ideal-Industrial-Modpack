@@ -12,7 +12,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Open the task and check the cell icon before filling anything. For a material cell, use the exact filled item shown. If the task shows an IC2 Universal Fluid Cell, fill it with 1,000 mB of the named fluid. Keep the full cell in your inventory for detection. You can use the contents afterwards.",
+      "desc:8": "Check the filling recipe in NEI before sizing a tank. A universal IC2 cell holds 1,000 mB. A GregTech iron plasma cell holds only 144 mB, exactly one fusion cycle.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

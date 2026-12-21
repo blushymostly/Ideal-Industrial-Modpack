@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Outgrown nine inputs? This terminal has sixteen. Check the quantities and the output batch size before encoding a pattern.",
+      "desc:8": "Use the sixteen input slots for machine recipes that outgrow the usual nine. Encode one complete operation. Leave reusable tools in the machine, or the network will request a new tool for each run.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

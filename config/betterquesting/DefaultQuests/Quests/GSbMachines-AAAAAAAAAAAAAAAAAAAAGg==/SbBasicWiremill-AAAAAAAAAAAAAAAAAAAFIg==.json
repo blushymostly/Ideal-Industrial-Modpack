@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Draw ingots directly into wire. This saves metal and removes the need to keep an intermediate stock of plates.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "One copper ingot on circuit 1 gives two single wires at 4 EU/t. Set aside some before insulation for recipes that require bare copper wire.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

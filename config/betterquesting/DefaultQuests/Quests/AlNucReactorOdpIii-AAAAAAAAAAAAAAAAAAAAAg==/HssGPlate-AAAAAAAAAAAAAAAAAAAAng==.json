@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Can be created from an HSS-G ingot with a bending machine.\n\n[note]Next on this path — Advanced Diamond Drill, Robust Tungstensteel Machine Casing.[/note]",
+      "desc:8": "Can be created from an HSS-G ingot with a bending machine.\n\n[note]Bending machine · 1 × HSSG ingot + circuit 1 → 1 × HSSG plate (24 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

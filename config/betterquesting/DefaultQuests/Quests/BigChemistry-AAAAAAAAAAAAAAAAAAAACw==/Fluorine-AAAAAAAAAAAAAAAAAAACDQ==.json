@@ -12,7 +12,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Electrolyze four piles of aluminium fluoride dust for 3,000 mB of fluorine and one pile of aluminium dust. Save fluorine for hydrofluoric acid before sending it to other lines.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Electrolyze four piles of aluminium fluoride dust for 3,000 mB of fluorine and one pile of aluminium dust. Save fluorine for hydrofluoric acid before sending it to other lines.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

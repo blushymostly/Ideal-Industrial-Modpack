@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the plank yield per log and make room for sawdust. A large building project will quickly pay for the saw.\n\n[note]The UV input limit is 524288 EU per packet.[/note]",
+      "desc:8": "A tin rod and water yield four bolts. Put a lathe after the cutter to turn those bolts into screws. Check the coolant tank before sending another batch of rods.\n\n[note]UV · 524288 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

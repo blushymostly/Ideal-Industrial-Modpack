@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Install the cell in an ME chest or drive. A 1k cell holds 1,024 bytes. Each new item type uses some of that space, so try storing a single bulk resource first.",
+      "desc:8": "The 1k cell provides 1,024 bytes. It holds 127 stacks of 64 of one item, or about 65 stacks in total across 63 types. Keep bulk resources separate from assorted parts.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

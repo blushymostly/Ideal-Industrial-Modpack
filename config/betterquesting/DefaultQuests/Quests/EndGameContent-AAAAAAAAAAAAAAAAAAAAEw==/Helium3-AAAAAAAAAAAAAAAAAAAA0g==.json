@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "An MV centrifuge separates 5 mB of helium-3 from 80 mB of helium. Plan for 200 cycles and 16,000 mB of helium to fill a cell.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "An MV centrifuge separates 5 mB of helium-3 from 80 mB of helium. Plan for 200 cycles and 16,000 mB of helium to fill a cell.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

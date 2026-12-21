@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "MV battry\n\n[note]Next on this path — Portable Scanner, Dense Energy Cell, Portable Scanner.[/note]",
+      "desc:8": "Keep a charged MV battery for the portable scanner. If you also plan to build a dense energy cell, reserve a second battery before assembling either device.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

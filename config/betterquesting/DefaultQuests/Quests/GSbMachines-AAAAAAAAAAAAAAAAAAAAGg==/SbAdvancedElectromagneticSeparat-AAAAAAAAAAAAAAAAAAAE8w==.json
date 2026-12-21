@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check which metals a magnet can pull out of purified dust. Divert a batch to the separator before smelting the lot.\n\n[note]The MV input limit is 128 EU per packet.[/note]",
+      "desc:8": "Purified chromium dust can yield iron as a byproduct. Leave slots free for the smaller piles and nuggets even when the main output has its own storage drawer.\n\n[note]MV · 128 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

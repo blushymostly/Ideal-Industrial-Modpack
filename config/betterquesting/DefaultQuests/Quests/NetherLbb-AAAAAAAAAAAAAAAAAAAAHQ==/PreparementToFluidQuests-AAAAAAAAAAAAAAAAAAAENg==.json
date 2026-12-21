@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Prepare empty cells before starting a chemical line. Check NEI for the filling recipe of the exact cell in the task. A universal cell only counts where the task explicitly calls for one. A storage tank can hold the rest of the batch.",
+      "desc:8": "A line can stall when it runs out of empty cells. Route the empties from the last machine back to the canner and leave a few spares for the first batch.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

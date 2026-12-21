@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Fit the die for the cross section you need and feed in metal. The die stays in the machine so each line only needs one.\n\n[note]The HV input limit is 512 EU per packet.[/note]",
+      "desc:8": "Use the cell shape with an iron ingot to make an empty fuel rod at 30 EU/t. Leave the shape in the extruder and send only the finished rods on to the filling line.\n\n[note]HV · 512 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

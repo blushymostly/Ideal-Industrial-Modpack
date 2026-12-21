@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Distil wood tar on circuit 2 at 64 EU/t. Each 500 mB gives 50 mB of phenol. The epoxy reactor uses twice as much phenol as acetone, so plan storage for both.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Distil wood tar on circuit 2 at 64 EU/t. Each 500 mB gives 50 mB of phenol. The epoxy reactor uses twice as much phenol as acetone, so plan storage for both.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

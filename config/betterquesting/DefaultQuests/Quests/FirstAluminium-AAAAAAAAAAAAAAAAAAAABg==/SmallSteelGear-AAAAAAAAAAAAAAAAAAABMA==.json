@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A part of a piston. You can easily craft it with a hammer from the plate, but this is not a profitable way.\n\n[note]Next on this path — Electric piston (LV).[/note]",
+      "desc:8": "Use the small gear mold in the fluid solidifier. Each casting takes 144 mB of molten steel, exactly one ingot. A full-size gear would consume four times as much.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

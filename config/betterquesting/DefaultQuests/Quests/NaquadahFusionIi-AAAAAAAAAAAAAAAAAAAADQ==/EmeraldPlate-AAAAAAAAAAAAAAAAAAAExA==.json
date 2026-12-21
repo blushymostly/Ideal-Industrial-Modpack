@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use cutting machine to make a plate from emerald block.\n\n[note]Next on this path — Emerald Lens.[/note]",
+      "desc:8": "Use cutting machine to make a plate from emerald block.\n\n[note]Cutting machine · 1 × Emerald block + 4 mB lubricant → 9 × Emerald plate (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

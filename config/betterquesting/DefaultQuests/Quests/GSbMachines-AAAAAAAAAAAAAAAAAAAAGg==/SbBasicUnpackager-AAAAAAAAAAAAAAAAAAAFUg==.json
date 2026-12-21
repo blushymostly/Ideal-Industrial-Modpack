@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Split packed materials into individual items before feeding machines. Check the output batch size as it can occupy several slots.\n\n[note]The LV input limit is 32 EU per packet.[/note]",
+      "desc:8": "Strip a lead cable to recover the bare lead wire. The rubber sheet is lost, so store some wire separately if you often need both forms.\n\n[note]LV · 32 EU per packet[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

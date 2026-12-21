@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Distil crude oil in an MV or better distillery. Select sulfuric naphtha and send it to a reactor with hydrogen to remove the sulfur.\n\n[note]Keep one full cell of the type shown in the task in your inventory. The quest leaves it intact.[/note]",
+      "desc:8": "Distil crude oil in an MV or better distillery. Select sulfuric naphtha and send it to a reactor with hydrogen to remove the sulfur.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
