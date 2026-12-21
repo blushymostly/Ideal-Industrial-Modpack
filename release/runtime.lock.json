@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261219.1/runtime-20261219.1.zip",
-  "sha256": "bffdfea794289dd9bc7380af5776063580eb343f2a72cadbe9b708c8ecfc3f25",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261221.1/runtime-20261221.1.zip",
+  "sha256": "7aaa372dafa5aebc93532d3456b9c1fae16f0b13f50cafdc635f912cabe7bf92",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -116,12 +116,6 @@
       "side": "both",
       "size": 159141,
       "sha256": "723343fb0893c940c5962212faf03d876667a98848898d275c578d15ff73508c"
-    },
-    {
-      "path": "mods/ExtraCells_II-edition-rv2-1.18.0_18.jar",
-      "side": "both",
-      "size": 907387,
-      "sha256": "bb67de6c347ef7ceb7e27cfe98d3edceb27b3615219643224886a2eebaabbdde"
     },
     {
       "path": "mods/FastLeafDecay-1.7.10-1.4.jar",
@@ -538,10 +532,10 @@
       "sha256": "ff90d1e17189d09447a41ac684d98b8352f0665b4e42390108e237409a590efa"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.32.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.34.jar",
       "side": "both",
-      "size": 68397171,
-      "sha256": "da91ebcf26edf29346cfa248b7aa32357e91288df2fedde65bc38211b121f2a5"
+      "size": 68398531,
+      "sha256": "f36ac3d99cbe2d21261f63d3b59f55138e1a0778171020fd9359cc4b053e8459"
     },
     {
       "path": "mods/gtnhlib-0.12.10.jar",
