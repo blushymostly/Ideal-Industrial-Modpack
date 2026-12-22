@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "Choose a line that solves a problem in your factory. Start with air and steam on the left, ore processing in the middle or metalworking on the right. The eight controllers also appear in [G] Multiblocks.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 15553,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.blockmachines"
+      },
+      "name:8": "Mass Production",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 36
+}

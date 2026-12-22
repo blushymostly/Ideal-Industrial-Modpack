@@ -3,7 +3,7 @@
     "betterquesting:10": {
       "bg_image:8": "",
       "bg_size:3": 256,
-      "desc:8": "The §b[G]§f means that this is a \"general\" quest chapter. Here you may see all (or, at least, most сommon and useful) existing multiblocks in this Ideal Industrial Assembly.",
+      "desc:8": "Multiblock index. The eight electric controllers at the bottom share progress and rewards with Mass Production. Open that chapter for the component quests and their prerequisites.",
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 32487,
