@@ -175,7 +175,11 @@ class PackSourcesTest(unittest.TestCase):
             "etfuturum/blocksitems.cfg": ["B:enableMutton=true"],
             "etfuturum/world.cfg": ["I:copperClusterSize=0", "B:enableExtraMesaGold=false"],
             "NEI/hiddenitems.cfg": ["Forestry:ingotCopper", "Forestry:ingotTin", "Forestry:resources 0-2",
-                                    "Forestry:woodPulp", "GalacticraftCore:item.meteoricIronIngot 0"],
+                                    "Forestry:woodPulp", "GalacticraftCore:item.meteoricIronIngot 0",
+                                    "Railcraft:machine.alpha 7"],
+            "NEI/hiddenhandlers.cfg": ["railcraft.cokeoven",
+                                       "tonius.neiintegration.mods.railcraft.RecipeHandlerCokeOven"],
+            "railcraft/railcraft.cfg": ["I:coalcoke.torches=8"],
         }.items():
             lines = {s.strip() for s in self.sources["config/" + path].decode().splitlines()}
             for value in values:
@@ -432,6 +436,18 @@ class PackSourcesTest(unittest.TestCase):
         self.assertEqual(quests[1099]["0:10"]["taskID:8"], "bq_standard:retrieval")
         self.assertEqual(quests[74]["0:10"]["taskID:8"], "bq_standard:crafting")
         self.assertEqual(quests[74]["2:10"]["taskID:8"], "bq_standard:retrieval")
+
+    def test_coke_oven_and_torch_scripts(self):
+        railcraft = self.sources["scripts/RailCraft.zs"].decode("utf8")
+        self.assertIn("mods.railcraft.CokeOven.removeRecipe(<*>);", railcraft)
+        self.assertIn("NEI.hide(cokeOven);", railcraft)
+        vanilla = self.sources["scripts/Vanilla.zs"].decode("utf8")
+        self.assertIn("recipes.removeShaped(<minecraft:torch>, [[<minecraft:coal>], [<minecraft:stick>]]);", vanilla)
+        self.assertIn("recipes.addShaped(<minecraft:torch> * 3, [[<ore:gemCoal>], [<ore:stickWood>]]);", vanilla)
+        self.assertIn("recipes.addShaped(<minecraft:torch> * 2, [[<ore:gemCharcoal>], [<ore:stickWood>]]);", vanilla)
+        self.assertIn("recipes.addShaped(<minecraft:torch> * 1, [[<ore:gemLignite>], [<ore:stickWood>]]);", vanilla)
+        self.assertIn("recipes.addShaped(<minecraft:torch> * 5, [[<ore:fuelCoke>], [<ore:stickWood>]]);", vanilla)
+        self.assertNotIn("recipes.remove(<minecraft:torch>);", vanilla)
 
     def test_default_quest_files_and_translations(self):
         root = "config/betterquesting/DefaultQuests/"

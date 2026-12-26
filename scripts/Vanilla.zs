@@ -36,6 +36,14 @@ recipes.removeShapeless(<ore:dustLapis>);
 recipes.removeShapeless(<ore:gemCoal>);
 recipes.removeShapeless(<ore:dustCoal>);
 
+// GTNH ScriptMinecraft: replace vanilla coal/charcoal torches; keep GT sulfur/phosphate torches.
+recipes.removeShaped(<minecraft:torch>, [[<minecraft:coal>], [<minecraft:stick>]]);
+recipes.removeShaped(<minecraft:torch>, [[<minecraft:coal:1>], [<minecraft:stick>]]);
+recipes.addShaped(<minecraft:torch> * 3, [[<ore:gemCoal>], [<ore:stickWood>]]);
+recipes.addShaped(<minecraft:torch> * 2, [[<ore:gemCharcoal>], [<ore:stickWood>]]);
+recipes.addShaped(<minecraft:torch> * 1, [[<ore:gemLignite>], [<ore:stickWood>]]);
+recipes.addShaped(<minecraft:torch> * 5, [[<ore:fuelCoke>], [<ore:stickWood>]]);
+
 recipes.removeShapeless(blazePowder * 2, [blazeRod]);
 //recipes.addShapeless(blazePowder, [blazeRod]);
 

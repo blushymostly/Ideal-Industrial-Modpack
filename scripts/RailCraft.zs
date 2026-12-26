@@ -147,6 +147,7 @@ recipes.remove(railElectric);
 mods.railcraft.RockCrusher.removeRecipe(<*>);
 mods.railcraft.Rolling.removeRecipe(<*>);
 mods.railcraft.BlastFurnace.removeRecipe(<*>);
+mods.railcraft.CokeOven.removeRecipe(<*>);
 
 recipes.remove(woodenRail);
 recipes.remove(Rebar);
@@ -260,6 +261,8 @@ Mixer.addRecipe(wetCokeBrick, null, [dustClay * 4, sand * 5], water * 100, 20, 1
 
 recipes.remove(cokeOven);
 NEI.hide(cokeOven);
+// GTNH leaves the brick visible and only removes its crafts. IIS also hides the item and the
+// NEI Integration Railcraft coke-oven pages (hiddenitems.cfg / hiddenhandlers.cfg).
 // Items are registered by GregTech as gregtech:CokeOvenBrick (dreamcraft textures for Faithful).
 // Do not use <dreamcraft:…> — dreamcraft mod is not loaded and MT cannot resolve it.
 furnace.addRecipe(<gregtech:CokeOvenBrick>, wetCokeBrick);
