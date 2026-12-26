@@ -160,7 +160,7 @@ config/OpenModsLibCore.json
 config/openmodularturrets.cfg
 config/openprinter.cfg
 config/opensecurity.cfg
-config/Opis.cfg
+!config/Opis.cfg
 config/overloadedarmorbar.cfg
 config/personalspace.cfg
 config/PluginMetrics.cfg

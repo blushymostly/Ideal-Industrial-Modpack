@@ -10,6 +10,29 @@ import zipfile
 from build_pack import ROOT, digest, fetch, validate_lock, write_zip
 
 
+def apply_overrides(files, lock, manifest, archive):
+    """Apply pinned IIS client and GTNH JARs from a local Prism distribution."""
+    inventory = {row["path"]: row for row in lock["files"]}
+    for path in manifest["server_only"]:
+        inventory[path]["side"] = "server"
+    for entry in manifest["overrides"]:
+        row = entry.copy()
+        previous = row.pop("previous")
+        path = row["path"]
+        if not path.startswith("mods/") or not path.endswith(".jar") or path in inventory:
+            raise ValueError(f"Invalid replacement: {path}")
+        data = archive.read(".minecraft/" + path)
+        if len(data) != row["size"] or digest(data) != row["sha256"]:
+            raise ValueError(f"Replacement checksum mismatch: {path}")
+        if previous is not None:
+            del inventory[previous]
+            del files[previous]
+        inventory[path] = row
+        files[path] = data
+    lock["files"] = list(inventory.values())
+    validate_lock(lock)
+
+
 def rebuild(args):
     source = json.loads((ROOT / "release/runtime-source.json").read_bytes())
     base_tag = source["base_pack_tag"]
@@ -72,6 +95,12 @@ def rebuild(args):
     del files[old_hp["path"]]
     files[name] = data
     old_hp.update(path=name, size=len(data), sha256=hp["sha256"])
+    if source.get("mod_overrides"):
+        if not args.overlay_prism:
+            raise ValueError("Pass --overlay-prism with the pinned IIS 1.19.16 client archive")
+        manifest = json.loads((ROOT / "release" / source["mod_overrides"]).read_bytes())
+        with zipfile.ZipFile(args.overlay_prism) as archive:
+            apply_overrides(files, base_lock, manifest, archive)
     archive_path = args.output / f"{args.runtime_tag}.zip"
     write_zip(archive_path, files)
     base_lock["files"].sort(key=lambda entry: entry["path"])
@@ -93,6 +122,7 @@ if __name__ == "__main__":
     parser.add_argument("--repository", required=True)
     parser.add_argument("--gregtech", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--overlay-prism", type=Path, help="IIS client ZIP containing the verified replacement JARs")
     base = parser.add_mutually_exclusive_group()
     base.add_argument("--base-runtime", type=Path)
     base.add_argument("--base-prism", type=Path)

@@ -31,7 +31,7 @@ class MassProductionTest(unittest.TestCase):
         for chapter in ("MassProduction", "GMultiblocks"):
             points = [(r["x:3"], r["y:3"]) for r in lines[chapter]]
             self.assertEqual(len(points), len(set(points)))
-        self.assertEqual({r["questIDLow:4"] for r in lines["MassProduction"]}, new)
+        self.assertEqual({r["questIDLow:4"] for r in lines["MassProduction"]}, new | {2213, 2214, 2215})
         shared = {2192: 12020, 2193: 32025, 2194: 15542, 2195: 15550,
                   2197: 15553, 2199: 15511, 2200: 686, 2201: 15549}
         self.assertEqual({r["questIDLow:4"] for r in lines["GMultiblocks"]} & new, set(shared))

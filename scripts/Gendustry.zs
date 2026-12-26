@@ -22,3 +22,6 @@ recipes.remove(ErrorCover);
 Assembler.addRecipe(ErrorCover, MaintainanceCover, ScentedPaneling * 2, <liquid:molten.redstone> * 144 * 2, 20 * 20, 32);
 
 game.setLocalization("tile.gendustry.mutagen.producer.name", "Mutagen Producer");
+// EV genetics consumables. The furnace still clears sample and template NBT.
+Assembler.addRecipe(<gendustry:GeneSampleBlank>, <ore:plateTin> * 4, <ore:dustRedAlloy>, <liquid:molten.glass> * 144, 20, 1920);
+Assembler.addRecipe(<gendustry:GeneTemplate>, <gendustry:GeneSampleBlank> * 4, <ore:plateDiamond>, <liquid:molten.redstone> * 576, 200, 1920);

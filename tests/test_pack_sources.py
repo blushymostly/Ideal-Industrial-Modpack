@@ -15,6 +15,64 @@ def token(row, prefix="questID"):
 
 
 class PackSourcesTest(unittest.TestCase):
+    def test_diagnostics(self):
+        extra = json.loads((pack.ROOT / "release/extra-mods.json").read_bytes())
+        for mod in ("sparkNH", "Opis", "HelpFixer"):
+            matches = [entry["side"] for entry in extra if entry["path"].startswith(f"mods/{mod}-")]
+            self.assertEqual(matches, ["both"], mod)
+        self.assertIs(json.loads(self.sources["config/spark/config.json"])["backgroundProfiler"], False)
+        opis = self.sources["config/Opis.cfg"].decode()
+        for key in ("opis", "tables"):
+            self.assertIn(f"S:{key}=ADMIN", opis)
+        self.assertIn("B:opisrcon.active=false", opis)
+        self.assertRegex(opis, r"S:privileged\s*<\s*>")
+        self.assertIn(b"B:speedupChunkProviderClient=false", self.sources["config/hodgepodge.cfg"])
+
+    def test_legacy_mod_migration(self):
+        cfg = lambda path: self.sources["config/" + path].decode("utf8")
+        ratios = cfg("enderio/EnderIO.cfg").split("D:darkSteelPowerDamgeAbsorptionRatios <", 1)[1].split(">", 1)[0]
+        self.assertEqual(ratios.split(), ["0.5", "0.6", "0.75", "0.95", "0.95"])
+        chests = cfg("IronChest.cfg")
+        self.assertIn("B:enableSilverChests=true", chests)
+        for metal in ("Steel", "DarkSteel", "Netherite"):
+            self.assertIn(f"B:enable{metal}Chests=false", chests)
+        self.assertRegex(chests, r"S:blocklistUpgrades\s*<\s*IRON:SILVER\s*>")
+        carpenter = cfg("CarpentersBlocks.cfg")
+        self.assertIn("I:Smoothness=2", carpenter)
+        self.assertIn('I:"MultiBlock Size Limit"=500', carpenter)
+        self.assertIn('B:"Enable Freestanding Ladders"=false', carpenter)
+        for setting in ('I:"scale(new)"=10', 'S:topleft=2 2', 'B:showInChat=true', 'B:showOnPlayerList=true'):
+            self.assertIn(setting, cfg("InGameInfoXML.cfg"))
+        self.assertIn("B:stackExperience=true", cfg("Stackie.cfg"))
+        self.assertIn("B:stackItems=false", cfg("Stackie.cfg"))
+        menu = json.loads(cfg("CustomMainMenu/mainmenu.json"))
+        self.assertEqual(menu["images"]["title"]["image"], "iis:orbit/title.png")
+        self.assertEqual(set(menu["buttons"]), {"singleplayer", "multiplayer", "mods", "options",
+                                                  "quit", "github", "releases", "issues"})
+        self.assertTrue(self.sources["config/txloader/load/iis/orbit/title.png"].startswith(b"\x89PNG"))
+        lock = json.loads((pack.ROOT / "release/runtime.lock.json").read_bytes())
+        for prefix in ("gtnhlib-", "modularui-", "modularui2-", "bdlib-", "ironchest-",
+                       "carpentersblocks-", "lunatriuscore-", "ingameinfoxml-", "custommainmenu-"):
+            mod, = [e for e in lock["files"] if e["path"].lower().startswith("mods/" + prefix)]
+            client = prefix in ("ingameinfoxml-", "custommainmenu-")
+            self.assertEqual(mod["side"], "client" if client else "both")
+
+    def test_bed_accepts_all_wool_colours(self):
+        bed, = [
+            json.loads(data) for name, data in self.sources.items()
+            if "/DefaultQuests/Quests/FirstSteps-" in name and "/Bed-" in name
+        ]
+        script = self.sources["scripts/Beds.zs"].decode("utf8")
+        self.assertLess(script.index("recipes.removeShaped(<minecraft:bed>"),
+                        script.index("recipes.addShaped(<minecraft:bed>"))
+        self.assertEqual(1201, bed["questIDLow:4"])
+        task = bed["tasks:9"]["0:10"]
+        self.assertEqual("bq_standard:retrieval", task["taskID:8"])
+        self.assertEqual(0, task["consume:1"])
+        item, = task["requiredItems:9"].values()
+        self.assertEqual(("minecraft:bed", "bedWood", 1),
+                         (item["id:8"], item["OreDict:8"], item["Count:3"]))
+
     @classmethod
     def setUpClass(cls):
         cls.sources = pack.tracked_sources()

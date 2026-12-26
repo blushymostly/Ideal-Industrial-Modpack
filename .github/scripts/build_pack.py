@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SOURCE_DIRS = {"config", "scripts", "resources"}
 CLIENT_ONLY = (
     "angelica-", "betterachievements-", "bettercrashes-", "betterloadingscreen_", "betterloadingscreen-",
-    "chromatictooltips", "controlling-", "craftpresence-", "custommainmenu-",
+    "chromatictooltips", "controlling-", "coretweaks-", "craftpresence-", "custommainmenu-",
     "defaultworldgenerator-", "duradisplay-", "esm-legacy-", "iis-orbit-", "ingameinfoxml-", "journeymap-",
     "mousetweaks-", "overloadedarmorbar-", "resourceloader-", "simpleskinbackport-",
     "tconinventorytabs-", "txloader-", "unilib-",

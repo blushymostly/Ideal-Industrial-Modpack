@@ -11,6 +11,28 @@ spec.loader.exec_module(pack)
 
 
 class BuildPackTest(unittest.TestCase):
+    def test_mod_overlay_inventory(self):
+        release = pack.ROOT / "release"
+        overlay = json.loads((release / "runtime-293.json").read_bytes())
+        lock = json.loads((release / "runtime.lock.json").read_bytes())
+        files = {row["path"]: row for row in lock["files"]}
+        # 1.4.26 calls GTProxy.getRunnableUpdateManager(), absent from IIS GregTech iis.38.
+        renderers = [path for path in files if path.startswith("mods/blockrenderer6343-")]
+        self.assertEqual(renderers, ["mods/blockrenderer6343-1.4.25.jar"])
+        self.assertEqual(files[renderers[0]]["side"], "both")
+        for entry in overlay["overrides"]:
+            previous = entry.pop("previous")
+            self.assertEqual(files[entry["path"]], entry)
+            if previous:
+                self.assertNotIn(previous, files)
+        for path in overlay["server_only"]:
+            self.assertEqual(files[path]["side"], "server")
+        for side in ("client", "server"):
+            selected = [name for name, row in files.items() if row["side"] in ("both", side)]
+            self.assertEqual(sum(name.startswith("mods/NotEnoughItems-") for name in selected), 1)
+            self.assertEqual(sum(name.startswith("mods/coretweaks-") for name in selected), int(side == "client"))
+            self.assertEqual(sum(name.startswith("mods/NEICustomDiagram-") for name in selected), int(side == "client"))
+
     def test_shared_core_checks_hash_and_both_archives(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
