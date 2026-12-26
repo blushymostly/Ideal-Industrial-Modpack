@@ -175,10 +175,7 @@ class PackSourcesTest(unittest.TestCase):
             "etfuturum/blocksitems.cfg": ["B:enableMutton=true"],
             "etfuturum/world.cfg": ["I:copperClusterSize=0", "B:enableExtraMesaGold=false"],
             "NEI/hiddenitems.cfg": ["Forestry:ingotCopper", "Forestry:ingotTin", "Forestry:resources 0-2",
-                                    "Forestry:woodPulp", "GalacticraftCore:item.meteoricIronIngot 0",
-                                    "Railcraft:machine.alpha 7"],
-            "NEI/hiddenhandlers.cfg": ["railcraft.cokeoven",
-                                       "tonius.neiintegration.mods.railcraft.RecipeHandlerCokeOven"],
+                                    "Forestry:woodPulp", "GalacticraftCore:item.meteoricIronIngot 0"],
             "railcraft/railcraft.cfg": ["I:coalcoke.torches=8"],
         }.items():
             lines = {s.strip() for s in self.sources["config/" + path].decode().splitlines()}
@@ -439,8 +436,14 @@ class PackSourcesTest(unittest.TestCase):
 
     def test_coke_oven_and_torch_scripts(self):
         railcraft = self.sources["scripts/RailCraft.zs"].decode("utf8")
-        self.assertIn("mods.railcraft.CokeOven.removeRecipe(<*>);", railcraft)
-        self.assertIn("NEI.hide(cokeOven);", railcraft)
+        self.assertIn("recipes.remove(cokeOven);", railcraft)
+        self.assertIn("recipes.remove(<Railcraft:brick.sandy:2>);", railcraft)
+        self.assertNotIn("NEI.hide(cokeOven);", railcraft)
+        hidden_items = self.sources["config/NEI/hiddenitems.cfg"].decode("utf8")
+        self.assertNotIn("Railcraft:machine.alpha 7", hidden_items)
+        hidden_handlers = self.sources["config/NEI/hiddenhandlers.cfg"].decode("utf8")
+        self.assertNotIn("railcraft.cokeoven", hidden_handlers)
+        self.assertNotIn("RecipeHandlerCokeOven", hidden_handlers)
         vanilla = self.sources["scripts/Vanilla.zs"].decode("utf8")
         self.assertIn("recipes.removeShaped(<minecraft:torch>, [[<minecraft:coal>], [<minecraft:stick>]]);", vanilla)
         self.assertIn("recipes.addShaped(<minecraft:torch> * 3, [[<ore:gemCoal>], [<ore:stickWood>]]);", vanilla)
