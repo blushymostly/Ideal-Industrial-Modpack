@@ -17,11 +17,14 @@ class BuildPackTest(unittest.TestCase):
         buf = io.BytesIO()
         with zipfile.ZipFile(buf, "w") as archive:
             archive.writestr(path, b"forestry")
+            archive.writestr("assets/gregtech/iis/original-machine-names.txt", b"existing")
             archive.writestr("other", b"unchanged")
         result = pack.include_backpacks(buf.getvalue())
         self.assertEqual(result, pack.include_backpacks(result))
         with zipfile.ZipFile(io.BytesIO(result)) as archive:
-            self.assertEqual(archive.read(path).splitlines(), [b"forestry", b"adventurebackpack", b"backpack"])
+            self.assertEqual(archive.read(path).splitlines(), [b"forestry", b"adventurebackpack", b"backpack", b"vendingmachine"])
+            self.assertEqual(archive.read("assets/gregtech/iis/original-machine-names.txt").splitlines(),
+                             [b"existing", b"multimachine.vendingmachine", b"hatch.vendinguplink.me"])
             self.assertEqual(archive.read("other"), b"unchanged")
 
     def test_mod_overlay_inventory(self):

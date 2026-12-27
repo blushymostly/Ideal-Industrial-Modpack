@@ -1,0 +1,3173 @@
+{
+  "tradeGroups:9": [
+    {
+      "category:8": "farming",
+      "cooldown:3": 60,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8007540305519208865,
+        "tradeGroupIDLow:4": -5889286670000061849
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 433
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:apple"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "farming",
+      "cooldown:3": 60,
+      "id:10": {
+        "tradeGroupIDHigh:4": 4205431005155557964,
+        "tradeGroupIDLow:4": 7576793865089248947
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 167
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:log"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 60,
+      "id:10": {
+        "tradeGroupIDHigh:4": -3114434745150570894,
+        "tradeGroupIDLow:4": -9798062877165248
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 393
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 2,
+              "Damage:2": 1538,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 5815434087916533113,
+        "tradeGroupIDLow:4": 1792809819278846589
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 164
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 1032,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": -526283415903205492,
+        "tradeGroupIDLow:4": 1478294852784618694
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 165
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 1057,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 58772240477613787,
+        "tradeGroupIDLow:4": -5204417579564449789
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 254
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 1035,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2769200457813030555,
+        "tradeGroupIDLow:4": -2850676499959280830
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1091
+          }
+        },
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 103
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 1810,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 60,
+      "id:10": {
+        "tradeGroupIDHigh:4": -5066189008213755605,
+        "tradeGroupIDLow:4": -7796694098623328684
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 447
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:clay_ball"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 7430316174987131772,
+        "tradeGroupIDLow:4": -2116486220669942117
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 395
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:gunpowder"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 4231309356780785558,
+        "tradeGroupIDLow:4": 6234897691189457832
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 398
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:string"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 3203851963809676765,
+        "tradeGroupIDLow:4": -4758772870662522019
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 737
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 11,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 6326796434844788149,
+        "tradeGroupIDLow:4": 8125606706706981122
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 294
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 10,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -1172716958122815434,
+        "tradeGroupIDLow:4": 5301145008437391364
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 250
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 12,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8560612540129588800,
+        "tradeGroupIDLow:4": 8311345499892915836
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 974
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 13,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -5888806037544786329,
+        "tradeGroupIDLow:4": 1306978529895513099
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 121
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2240757471846330951,
+        "tradeGroupIDLow:4": 3211596800265711095
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 570
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 15,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": 825924640240958432,
+        "tradeGroupIDLow:4": -4288129491017677541
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 656
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 16,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": -6908009873235452109,
+        "tradeGroupIDLow:4": 8539176146164122979
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 705
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 17,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "farming",
+      "cooldown:3": 60,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8261601790023990811,
+        "tradeGroupIDLow:4": 774743594108496363
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 463
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "IC2:itemHarz"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": -370577060187683624,
+        "tradeGroupIDLow:4": -4957650451829180884
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 245
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32701,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 3600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 7414592340368597412,
+        "tradeGroupIDLow:4": 3499183371071279120
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 705
+          }
+        },
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 219
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 18,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 9013461599020469808,
+        "tradeGroupIDLow:4": 9043225747375964947
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 236
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32702,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 9202435946728334574,
+        "tradeGroupIDLow:4": 9012442194059536698
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 272
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32703,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8143729395269705382,
+        "tradeGroupIDLow:4": -7531188524142864766
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 367
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32704,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": 7585500859997728487,
+        "tradeGroupIDLow:4": 8598563422581243812
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 146
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32705,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 3600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8489632764753671661,
+        "tradeGroupIDLow:4": -4685645406600240073
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 575
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32706,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 3600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 1033128784440542607,
+        "tradeGroupIDLow:4": 7778849962136652478
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 661
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32088,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.03"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": -2052294466585917700,
+        "tradeGroupIDLow:4": -1234639679099430060
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 491
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 37,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "chemist",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 7200,
+      "id:10": {
+        "tradeGroupIDHigh:4": -6999324471055654683,
+        "tradeGroupIDLow:4": -150588446247180087
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 869
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32091,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.03"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 1000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 4934022909056067975,
+        "tradeGroupIDLow:4": -4488522329625920392
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 243
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 48,
+              "Damage:2": 1822,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "chemist",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 3734245384196144180,
+        "tradeGroupIDLow:4": -4149054450857330465
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 31
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1918,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2536504239620097240,
+        "tradeGroupIDLow:4": -2071843393493167687
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1843
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 25802,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.02",
+              "tag:10": {
+                "GT.HasBeenUpdated:1": 1,
+                "ench:9": [
+                  {
+                    "id:2": 20,
+                    "lvl:2": 1
+                  }
+                ]
+              }
+            },
+            {
+              "Count:3": 1,
+              "Damage:2": 26347,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.02",
+              "tag:10": {
+                "GT.HasBeenUpdated:1": 1,
+                "ench:9": [
+                  {
+                    "id:2": 20,
+                    "lvl:2": 4
+                  }
+                ]
+              }
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 3296146182429684349,
+        "tradeGroupIDLow:4": 8179624401062658673
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1833
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1817,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "chemist",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 6509390310271652775,
+        "tradeGroupIDLow:4": -5059722801831324311
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1091
+          }
+        },
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1023
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1907,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "chemist",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -899087707336406050,
+        "tradeGroupIDLow:4": 4325497523907469142
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 64
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1516,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 5208329553240762029,
+        "tradeGroupIDLow:4": -2667980162919339499
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 241
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 4522,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8628984403692668778,
+        "tradeGroupIDLow:4": -2112255984786955330
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 316
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1945,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -5456054067441185484,
+        "tradeGroupIDLow:4": 7899547041811739757
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 478
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1022,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "chemist",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -7256776761271696907,
+        "tradeGroupIDLow:4": -4936747315101309257
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 472
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1054,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -1912416188068238961,
+        "tradeGroupIDLow:4": 1769338155561398668
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 235
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1086,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 5428406706646482774,
+        "tradeGroupIDLow:4": 3477293321507850882
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 256
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1034,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -1347558331132722478,
+        "tradeGroupIDLow:4": 1571837610732414926
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 319
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1089,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 49333762819816031,
+        "tradeGroupIDLow:4": -2757240114601903237
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 247
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1031,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -862340561731402516,
+        "tradeGroupIDLow:4": 2405417931633833761
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 247
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1502,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "raw",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -3084451431753080724,
+        "tradeGroupIDLow:4": 5626883283004153882
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 854
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 1910,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            },
+            {
+              "Count:3": 16,
+              "Damage:2": 1841,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockores2"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2062171600770125408,
+        "tradeGroupIDLow:4": 2944052193050919463
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 55
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 44,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -7512286597927097555,
+        "tradeGroupIDLow:4": 507742319018587778
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 55
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 43,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -7254055167803070492,
+        "tradeGroupIDLow:4": 2906265558794786881
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 829
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 36,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiPart"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": -7330162158981418831,
+        "tradeGroupIDLow:4": -756795312202710001
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 99
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:tile.BlockInterface"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8719612710698191166,
+        "tradeGroupIDLow:4": -7973306439344896079
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1794
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 54,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -9177166803778995892,
+        "tradeGroupIDLow:4": -942567633681962294
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 80
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 35,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8973865601679368206,
+        "tradeGroupIDLow:4": 3534828826334154779
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 81
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 36,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 3600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2291659454846670830,
+        "tradeGroupIDLow:4": -103919096503443112
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 82
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 37,
+              "OreDict:8": "",
+              "id:8": "appliedenergistics2:item.ItemMultiMaterial"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 3600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2467550150480240150,
+        "tradeGroupIDLow:4": -6163556289215780016
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 203
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 26,
+              "OreDict:8": "",
+              "id:8": "IC2:itemBatLamaCrystal",
+              "tag:10": {}
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8070729896671990958,
+        "tradeGroupIDLow:4": -6467292236858048662
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 623
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 26,
+              "OreDict:8": "",
+              "id:8": "IC2:itemBatCrystal",
+              "tag:10": {}
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -261162615435030436,
+        "tradeGroupIDLow:4": 6697895049232662275
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 580
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 16,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "EnderIO:itemItemConduit"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 2750813677371383679,
+        "tradeGroupIDLow:4": -3620421606669653769
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 32
+          }
+        },
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 396
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:ender_pearl"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 4924302980808553004,
+        "tradeGroupIDLow:4": -7682142282838106278
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1011
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "EnderIO:itemLiquidConduit"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8783972970484184284,
+        "tradeGroupIDLow:4": -5228112324199920551
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 1162
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32750,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 900,
+      "id:10": {
+        "tradeGroupIDHigh:4": 6822028123730222867,
+        "tradeGroupIDLow:4": 5586550354085887206
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 470
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 105,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.blockmachines"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "smith",
+              "value:3": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 5275587542855823113,
+        "tradeGroupIDLow:4": -7764305711988823350
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 288
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32600,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 745885963922939532,
+        "tradeGroupIDLow:4": 2486327845221121703
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 481
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 32630,
+              "OreDict:8": "",
+              "id:8": "gregtech:gt.metaitem.01"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "technician",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": -8795663949298301341,
+        "tradeGroupIDLow:4": -931182760491729614
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2410
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:leather"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 8390471605157253089,
+        "tradeGroupIDLow:4": -6337385754102455051
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2411
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "Backpack:tannedLeather"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": 985927218886118435,
+        "tradeGroupIDLow:4": -5209048215030813610
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2413
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:wool"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "bees",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": -4622707993586818551,
+        "tradeGroupIDLow:4": -5660038989437973861
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2233
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "Forestry:beeswax"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "bees",
+              "value:3": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": -5370160652640924039,
+        "tradeGroupIDLow:4": -667067954743415318
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2415
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:glass"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": 3452226411791432005,
+        "tradeGroupIDLow:4": -3747504153441686847
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2415
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:bookshelf"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "misc",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": -4924230410331838700,
+        "tradeGroupIDLow:4": -7447681185023404871
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2415
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:brick_block"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "farming",
+      "cooldown:3": 90,
+      "id:10": {
+        "tradeGroupIDHigh:4": -2891784276165048934,
+        "tradeGroupIDLow:4": 7659884726598991068
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2415
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 8,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:wheat_seeds"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "survivor",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "farming",
+      "cooldown:3": 300,
+      "id:10": {
+        "tradeGroupIDHigh:4": -6788342108068684046,
+        "tradeGroupIDLow:4": -6660673325929095482
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 710
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "IC2:blockCrop"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "farmer",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "bees",
+      "cooldown:3": 600,
+      "id:10": {
+        "tradeGroupIDHigh:4": -3658212812005879150,
+        "tradeGroupIDLow:4": -6958035927093544725
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 2216
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "Forestry:frameUntreated"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "forestry",
+              "value:3": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 600,
+      "id:10": {
+        "tradeGroupIDHigh:4": 6123001764584969377,
+        "tradeGroupIDLow:4": -9186516290011203088
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 795
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 4,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "GalacticraftCore:tile.oxygenPipe"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "space",
+              "value:3": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category:8": "components",
+      "cooldown:3": 1800,
+      "id:10": {
+        "tradeGroupIDHigh:4": -3426469607730818166,
+        "tradeGroupIDLow:4": -6639057651808081857
+      },
+      "maxTrades:3": -1,
+      "requirements:9": [
+        {
+          "name:8": "betterquesting",
+          "quest:10": {
+            "questIDHigh:4": 0,
+            "questIDLow:4": 788
+          }
+        }
+      ],
+      "trades:9": [
+        {
+          "displayItem:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "vendingmachine:placeholder"
+          },
+          "toItems:9": [
+            {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "GalacticraftCore:item.oxygenMask"
+            }
+          ],
+          "fromCurrency:9": [
+            {
+              "type:8": "space",
+              "value:3": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version:3": 1
+}

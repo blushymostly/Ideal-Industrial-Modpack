@@ -195,19 +195,26 @@ def check():
 
 
 def include_backpacks(data):
-    """IIS .39 filters mod recipes through this embedded list during post-init."""
-    path = "assets/gregtech/iis/pack-mods.txt"
+    """Allow IIS storage and trading recipes during GregTech post-init."""
+    required = {
+        "assets/gregtech/iis/pack-mods.txt": (b"adventurebackpack", b"backpack", b"vendingmachine"),
+        "assets/gregtech/iis/original-machine-names.txt": (
+            b"multimachine.vendingmachine", b"hatch.vendinguplink.me"),
+    }
     output = io.BytesIO()
-    with zipfile.ZipFile(io.BytesIO(data)) as source, zipfile.ZipFile(output, "w") as target:
-        manifest = source.read(path)
-        missing = [mod for mod in (b"adventurebackpack", b"backpack") if mod not in manifest.splitlines()]
-        if not missing:
+    with zipfile.ZipFile(io.BytesIO(data)) as source:
+        changes = {}
+        for path, names in required.items():
+            content = source.read(path)
+            missing = [name for name in names if name not in content.splitlines()]
+            if missing:
+                changes[path] = content.rstrip(b"\r\n") + b"\n" + b"\n".join(missing) + b"\n"
+        if not changes:
             return data
-        for info in source.infolist():
-            content = source.read(info)
-            if info.filename == path:
-                content += b"\n" + b"\n".join(missing) + b"\n"
-            target.writestr(info, content)
+        with zipfile.ZipFile(output, "w") as target:
+            for info in source.infolist():
+                content = changes[info.filename] if info.filename in changes else source.read(info)
+                target.writestr(info, content)
     return output.getvalue()
 
 

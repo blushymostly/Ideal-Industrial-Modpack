@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You don\u0027t have to craft it immediately. But it will be required in the future. Just slice a diamond block by a cutting machine.\n\n[note]Cutting machine · 1 × Diamond block + 180 mB lubricant → 9 × Diamond plate (16 EU/t)[/note]",
+      "desc:8": "You don't have to craft it immediately. But it will be required in the future. Just slice a diamond block by a cutting machine.\n\n[note]Cutting machine · 1 × Diamond block + 180 mB lubricant → 9 × Diamond plate (16 EU/t)[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -68,9 +68,9 @@
       "rewards:9": {
         "0:10": {
           "Count:3": 3,
-          "Damage:2": 32000,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "gregtech:gt.metaitem.01"
+          "id:8": "dreamcraft:CoinTechnician"
         }
       }
     }

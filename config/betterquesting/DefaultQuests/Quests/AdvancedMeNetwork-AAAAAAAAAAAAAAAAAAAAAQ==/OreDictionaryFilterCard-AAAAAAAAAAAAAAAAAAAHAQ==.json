@@ -25,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use dustTiny* to match tiny piles across materials. The asterisk stands for any suffix. Combine conditions with \u0026 (both), OR (either, written as the vertical bar) and ! (exclude). Test a narrow filter before attaching it to bulk storage.",
+      "desc:8": "Use dustTiny* to match tiny piles across materials. The asterisk stands for any suffix. Combine conditions with & (both), OR (either, written as the vertical bar) and ! (exclude). Test a narrow filter before attaching it to bulk storage.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -71,10 +71,10 @@
       "rewardID:8": "bq_standard:item",
       "rewards:9": {
         "0:10": {
-          "Count:3": 3,
-          "Damage:2": 32001,
+          "Count:3": 9,
+          "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "gregtech:gt.metaitem.01"
+          "id:8": "dreamcraft:CoinSmith"
         }
       }
     }

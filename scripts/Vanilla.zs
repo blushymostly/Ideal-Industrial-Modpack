@@ -67,8 +67,10 @@ recipes.addShaped(<minecraft:flint>, [[<minecraft:gravel>, <minecraft:gravel>], 
 
 // add wood button recipe from wooden planks as stone analogy
 recipes.addShapeless(<minecraft:wooden_button>, [<ore:plankWood>]);
-// remove double buttons recipe from stone
+// Replace both GT outputs. Use the actual stone block to avoid an empty NEI ingredient.
 recipes.remove(<minecraft:stone_button> * 2);
+recipes.remove(<minecraft:stone_button>);
+recipes.addShapeless(<minecraft:stone_button>, [<minecraft:stone>]);
 
 // remove only unsaw recipe
 recipes.remove(<minecraft:wooden_slab> * 6);

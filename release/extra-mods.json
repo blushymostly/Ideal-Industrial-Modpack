@@ -69,5 +69,12 @@
     "url": "https://github.com/GTNewHorizons/TX-Loader/releases/download/1.9.2/txloader-1.9.2.jar",
     "sha256": "033743d4cc36915ac8257b799853130e4c149dc40905aed97f565285117ffabb",
     "reason": "Load IIS menu, soundtrack and Russian translations on the client."
+  },
+  {
+    "path": "mods/vendingmachine-0.4.107.jar",
+    "side": "both",
+    "url": "https://github.com/GTNewHorizons/VendingMachine/releases/download/0.4.107/vendingmachine-0.4.107.jar",
+    "sha256": "38dd2b4376fb7cc06784321d0611e1c5fc96660aa96e174028903cc13302dc22",
+    "reason": "IIS 1.19.17 quest trading and backpack progression on client and server."
   }
 ]
