@@ -29,7 +29,7 @@ class BuildPackTest(unittest.TestCase):
         overlay = json.loads((release / "runtime-293.json").read_bytes())
         lock = json.loads((release / "runtime.lock.json").read_bytes())
         files = {row["path"]: row for row in lock["files"]}
-        # 1.4.26 calls GTProxy.getRunnableUpdateManager(), absent from IIS GregTech iis.41.
+        # 1.4.26 calls GTProxy.getRunnableUpdateManager(), absent from IIS GregTech iis.42.
         renderers = [path for path in files if path.startswith("mods/blockrenderer6343-")]
         self.assertEqual(renderers, ["mods/blockrenderer6343-1.4.25.jar"])
         self.assertEqual(files[renderers[0]]["side"], "both")
