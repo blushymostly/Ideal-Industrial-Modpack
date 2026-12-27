@@ -194,6 +194,23 @@ def check():
     return lock
 
 
+def include_backpacks(data):
+    """IIS .39 filters mod recipes through this embedded list during post-init."""
+    path = "assets/gregtech/iis/pack-mods.txt"
+    output = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(data)) as source, zipfile.ZipFile(output, "w") as target:
+        manifest = source.read(path)
+        missing = [mod for mod in (b"adventurebackpack", b"backpack") if mod not in manifest.splitlines()]
+        if not missing:
+            return data
+        for info in source.infolist():
+            content = source.read(info)
+            if info.filename == path:
+                content += b"\n" + b"\n".join(missing) + b"\n"
+            target.writestr(info, content)
+    return output.getvalue()
+
+
 def build(args):
     version = version_name(args.version)
     lock = check()
@@ -213,6 +230,8 @@ def build(args):
             data = archive.read(name)
             if len(data) != entry["size"] or digest(data) != entry["sha256"]:
                 raise ValueError(f"Runtime file checksum mismatch: {name}")
+            if name.startswith("mods/gregtech-"):
+                data = include_backpacks(data)
             if entry["side"] in {"client", "both"}:
                 target = name if name.startswith("libraries/") else ".minecraft/" + name
                 client[target] = data

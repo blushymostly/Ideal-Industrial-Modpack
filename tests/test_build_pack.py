@@ -1,4 +1,5 @@
 import importlib.util
+import io
 import json
 from pathlib import Path
 import tempfile
@@ -11,6 +12,18 @@ spec.loader.exec_module(pack)
 
 
 class BuildPackTest(unittest.TestCase):
+    def test_backpack_manifest(self):
+        path = "assets/gregtech/iis/pack-mods.txt"
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as archive:
+            archive.writestr(path, b"forestry")
+            archive.writestr("other", b"unchanged")
+        result = pack.include_backpacks(buf.getvalue())
+        self.assertEqual(result, pack.include_backpacks(result))
+        with zipfile.ZipFile(io.BytesIO(result)) as archive:
+            self.assertEqual(archive.read(path).splitlines(), [b"forestry", b"adventurebackpack", b"backpack"])
+            self.assertEqual(archive.read("other"), b"unchanged")
+
     def test_mod_overlay_inventory(self):
         release = pack.ROOT / "release"
         overlay = json.loads((release / "runtime-293.json").read_bytes())

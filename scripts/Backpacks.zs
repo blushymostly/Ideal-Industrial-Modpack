@@ -1,0 +1,60 @@
+// Direct crafts only. Keep native recolouring, upgrades and adventure variants (NBT).
+val hide = <minecraft:leather>;
+val thread = <minecraft:string>;
+val bronze = <ore:plateBronze>;
+val steel = <ore:plateSteel>;
+val rubber = <ore:plateRubber>;
+val treated = <Backpack:tannedLeather>;
+val tank = <adventurebackpack:backpackComponent:2>;
+val motor = <gregtech:gt.metaitem.01:32600>;
+val circuit = <ore:circuitBasic>;
+
+recipes.removeShaped(<Backpack:backpack:0>);
+recipes.addShaped(<Backpack:backpack:0>, [[hide, thread, hide], [hide, null, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:1>);
+recipes.addShaped(<Backpack:backpack:1>, [[hide, thread, hide], [hide, <ore:dyeBlack>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:2>);
+recipes.addShaped(<Backpack:backpack:2>, [[hide, thread, hide], [hide, <ore:dyeRed>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:3>);
+recipes.addShaped(<Backpack:backpack:3>, [[hide, thread, hide], [hide, <ore:dyeGreen>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:4>);
+recipes.addShaped(<Backpack:backpack:4>, [[hide, thread, hide], [hide, <ore:dyeBrown>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:5>);
+recipes.addShaped(<Backpack:backpack:5>, [[hide, thread, hide], [hide, <ore:dyeBlue>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:6>);
+recipes.addShaped(<Backpack:backpack:6>, [[hide, thread, hide], [hide, <ore:dyePurple>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:7>);
+recipes.addShaped(<Backpack:backpack:7>, [[hide, thread, hide], [hide, <ore:dyeCyan>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:8>);
+recipes.addShaped(<Backpack:backpack:8>, [[hide, thread, hide], [hide, <ore:dyeLightGray>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:9>);
+recipes.addShaped(<Backpack:backpack:9>, [[hide, thread, hide], [hide, <ore:dyeGray>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:10>);
+recipes.addShaped(<Backpack:backpack:10>, [[hide, thread, hide], [hide, <ore:dyePink>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:11>);
+recipes.addShaped(<Backpack:backpack:11>, [[hide, thread, hide], [hide, <ore:dyeLime>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:12>);
+recipes.addShaped(<Backpack:backpack:12>, [[hide, thread, hide], [hide, <ore:dyeYellow>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:13>);
+recipes.addShaped(<Backpack:backpack:13>, [[hide, thread, hide], [hide, <ore:dyeLightBlue>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:14>);
+recipes.addShaped(<Backpack:backpack:14>, [[hide, thread, hide], [hide, <ore:dyeMagenta>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:15>);
+recipes.addShaped(<Backpack:backpack:15>, [[hide, thread, hide], [hide, <ore:dyeOrange>, hide], [hide, bronze, hide]]);
+recipes.removeShaped(<Backpack:backpack:16>);
+recipes.addShaped(<Backpack:backpack:16>, [[hide, thread, hide], [hide, <ore:dyeWhite>, hide], [hide, bronze, hide]]);
+
+recipes.removeShaped(<Backpack:workbenchbackpack:17>);
+recipes.addShaped(<Backpack:workbenchbackpack:17>, [[hide, thread, hide], [bronze, <minecraft:crafting_table>, bronze], [hide, thread, hide]]);
+recipes.removeShaped(<Backpack:workbenchbackpack:217>);
+recipes.addShaped(<Backpack:workbenchbackpack:217>, [[treated, steel, treated], [treated, <minecraft:crafting_table>, treated], [treated, steel, treated]]);
+recipes.removeShaped(<Backpack:backpack:31999>);
+recipes.addShaped(<Backpack:backpack:31999>, [[treated, circuit, treated], [steel, <minecraft:ender_chest>, steel], [treated, <minecraft:ender_pearl>, treated]]);
+
+// The standard Adventure Backpack still takes two tanks and a sleeping bag.
+recipes.removeShaped(tank);
+recipes.addShaped(tank, [[steel, rubber, steel], [<minecraft:glass>, null, <minecraft:glass>], [steel, rubber, steel]]);
+recipes.removeShaped(<adventurebackpack:backpackComponent:5>);
+recipes.addShaped(<adventurebackpack:backpackComponent:5>, [[steel, circuit, steel], [motor, <minecraft:cauldron>, motor], [steel, <minecraft:furnace>, steel]]);
+recipes.removeShaped(<adventurebackpack:coalJetpack>);
+recipes.addShaped(<adventurebackpack:coalJetpack>, [[steel, circuit, steel], [tank, <minecraft:furnace>, tank], [motor, steel, motor]]);

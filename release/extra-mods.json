@@ -1,5 +1,19 @@
 [
   {
+    "path": "mods/adventurebackpack-1.4.30-GTNH.jar",
+    "side": "both",
+    "url": "https://github.com/GTNewHorizons/AdventureBackpack2/releases/download/1.4.30-GTNH/adventurebackpack-1.4.30-GTNH.jar",
+    "sha256": "d78ddf426dc7c704578070c2cfed8a7d1de58b8fa0582b8ea8ed8ac0fa1507d5",
+    "reason": "Portable storage with IIS progression recipes."
+  },
+  {
+    "path": "mods/backpack-2.6.18-GTNH.jar",
+    "side": "both",
+    "url": "https://github.com/GTNewHorizons/Minecraft-Backpack-Mod/releases/download/2.6.18-GTNH/backpack-2.6.18-GTNH.jar",
+    "sha256": "dd1a3da151f3f74bd802da3e84d65cc82adbd6f096cdbcc866c9e3e51d5c72b3",
+    "reason": "Portable storage with IIS progression recipes."
+  },
+  {
     "path": "mods/betterloadingscreen-1.7.19-GTNH.jar",
     "replaces": "mods/betterloadingscreen_IIA_1.3.10.jar",
     "side": "client",
