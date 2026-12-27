@@ -1,6 +1,6 @@
 {
   "base_pack_tag": "1.19.12-rc.3.1",
-  "gregtech_tag": "5.09.55.38-iis.39",
+  "gregtech_tag": "5.09.55.38-iis.40",
   "remove": [
     "mods/ExtraCells_II-edition-rv2-1.18.0_18.jar",
     "mods/CustomOreGen-1.7.10-1.2.24.jar",
