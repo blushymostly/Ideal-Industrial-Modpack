@@ -33,7 +33,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Check the EBF structure in NEI, coil heat and available power before the first run. Leave room for gas input and byproducts.\n\nStart with aluminium at 1,700 K. A silicon boule needs 1,784 K. Compare the controller reading with each recipe.",
+      "desc:8": "In order to get aluminium ingots, you need an Electric Blast Furnace. It's another very important step towards victory, so let's get started.\n\nGetting the Mica for the heating coils might be a little tricky, but you can use a substitute for the first tier of coils.\n\nIn order to not scrape by for Nickel, check out the quest Source of Nickel in the Novice Thaumaturgy tab.\n\nTo process the initial recipes, you should have 2 LV energy input hatches receiving up to 4A of 32V total. This is a power-hungry machine so you should be prepared:\n\n1. Cables lose some amount of power per block, as shown in their tool tip. Put power generation as close as you can to the inputs. Uninsulated cables lose more power per block than insulated. Pipe steam or fuel to turbines near the energy inputs.\n2. If the furnace needs maintenance, it will lose efficiency per maintenance issue and require more power to finish a recipe. The power usage formula is 1/(1-0.1x) where x is the amount of maintenance issues. \n\nThe furnace will void the currently-running recipe it is processing if it runs out of power while operating.\n\nFor recipes with a fluid output you need to either enable fluid voiding in the EBF controller block GUI or add an output hatch. Otherwise the EBF will not start.\n\nBefore the launch, don't forget to fix maintenance issues and put a programmed circuit if necessary.\n\nIf you want a really fancy EBF, you can add more input fluid hatches and store different fluids in each one.\n\nThe EBF also has a heat adjustment of 100K for each power tier above or below MV. You can only make LV energy hatches right now, but installing two LV energy hatches will overclock the EBF to MV power, eliminating the 100K penalty and setting the initial heat to 1801K.\n\nAs you upgrade your EBF over the course of the game, this heat adjustment will increase. Two MV energy hatches (overclocking to HV) will add +100K, two HV energy hatches (overclocking to EV) will give +200K, and so on. Coils only set the base value. This adjustment does not apply to the Volcanus.\n\nIf the pollution gets really bad, check in GT++ Multiblocks for a pollution scrubber, or upgrade your Muffler.\n\n[note]For more useful info, check out this quest in the Multiblock Goals tab.[/note]",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -104,6 +104,60 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 71,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 81,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 51,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 61,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "4:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 41,
+          "Count:3": 2,
+          "OreDict:8": ""
+        },
+        "5:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "6:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 91,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

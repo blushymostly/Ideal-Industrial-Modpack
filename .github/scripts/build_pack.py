@@ -246,6 +246,11 @@ def build(args):
                 target = "lwjgl3ify-forgePatches.jar" if name.startswith("libraries/lwjgl3ify-") else name
                 server[target] = data
     sources = tracked_sources()
+    for path, data in sources.items():
+        if path.startswith("config/betterquesting/") and path.endswith((".json", ".lang")):
+            text = data.decode("utf-8").casefold()
+            if "[план]" in text or "[plan]" in text:
+                raise ValueError(f"Development quest in release sources: {path}")
     # GTNH uses this exact case on Linux. Keep legacy IIA presets in the checkout only.
     for path in list(sources):
         if path.startswith("config/BetterLoadingScreen/"):

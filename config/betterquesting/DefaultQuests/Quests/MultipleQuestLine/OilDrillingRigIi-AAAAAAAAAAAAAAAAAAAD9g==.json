@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This rig covers a larger area than the first model. Review your prospecting results before choosing a site and leave space for the output tanks.",
+      "desc:8": "This rig covers a larger area than the first model. Review your prospecting results before choosing a site and leave space for the output tanks.\n\nThe optional list shows an example build. Buses move items and hatches move fluids. Check the structure in NEI.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -92,6 +92,42 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 73,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 63,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 43,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

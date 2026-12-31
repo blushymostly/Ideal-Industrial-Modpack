@@ -14,7 +14,7 @@
     },
     "3:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 1956
+      "questIDLow:4": 2502
     }
   },
   "properties:10": {
@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "You may transfer your body to the asteroids by this flying box. But don't forget about all the required stuff that could help you to stay alive.",
+      "desc:8": "Unlock the T3 page at NASA. Prepare the heavy nose cone, two medium fuel tanks, T3 lander and T3 computer. Add three chests for the trip to the asteroid belt.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

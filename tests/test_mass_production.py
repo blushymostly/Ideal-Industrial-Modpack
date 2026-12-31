@@ -24,17 +24,17 @@ class MassProductionTest(unittest.TestCase):
         new = set(range(2191, 2202))
         for i in new:
             self.assertFalse(graph[i] - quests.keys(), i)
-        for i in quests.keys() - new:
-            self.assertFalse(graph[i] & new, i)
+        links = {(i, j) for i in quests.keys() - new for j in graph[i] & new}
+        self.assertEqual(links, {(2521, 2196), (2652, 2191), (2684, 2192)})
         list(TopologicalSorter({i: graph[i] & new for i in new}).static_order())
 
-        for chapter in ("MassProduction", "GMultiblocks"):
+        for chapter in ("MassProcessing", "MultiblockGoals"):
             points = [(r["x:3"], r["y:3"]) for r in lines[chapter]]
             self.assertEqual(len(points), len(set(points)))
-        self.assertEqual({r["questIDLow:4"] for r in lines["MassProduction"]}, new | {2213, 2214, 2215})
+        self.assertEqual({r["questIDLow:4"] for r in lines["MassProcessing"]} & new, new - {2192, 2193, 2196, 2198})
         shared = {2192: 12020, 2193: 32025, 2194: 15542, 2195: 15550,
                   2197: 15553, 2199: 15511, 2200: 686, 2201: 15549}
-        self.assertEqual({r["questIDLow:4"] for r in lines["GMultiblocks"]} & new, set(shared))
+        self.assertEqual({r["questIDLow:4"] for r in lines["MultiblockGoals"]} & new, {2192})
         for i in new - {2191}:
             task = quests[i]["tasks:9"]["0:10"]
             self.assertEqual(task["taskID:8"], "bq_standard:retrieval")

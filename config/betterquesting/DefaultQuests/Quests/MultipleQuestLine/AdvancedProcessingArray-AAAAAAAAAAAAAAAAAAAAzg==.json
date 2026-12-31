@@ -29,7 +29,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "This multiblock provides you with the convenient utilization of space and allows you to gain the working power of any 64 GT machines operating simultaneously. Note that you have to feed it with power sufficient for all of the machines used. For example, if you put inside 64 LV electrolyzers to get gas products from water, you'll need 1920 eu/t and an EV (or better) energy hatch (30 eu/t * 64 =1920 eu/t).",
+      "desc:8": "Craft the Advanced Processing Array controller. It holds up to 64 identical GregTech single-block machines. Build a hollow 5×5×5 shell with the controller in the front center. Leave at least 60 Robust Tungstensteel Machine Casings after installing hatches and buses.\n\nCheck your power budget first. Running 64 operations at 30 EU/t each takes 1920 EU/t before overclocking. If inputs back up, check available power and space in all output buses and hatches. Cleanroom recipes still require a cleanroom.\n\nThe optional list shows an example build. Buses move items and hatches move fluids. Check the structure in NEI.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -100,6 +100,54 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 76,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 56,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 86,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 66,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "4:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 46,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "5:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

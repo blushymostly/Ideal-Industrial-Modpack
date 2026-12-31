@@ -2,19 +2,15 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 776
+      "questIDLow:4": 777
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 779
+      "questIDLow:4": 797
     },
     "2:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 780
-    },
-    "3:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 1935
+      "questIDLow:4": 778
     }
   },
   "properties:10": {
@@ -29,7 +25,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A raw material, that may be used in creating a rocket.\n\n[note]Next on this path — Heavy-Duty Plate (tier 1).[/note]",
+      "desc:8": "Assemble one compressed plate each of bronze, aluminium and steel with 72 mB of molten stainless steel at HV. Implode the blank to make T1 plating.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,

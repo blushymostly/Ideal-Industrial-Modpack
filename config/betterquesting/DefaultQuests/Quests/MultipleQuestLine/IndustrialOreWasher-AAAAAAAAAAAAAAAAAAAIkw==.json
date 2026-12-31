@@ -2,15 +2,7 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 2191
-    },
-    "1:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 974
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 1177
+      "questIDLow:4": 2623
     }
   },
   "properties:10": {
@@ -25,18 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Feed crushed ore from the grinder. Select ore washing or simple washing to match your recipe. Check the fluid in NEI before sharing the supply with other machines.\n\n§b5 × 4 × 9§r\n70–85 wash plant casings, 15 steel frames and 7 steel gearboxes. Add a fluid input, item buses, energy, maintenance and a muffler. At EV, up to 16 recipes run together at 5× speed. Start with a stack of crushed ore. Route the tiny dusts separately so that the main output keeps moving.",
-      "globalShare:1": 0,
+      "desc:8": "...go round and round, all the live long day. A large ore washing plant gets your rocks nice and clean. \n\nThe §5§lOre Washing Plant§r gives a §2§l5x§r speed boost and §6§l4§r parallels per voltage tier compared to its singleblock counterpart.\n\nFeed crushed ore from the grinder. Select ore washing or simple washing to match your recipe. Check the fluid in NEI before sharing the supply with other machines.\n\n§b5 × 4 × 9§r\n70–85 wash plant casings, 15 steel frames and 7 steel gearboxes. Add a fluid input, item buses, energy, maintenance and a muffler. At EV, up to 16 recipes run together at 5× speed. Start with a stack of crushed ore. Route the tiny dusts separately so that the main output keeps moving.\n\n...go round and round, all the live long day. A large ore washing plant gets your rocks nice and clean. \n\nThe §5§lOre Washing Plant§r gives a §2§l5x§r speed boost and §6§l4§r parallels per voltage tier compared to its singleblock counterpart.\n\nFeed water through the input hatch. Ore goes into the input bus.",
+      "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 15550,
-        "OreDict:8": "",
-        "id:8": "gregtech:gt.blockmachines"
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
       },
+      "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "EV · Wash by the tonne",
+      "name:8": "§8§lThe Rocks In The Washer...",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -96,6 +89,84 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 84,
+          "Damage:2": 4,
+          "OreDict:8": "",
+          "id:8": "miscutils:gtplusplus.blockcasings.2"
+        },
+        "1:10": {
+          "Count:3": 15,
+          "Damage:2": 305,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockframes"
+        },
+        "2:10": {
+          "Count:3": 7,
+          "Damage:2": 3,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings2"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 91,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 74,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 54,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 84,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 44,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "4:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

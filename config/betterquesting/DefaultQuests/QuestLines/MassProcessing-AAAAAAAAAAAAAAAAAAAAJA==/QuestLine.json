@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "Start with steam supply and item transport. When one machine falls behind, look for the Processing Array in the center of this chapter. It runs up to 16 identical machines in parallel, or 64 with the Advanced Processing Array. For a dedicated line, compare throughput and power use with a specialized multiblock.",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 15539,
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
+      },
+      "name:8": "Mass Processing",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questLineIDHigh:4": 0,
+  "questLineIDLow:4": 36
+}

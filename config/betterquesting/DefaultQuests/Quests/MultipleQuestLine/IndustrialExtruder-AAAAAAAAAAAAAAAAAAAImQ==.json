@@ -2,15 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 2196
+      "questIDLow:4": 2635
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 121
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 158
+      "questIDLow:4": 2196
     }
   },
   "properties:10": {
@@ -25,18 +21,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Leave a small pipe shape in the input bus and feed stainless steel for a test run. Check the material and shape together in NEI. A casting mold will not work in the extruder.\n\n§b4 × 4 × 9§r\n8–33 tension-resistant casings, 3–7 extruder casings, 20 forming cores and 24 tungsten sheet metal blocks. Assemble the sheets with circuit 18 and the tension-resistant casings with circuit 17. Add energy, maintenance, a muffler and item buses. At IV the limit is 30 operations at 3.5× speed and normal EU/t per operation.",
-      "globalShare:1": 0,
+      "desc:8": "I never wanna grow up, I wanna play with my §5§lIndustrial Extrusion Machine§r. This machine offers a §2§l3.5x§r speed boost and §6§l6§r parallels per voltage tier.\n\nYou can use multiple input buses with a different extruder shape in each and then throw the items to extrude into the bus with the appropriate shape.\n\nAlternatively, you can also use an Extrusion Bus. These are more expensive but come preloaded with all of the extruder shapes so you can manually set them without needing to create one.\n\nLeave a small pipe shape in the input bus and feed stainless steel for a test run. Check the material and shape together in NEI. A casting mold will not work in the extruder.\n\n§b4 × 4 × 9§r\n8–33 tension-resistant casings, 3–7 extruder casings, 20 forming cores and 24 tungsten sheet metal blocks. Assemble the sheets with circuit 18 and the tension-resistant casings with circuit 17. Add energy, maintenance, a muffler and item buses. At IV the limit is 30 operations at 3.5× speed and normal EU/t per operation.\n\nI never wanna grow up, I wanna play with my §5§lIndustrial Extrusion Machine§r. This machine offers a §2§l3.5x§r speed boost and §6§l6§r parallels per voltage tier.\n\nYou can use multiple input buses with a different extruder shape in each and then throw the items to extrude into the bus with the appropriate shape.\n\nAlternatively, you can also use an Extrusion Bus. These are more expensive but come preloaded with all of the extruder shapes so you can manually set them without needing to create one.",
+      "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 15549,
-        "OreDict:8": "",
-        "id:8": "gregtech:gt.blockmachines"
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
       },
+      "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "IV · One die, many pipes",
+      "name:8": "§9§lPlay-Doh For Big Girls and Boys",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -96,6 +93,84 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 33,
+          "Damage:2": 7,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings14"
+        },
+        "1:10": {
+          "Count:3": 24,
+          "Damage:2": 81,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.sheetmetal"
+        },
+        "2:10": {
+          "Count:3": 20,
+          "Damage:2": 14,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings12"
+        },
+        "3:10": {
+          "Count:3": 4,
+          "Damage:2": 6,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings14"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 91,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 75,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 85,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 45,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

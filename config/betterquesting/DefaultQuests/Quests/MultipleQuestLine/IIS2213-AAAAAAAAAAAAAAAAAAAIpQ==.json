@@ -2,7 +2,7 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 114
+      "questIDLow:4": 2623
     }
   },
   "properties:10": {
@@ -17,18 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Build the 5 × 5 × 5 structure shown in NEI. Try honey combs, then compare a metal comb with its chemical route.",
-      "globalShare:1": 0,
+      "desc:8": "The §5§lIndustrial Centrifuge§r is the best solution for handling the thousands of ores being produced by the multiblock ore drill. You will eventually want to have an array of these running, though one or two is fine to start.\n\nThis multiblock gives you §6§l4-8§r parallels per voltage tier, operates at §2§l2-3x§r the speed, and grants a §3§l10%§r EU discount. This makes it a far better alternative to both singleblock Centrifuges and the Steam Separator.\n\nThe parallel and speed modifiers start at their minimums and increase to their maximums as the Centrifuge gains momentum.\n\nThe Centrifuge will gain 1% momentum every 10 ticks while running §3\n(50s to go from 0% -> 100%)§r\n\nOn the other hand, it will lose 2% momentum every 5 ticks while idle\n§3(12.5s to go from 100% -> 0%)§r\n\nBuild the 5 × 5 × 5 structure shown in NEI. Try honey combs, then compare a metal comb with its chemical route.\n\nThe §5§lIndustrial Centrifuge§r is the best solution for handling the thousands of ores being produced by the multiblock ore drill. You will eventually want to have an array of these running, though one or two is fine to start.\n\nThis multiblock gives you §6§l4-8§r parallels per voltage tier, operates at §2§l2-3x§r the speed, and grants a §3§l10%§r EU discount. This makes it a far better alternative to both singleblock Centrifuges and the Steam Separator.\n\nThe parallel and speed modifiers start at their minimums and increase to their maximums as the Centrifuge gains momentum.\n\nThe Centrifuge will gain 1% momentum every 10 ticks while running §3\n(50s to go from 0% -> 100%)§r\n\nOn the other hand, it will lose 2% momentum every 5 ticks while idle\n§3(12.5s to go from 100% -> 0%)§r",
+      "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 15512,
-        "OreDict:8": "",
-        "id:8": "gregtech:gt.blockmachines"
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
       },
+      "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "EV · Industrial Centrifuge",
+      "name:8": "§8§lI Think I'm Going to be Sick",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -88,6 +89,84 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 30,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "miscutils:miscutils.blockcasings"
+        },
+        "1:10": {
+          "Count:3": 18,
+          "Damage:2": 6,
+          "OreDict:8": "",
+          "id:8": "miscutils:gtplusplus.blockcasings.2"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 91,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 74,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 54,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 84,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 64,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "4:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 44,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "5:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

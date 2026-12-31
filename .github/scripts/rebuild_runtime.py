@@ -22,6 +22,9 @@ def apply_overrides(files, lock, manifest, archive):
         if not path.startswith("mods/") or not path.endswith(".jar") or path in inventory:
             raise ValueError(f"Invalid replacement: {path}")
         data = archive.read(".minecraft/" + path)
+        if path == "mods/cropsnh-2.0.143.jar" and digest(data) != row["sha256"]:
+            from iis_crops import adapt
+            data = adapt(data)
         if len(data) != row["size"] or digest(data) != row["sha256"]:
             raise ValueError(f"Replacement checksum mismatch: {path}")
         if previous is not None:

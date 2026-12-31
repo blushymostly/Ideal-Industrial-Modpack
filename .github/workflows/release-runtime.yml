@@ -27,8 +27,28 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Verify an already pinned runtime supplied with the release
+        id: snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNTIME_TAG.zip"
+          expected="https://github.com/$GITHUB_REPOSITORY/releases/download/$RUNTIME_TAG/$archive"
+          if [[ "$(jq -r '.url' release/runtime.lock.json)" == "$expected" ]]; then
+            echo "prebuilt=true" >> "$GITHUB_OUTPUT"
+            mkdir -p .runtime
+            for attempt in {1..30}; do
+              if gh release download "$RUNTIME_TAG" --pattern "$archive" --dir .runtime --clobber; then
+                break
+              fi
+              sleep 10
+            done
+            printf '%s  %s\n' "$(jq -er '.sha256' release/runtime.lock.json)" ".runtime/$archive" | sha256sum --check
+            python .github/scripts/build_pack.py check
+          fi
       - name: Download the GregTech release built by Actions
         shell: bash
+        if: steps.snapshot.outputs.prebuilt != 'true'
         run: |
           set -euo pipefail
           gregtech_tag=$(jq -er '.gregtech_tag' release/runtime-source.json)
@@ -47,6 +67,7 @@ jobs:
           exit 1
       - name: Download the previous published Prism archive
         shell: bash
+        if: steps.snapshot.outputs.prebuilt != 'true'
         run: |
           set -euo pipefail
           base_tag=$(jq -er '.base_pack_tag' release/runtime-source.json)
@@ -55,14 +76,17 @@ jobs:
           gh release download "$base_tag" --repo "$GITHUB_REPOSITORY" --pattern "$prism" --dir .runtime
           echo "BASE_PRISM=.runtime/$prism" >> "$GITHUB_ENV"
       - name: Fetch pinned mod replacements
+        if: steps.snapshot.outputs.prebuilt != 'true'
         run: |
           gh release download iis-mods-1.19.16-293 --repo "$GITHUB_REPOSITORY" --pattern "IIS-1.19.16-mods-293.zip" --dir .runtime
       - name: Build and verify the runtime snapshot
+        if: steps.snapshot.outputs.prebuilt != 'true'
         run: |
           python .github/scripts/rebuild_runtime.py --runtime-tag "$RUNTIME_TAG" \
             --repository "$GITHUB_REPOSITORY" --gregtech "$GREGTECH_JAR" --base-prism "$BASE_PRISM" --overlay-prism .runtime/IIS-1.19.16-mods-293.zip --output .runtime
       - name: Publish the snapshot and lock file
         shell: bash
+        if: steps.snapshot.outputs.prebuilt != 'true'
         run: |
           set -euo pipefail
           gh release create "$RUNTIME_TAG" ".runtime/$RUNTIME_TAG.zip" .runtime/runtime.lock.json \

@@ -2,15 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 2198
+      "questIDLow:4": 2635
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 121
-    },
-    "2:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 1053
+      "questIDLow:4": 2198
     }
   },
   "properties:10": {
@@ -25,18 +21,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A cable order can drain your copper buffer in seconds. Start with bare copper wire and route it to insulation separately. Keep the programmed circuit in the input bus.\n\n§b3 × 3 × 7§r\n14–35 wire factory casings, 15 glass blocks and 3 matching item pipe casings. Add energy, maintenance, a muffler and item buses. At IV the line runs up to 20 operations at 75% EU/t each. Tin gives 1.5× speed and brass gives 2×. Upgrade all three pipe casings together.",
-      "globalShare:1": 0,
+      "desc:8": "Need enough wire to go around the world? Here you go.\n\nThe §5§lIndustrial Wire Factory§r is the only Wiremill multiblock, delivering §6§l4§r parallels per voltage tier, a §3§l25%§r EU discount, and a scalable speed bonus of §2§l+50%§r per Item Pipe Casing tier, ranging from §2§l1.5x§r speed while using Tin to an impressive §2§l5x§r speed while using Black Plutonium.\n\n[note]Glass tier is irrelevant; use what works best for you![/note]\n\nA cable order can drain your copper buffer in seconds. Start with bare copper wire and route it to insulation separately. Keep the programmed circuit in the input bus.\n\n§b3 × 3 × 7§r\n14–35 wire factory casings, 15 glass blocks and 3 matching item pipe casings. Add energy, maintenance, a muffler and item buses. At IV the line runs up to 20 operations at 75% EU/t each. Tin gives 1.5× speed and brass gives 2×. Upgrade all three pipe casings together.\n\nNeed enough wire to go around the world? Here you go.\n\nThe §5§lIndustrial Wire Factory§r is the only Wiremill multiblock, delivering §6§l4§r parallels per voltage tier, a §3§l25%§r EU discount, and a scalable speed bonus of §2§l+50%§r per Item Pipe Casing tier, ranging from §2§l1.5x§r speed while using Tin to an impressive §2§l5x§r speed while using Black Plutonium.\n\n[note]Glass tier is irrelevant; use what works best for you![/note]",
+      "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 15511,
-        "OreDict:8": "",
-        "id:8": "gregtech:gt.blockmachines"
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
       },
+      "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "IV · Wire by the spool",
+      "name:8": "§9§lSpools and Spools",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -96,6 +93,78 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 35,
+          "Damage:2": 6,
+          "OreDict:8": "",
+          "id:8": "miscutils:miscutils.blockcasings"
+        },
+        "1:10": {
+          "Count:3": 15,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "bartworks:BW_TieredGlass"
+        },
+        "2:10": {
+          "Count:3": 3,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings11"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 91,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 75,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 85,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 45,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

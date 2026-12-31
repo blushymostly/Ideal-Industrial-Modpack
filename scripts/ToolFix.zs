@@ -35,5 +35,5 @@ recipes.remove(<minecraft:iron_sword>);
 recipes.remove(<minecraft:golden_sword>);
 recipes.remove(<minecraft:diamond_sword>);
 
-recipes.remove(<minecraft:arrow>);
+// GregTech replaces the vanilla recipe and adds arrowhead recipes.
 recipes.remove(<Forestry:wrench>);

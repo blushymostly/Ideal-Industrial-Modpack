@@ -42,7 +42,12 @@ class VendingTest(unittest.TestCase):
                         self.assertEqual(v["Damage:2"], 0)
                         self.assertTrue(1 <= v["Count:3"] <= 64)
                         paid[quest_id][currency] += value * v["Count:3"]
-        self.assertEqual(len(paid), 1699)
+        imported = {key(json.loads(file.read_bytes()))
+                    for file in (BOOK / "Quests").glob("*/NH2*.json")}
+        self.assertEqual(len(set(paid) - imported), 1699)
+        self.assertEqual(len(set(paid) & imported), 36)
+        for quest_id in set(paid) & imported:
+            self.assertEqual(set(paid[quest_id]), {"technician"})
         prices = set()
         for g in self.groups:
             self.assertTrue(g["requirements:9"])

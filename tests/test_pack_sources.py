@@ -311,7 +311,8 @@ class PackSourcesTest(unittest.TestCase):
             self.assertEqual(learned["taskID:8"], "bq_standard:scoreboard")
             self.assertEqual(learned["scoreName:8"], f"iisRocketT{tier}")
             self.assertEqual(learned["target:3"], 1)
-        for i, expected in [(1956, {633}), (9, {10, 11, 12, 1956})]:
+        for i, expected in [(775, {777, 778, 797}), (640, {649, 646}), (20, {633, 635}),
+                            (633, {2504, 636}), (1956, {633}), (9, {10, 11, 12, 2502})]:
             self.assertEqual({q["questIDLow:4"] for q in quests[i]["preRequisites:9"].values()}, expected)
         gc = self.sources["scripts/Galacticraft.zs"].decode()
         self.assertEqual(gc.count("gt.metaitem.01:32661>"), 2)
@@ -469,7 +470,7 @@ class PackSourcesTest(unittest.TestCase):
                  self.sources[root + "QuestLinesOrder.txt"].decode().splitlines()]
         names = [line.split(": ", 1)[1] for line in
                  self.sources[root + "QuestLinesOrder.txt"].decode().splitlines()]
-        self.assertEqual(names.index("Steam Multiblocks"), names.index("Steam & Steel") + 1)
+        self.assertNotIn("Steam Multiblocks", names)
         self.assertEqual(len(order), len(set(order)))
         quests, chapters, references = set(), set(), set()
         for filename, data in self.sources.items():

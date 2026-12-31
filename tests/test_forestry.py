@@ -20,11 +20,11 @@ class ForestryTest(unittest.TestCase):
         for parents in graph.values():
             self.assertFalse(parents - quests.keys())
         list(TopologicalSorter(graph).static_order())
-        for name in ("ForestryandMulti", "HowtoBee", "BeeBreeding", "GMultiblocks", "MassProduction"):
+        for name in ("ForestryandMulti", "HowtoBee", "BeeBreeding", "MultiblockGoals", "MassProcessing"):
             points = [(v["x:3"], v["y:3"]) for v in chapters[name]]
             for index, (x, y) in enumerate(points):
                 self.assertFalse(any(abs(x-u)<24 and abs(y-v)<24 for u,v in points[:index]), name)
-        for name in ("GMultiblocks", "MassProduction", "ForestryandMulti"):
+        for name in ("MassProcessing", "ForestryandMulti"):
             self.assertTrue({2213,2214,2215} <= {v["questIDLow:4"] for v in chapters[name]})
         species = set()
         for i in new:

@@ -891,30 +891,7 @@ var GTplateBlackBronze = <gregtech:gt.metaitem.01:17352>;
 ImplosionCompressor.addRecipe([GCcompressedSteel, GTdustTinyDarkAsh], GTplateBlueSteel * 2, 2);
 ImplosionCompressor.addRecipe([GCcompressedBronze, GTdustTinyDarkAsh], GTplateBlackBronze * 2, 2);
 
-// Heavy Duty Alloy Ingots
-var GTingotHeavyDutyT1 = <gregtech:gt.metaitem.01:32462>;
-var GTingotHeavyDutyT2 = <gregtech:gt.metaitem.01:32463>;
-var GTingotHeavyDutyT3 = <gregtech:gt.metaitem.01:32464>;
-var GCplateHeavyDutyT1 = <GalacticraftCore:item.heavyPlating>;
-var GCplateHeavyDutyT2 = <GalacticraftMars:item.null:3>;
-//var GCplateHeavyDutyT3 = <GalacticraftMars:item.itemBasicAsteroids>;
-var GTplateDoubleTitanium = <gregtech:gt.metaitem.01:18028>;
-var GTplateDoubleTeflon = <gregtech:gt.metaitem.01:18473>;
-
-recipes.remove(GTingotHeavyDutyT1);
-recipes.addShaped(GTingotHeavyDutyT1, [
-	[<ore:boltStainlessSteel>, GTplateDoubleTitanium, <ore:boltStainlessSteel>],
-	[GCcompressedBronze, <ore:craftingToolHardHammer>, GCcompressedSteel],
-	[<ore:boltStainlessSteel>, GTplateDoubleTeflon, <ore:boltStainlessSteel>]]);
-
-recipes.remove(GTingotHeavyDutyT2);
-recipes.addShaped(GTingotHeavyDutyT2, [
-	[<ore:boltTungsten>, <ore:boltTungsten>, <ore:boltTungsten>],
-	[<ore:plateDuranium>, <ore:craftingToolHardHammer>, <ore:plateEuropium>],
-	[<ore:plateHSSS>, GCplateHeavyDutyT1, <ore:compressedMeteoricIron>]]);
-
-recipes.remove(GTingotHeavyDutyT3);
-recipes.addShaped(GTingotHeavyDutyT3, [
-	[<ore:boltTungstenSteel>, <ore:boltTungstenSteel>, <ore:boltTungstenSteel>],
-	[<ore:plateTritanium>, <ore:craftingToolHardHammer>, <ore:plateAmericium>],
-	[<ore:plateNaquadahAlloy>, GCplateHeavyDutyT2, <ore:compressedDesh>]]);
+// The assembler makes the three blanks. Only implosion produces finished hull plates.
+recipes.remove(<gregtech:gt.metaitem.01:32462>);
+recipes.remove(<gregtech:gt.metaitem.01:32463>);
+recipes.remove(<gregtech:gt.metaitem.01:32464>);

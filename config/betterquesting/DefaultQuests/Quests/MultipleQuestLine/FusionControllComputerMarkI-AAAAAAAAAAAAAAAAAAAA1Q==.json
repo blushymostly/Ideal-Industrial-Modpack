@@ -41,7 +41,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Use an Assembly Line to craft this controller block. You also have to prepare other interfaces (all hatches must be at least of LuV tier). Required items: Fusion Coil block / 4 ZPM circuits (one per assembly line input bus) / Plutonium 241 plate / Nether star Plate / 2 Field Generator IV / 32 HPIC Wafers / 32 Superconductor wires / 20 molten ingots of soldering alloy (2880 L for input hatch) Also, an assembly line with a length of at least 11 blocks is required.",
+      "desc:8": "Use an Assembly Line to craft this controller block. You also have to prepare other interfaces (all hatches must be at least of LuV tier). Required items: Fusion Coil block / 4 ZPM circuits (one per assembly line input bus) / Plutonium 241 plate / Nether star Plate / 2 Field Generator IV / 32 HPIC Wafers / 32 Superconductor wires / 20 molten ingots of soldering alloy (2880 L for input hatch) Also, an assembly line with a length of at least 11 blocks is required.\n\nThe example shows the maximum of 16 energy hatches. Check the starting energy of your fusion recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -112,6 +112,36 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 56,
+          "Count:3": 2,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 66,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 46,
+          "Count:3": 16,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

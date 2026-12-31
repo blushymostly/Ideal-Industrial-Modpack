@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The controller takes eight interfaces and eight molecular assemblers. Check the casing and lamp layout in the NEI structure view. Choose a pattern provider at an available tier and start with one simple workbench recipe.",
+      "desc:8": "The §5Large Molecular Assembler§r (LMA) is exactly how it sounds; a very quick molecular assembler with a much bigger inventory for crafting patterns. \n\nThis can handle up to 1024 crafts per second at the maximum energy usage making it up to 100x faster than a molecular assembler. Check out the Wiki for specifics: [url]https://wiki.gtnewhorizons.com/wiki/Large_Molecular_Assembler[/url]\n\nThe LMA controller hooks up directly to your main network in order to function, and all recipes must be placed inside either an input bus or a Crafting Pattern Provider bus in order to be recognized. Will not require an output bus.\n\nAdditionally, you must place a §2Data Orb§r inside of the controller or else it won't function.\n\n[note]It's recommended you use a Crafting Pattern Provider bus since it has more pattern slots and gets recognized by an interface terminal unlike a regular input bus.[/note]\n\n[warn]This machine can absolutely wall-share, but be careful about the placement of your input bus or all machines may not be used.[/warn]\n\nThe controller takes eight interfaces and eight molecular assemblers. Check the casing and lamp layout in the NEI structure view. Choose a pattern provider at an available tier and start with one simple workbench recipe.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -158,6 +158,30 @@
           "Damage:2": 2723,
           "OreDict:8": "",
           "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "3:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 3,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 45,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"

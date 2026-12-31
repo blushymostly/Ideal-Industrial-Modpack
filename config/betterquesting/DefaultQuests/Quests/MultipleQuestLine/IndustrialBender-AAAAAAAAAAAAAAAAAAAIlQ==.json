@@ -2,6 +2,10 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
+      "questIDLow:4": 2623
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
       "questIDLow:4": 2196
     }
   },
@@ -17,18 +21,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Keep a dedicated line for plates while your single bender handles odd jobs. Set the programmed circuit to the number in NEI. Try one steel ingot before filling the bus.\n\n§b6 × 3 × 3§r\n4–15 material press casings, 9 forming cores, 6 titanium frames and 3 titanium gearboxes. Add energy, maintenance, a muffler and item buses. Up to 24 operations at EV, 6× speed and normal EU/t per operation. A plate recipe and a foil recipe may use different circuit settings.",
-      "globalShare:1": 0,
+      "desc:8": "When you need plates by the thousands you use the §5§lIndustrial Bending Machine§r. It grants §2§l6x§r the speed and §6§l6§r parallels per voltage tier compared to the singleblock.\n\nKeep a dedicated line for plates while your single bender handles odd jobs. Set the programmed circuit to the number in NEI. Try one steel ingot before filling the bus.\n\n§b6 × 3 × 3§r\n4–15 material press casings, 9 forming cores, 6 titanium frames and 3 titanium gearboxes. Add energy, maintenance, a muffler and item buses. Up to 24 operations at EV, 6× speed and normal EU/t per operation. A plate recipe and a foil recipe may use different circuit settings.\n\nWhen you need plates by the thousands you use the §5§lIndustrial Bending Machine§r. It grants §2§l6x§r the speed and §6§l6§r parallels per voltage tier compared to the singleblock.",
+      "globalShare:1": 1,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 15553,
-        "OreDict:8": "",
-        "id:8": "gregtech:gt.blockmachines"
+        "id:8": "gregtech:gt.blockmachines",
+        "OreDict:8": ""
       },
+      "isGlobal:1": 0,
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "EV · A steady supply of plates",
+      "name:8": "§8§lBender, More Bending!",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -88,6 +93,84 @@
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 15,
+          "Damage:2": 4,
+          "OreDict:8": "",
+          "id:8": "miscutils:miscutils.blockcasings"
+        },
+        "1:10": {
+          "Count:3": 9,
+          "Damage:2": 14,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings12"
+        },
+        "2:10": {
+          "Count:3": 6,
+          "Damage:2": 28,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockframes"
+        },
+        "3:10": {
+          "Count:3": 3,
+          "Damage:2": 4,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockcasings2"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 91,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 74,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "1:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 84,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "2:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 44,
+          "Count:3": 1,
+          "OreDict:8": ""
+        },
+        "3:10": {
+          "id:8": "gregtech:gt.blockmachines",
+          "Damage:2": 90,
+          "Count:3": 1,
+          "OreDict:8": ""
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

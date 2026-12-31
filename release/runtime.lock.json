@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261227.4/runtime-20261227.4.zip",
-  "sha256": "3df77d103cad4b675fade3af5b1928180d92e53b49f5f9586a2b592f30512c70",
+  "url": "https://github.com/blushymostly/Ideal-Industrial-Modpack/releases/download/runtime-20261231.2/runtime-20261231.2.zip",
+  "sha256": "3515518f2415964084574236ee84d0be18d7543e145da109dfc9274cbee85fb4",
   "files": [
     {
       "path": "libraries/lwjgl3ify-3.1.0-forgePatches.jar",
@@ -152,6 +152,12 @@
       "side": "both",
       "size": 12350723,
       "sha256": "bdaafc8015c846cefa41c3fe2f37ceeeca0fb8800045e0949b6aea2411fc5694"
+    },
+    {
+      "path": "mods/GalaxySpace-1.1.144.4-GTNH.jar",
+      "side": "both",
+      "size": 7003344,
+      "sha256": "276eb12eaddfdfe5984cf8da118e2785ddfec0714d76f94b1cde52d7d82520a5"
     },
     {
       "path": "mods/GraviSuite-1.7.10-2.0.3-ru.jar",
@@ -394,12 +400,6 @@
       "sha256": "491db116bcf581f381cc544deb77aeb9d1fccafe29cd4397eaff139440c5b354"
     },
     {
-      "path": "mods/betterloadingscreen_IIA_1.3.10.jar",
-      "side": "client",
-      "size": 130055,
-      "sha256": "37e5499ecc7f3b237db9e5d2223225d944030580dabaeefdaccabe0a6fac939f"
-    },
-    {
       "path": "mods/betterp2p-1.5.0.jar",
       "side": "both",
       "size": 238074,
@@ -490,6 +490,12 @@
       "sha256": "36425fb80523d3f9ff61c686638476de7257e68c4cc2f3ccbec5f7a16aa4346a"
     },
     {
+      "path": "mods/cropsnh-2.0.143.jar",
+      "side": "both",
+      "size": 2067998,
+      "sha256": "dcb20087e60b20e744d01feb63625e4eaf59a2a9c06120e4038a1bf4f59da6dc"
+    },
+    {
       "path": "mods/custommainmenu-1.14.1.jar",
       "side": "client",
       "size": 116079,
@@ -550,16 +556,22 @@
       "sha256": "763b1f2714cdf3da98215805d59af2daa05a6d68c9fa75e4c3420275242cb8dd"
     },
     {
-      "path": "mods/gregtech-5.09.55.38-iis.42.jar",
+      "path": "mods/gregtech-5.09.55.38-iis.54.jar",
       "side": "both",
-      "size": 68419897,
-      "sha256": "f2488742ecd18b523f5930c8c5b17380a0c74273f3d6d0ad820d368601a42515"
+      "size": 68474557,
+      "sha256": "c123d414c9721763467da141b814e365d941456e1fa63a8bc25863ddc7248804"
     },
     {
       "path": "mods/gtnhlib-0.12.12.jar",
       "side": "both",
       "size": 1507209,
       "sha256": "6dd652090f7b49e434e8cd959bc4d18d18be9a092bb6f88e2f7fb09197bcd4a7"
+    },
+    {
+      "path": "mods/harvestcraft-1.3.15-GTNH.jar",
+      "side": "both",
+      "size": 2420731,
+      "sha256": "c5f5c10bca3448c65749b7bd5adb9fa803d40cabc4e07fd3a401a01eff3ac732"
     },
     {
       "path": "mods/hodgepodge-2.7.229.jar",
@@ -602,6 +614,12 @@
       "side": "both",
       "size": 8281686,
       "sha256": "ca1b5a8cbc2312189b722e0352f7eea22247ac8bfc639bdd5de3313071baf0c1"
+    },
+    {
+      "path": "mods/matter-manipulator-0.1.79-GTNH.jar",
+      "side": "both",
+      "size": 876988,
+      "sha256": "2d6d62cdddb13d1507c237178ae5642770f7ca70096be7527e5743f0afb52189"
     },
     {
       "path": "mods/mobsinfo-0.6.3.jar",
@@ -668,6 +686,12 @@
       "side": "both",
       "size": 367947,
       "sha256": "b434f3fa8be3e3f9d27bbba028a6284654bead5d4a5eb5ada88b5116187b9d90"
+    },
+    {
+      "path": "mods/tasknh-0.14.6.jar",
+      "side": "both",
+      "size": 204426,
+      "sha256": "fd0337f13090eb945583bc755a8488e9bcc130a1608097d299bea49df651b4cd"
     },
     {
       "path": "mods/undergroundBiomes-0.8-beta57-SC.jar",
